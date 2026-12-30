@@ -391,7 +391,6 @@ def build():
         ("anime", "Anime", {"withGenres": "16", "withOriginalLanguage": "ja", "voteCountGte": 25}, {"withGenres": "16", "withOriginalLanguage": "ja", "voteCountGte": 20}),
         ("komedi", "Komedi", {"withGenres": "35", "voteCountGte": 50}, {"withGenres": "35", "voteCountGte": 30}),
         ("suc", "Suç", {"withGenres": "80", "voteCountGte": 50}, {"withGenres": "80", "voteCountGte": 30}),
-        ("belgesel", "Belgesel", {"withGenres": "99", "voteCountGte": 20}, {"withGenres": "99", "voteCountGte": 15}),
         ("dram", "Dram", {"withGenres": "18", "voteCountGte": 50}, {"withGenres": "18", "voteCountGte": 30}),
         ("aile", "Aile", {"withGenres": "10751", "voteCountGte": 40}, {"withGenres": "10751", "voteCountGte": 25}),
         ("fantastik", "Fantastik", {"withGenres": "14", "voteCountGte": 50}, {"withGenres": "10765", "voteCountGte": 30}),
@@ -414,12 +413,11 @@ def build():
 
     with open("dist/nuvio_tr.json", "w", encoding="utf-8") as f:
         json.dump(
-            [col_featured, col_yerli, col_local, col_global, col_genres],
+            [col_featured, col_yerli, col_local, col_global, col_docs, col_genres],
             f,
             ensure_ascii=False,
             indent=2,
         )
-
     print(f"3/3 Tamamlandı! Yerel: {len(local_folders)}, Global: {len(global_folders)}, Türler: {len(genre_defs)}")
 
 

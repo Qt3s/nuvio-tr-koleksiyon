@@ -1332,6 +1332,454 @@
     ]
   },
   {
+    "id": "col-belgeseller",
+    "title": "Belgeseller",
+    "pinToTop": false,
+    "showAllTab": true,
+    "viewMode": "FOLLOW_LAYOUT",
+    "focusGlowEnabled": true,
+    "folders": [
+      {
+        "id": "fld-belgesel-doga",
+        "title": "Doğa & Vahşi Yaşam",
+        "coverImageUrl": "https://raw.githubusercontent.com/Qt3s/nuvio-tr-koleksiyon/main/assets/covers/belgesel-doga.webp",
+        "heroBackdropUrl": null,
+        "titleLogoUrl": null,
+        "hideTitle": false,
+        "focusGifEnabled": false,
+        "focusGifUrl": null,
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "MOVIE",
+            "title": "Yeni Film",
+            "sortBy": "primary_release_date.desc",
+            "tmdbId": null,
+            "filters": {
+              "withGenres": "99",
+              "withKeywords": "18330|9902",
+              "voteCountGte": 5
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "TV",
+            "title": "Yeni Dizi",
+            "sortBy": "first_air_date.desc",
+            "tmdbId": null,
+            "filters": {
+              "withGenres": "99",
+              "withKeywords": "18330|9902",
+              "voteCountGte": 3
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "MOVIE",
+            "title": "Popüler Film",
+            "sortBy": "popularity.desc",
+            "tmdbId": null,
+            "filters": {
+              "withGenres": "99",
+              "withKeywords": "18330|9902",
+              "voteCountGte": 5
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "TV",
+            "title": "Popüler Dizi",
+            "sortBy": "popularity.desc",
+            "tmdbId": null,
+            "filters": {
+              "withGenres": "99",
+              "withKeywords": "18330|9902",
+              "voteCountGte": 3
+            }
+          }
+        ]
+      },
+      {
+        "id": "fld-belgesel-suc",
+        "title": "Gerçek Suç",
+        "coverImageUrl": "https://raw.githubusercontent.com/Qt3s/nuvio-tr-koleksiyon/main/assets/covers/belgesel-suc.webp",
+        "heroBackdropUrl": null,
+        "titleLogoUrl": null,
+        "hideTitle": false,
+        "focusGifEnabled": false,
+        "focusGifUrl": null,
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "MOVIE",
+            "title": "Yeni Film",
+            "sortBy": "primary_release_date.desc",
+            "tmdbId": null,
+            "filters": {
+              "withGenres": "99,80",
+              "voteCountGte": 5
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "TV",
+            "title": "Yeni Dizi",
+            "sortBy": "first_air_date.desc",
+            "tmdbId": null,
+            "filters": {
+              "withGenres": "99,80",
+              "voteCountGte": 3
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "MOVIE",
+            "title": "Popüler Film",
+            "sortBy": "popularity.desc",
+            "tmdbId": null,
+            "filters": {
+              "withGenres": "99,80",
+              "voteCountGte": 5
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "TV",
+            "title": "Popüler Dizi",
+            "sortBy": "popularity.desc",
+            "tmdbId": null,
+            "filters": {
+              "withGenres": "99,80",
+              "voteCountGte": 3
+            }
+          }
+        ]
+      },
+      {
+        "id": "fld-belgesel-tarih",
+        "title": "Tarih & Savaş",
+        "coverImageUrl": "https://raw.githubusercontent.com/Qt3s/nuvio-tr-koleksiyon/main/assets/covers/belgesel-tarih.webp",
+        "heroBackdropUrl": null,
+        "titleLogoUrl": null,
+        "hideTitle": false,
+        "focusGifEnabled": false,
+        "focusGifUrl": null,
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "MOVIE",
+            "title": "Yeni Film",
+            "sortBy": "primary_release_date.desc",
+            "tmdbId": null,
+            "filters": {
+              "withGenres": "99,36",
+              "voteCountGte": 5
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "TV",
+            "title": "Yeni Dizi",
+            "sortBy": "first_air_date.desc",
+            "tmdbId": null,
+            "filters": {
+              "withGenres": "99,10768",
+              "voteCountGte": 3
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "MOVIE",
+            "title": "Popüler Film",
+            "sortBy": "popularity.desc",
+            "tmdbId": null,
+            "filters": {
+              "withGenres": "99,36",
+              "voteCountGte": 5
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "TV",
+            "title": "Popüler Dizi",
+            "sortBy": "popularity.desc",
+            "tmdbId": null,
+            "filters": {
+              "withGenres": "99,10768",
+              "voteCountGte": 3
+            }
+          }
+        ]
+      },
+      {
+        "id": "fld-belgesel-bilim",
+        "title": "Bilim & Uzay",
+        "coverImageUrl": "https://raw.githubusercontent.com/Qt3s/nuvio-tr-koleksiyon/main/assets/covers/belgesel-bilim.webp",
+        "heroBackdropUrl": null,
+        "titleLogoUrl": null,
+        "hideTitle": false,
+        "focusGifEnabled": false,
+        "focusGifUrl": null,
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "MOVIE",
+            "title": "Yeni Film",
+            "sortBy": "primary_release_date.desc",
+            "tmdbId": null,
+            "filters": {
+              "withGenres": "99",
+              "withKeywords": "287067|9882",
+              "voteCountGte": 5
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "TV",
+            "title": "Yeni Dizi",
+            "sortBy": "first_air_date.desc",
+            "tmdbId": null,
+            "filters": {
+              "withGenres": "99",
+              "withKeywords": "287067|9882",
+              "voteCountGte": 3
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "MOVIE",
+            "title": "Popüler Film",
+            "sortBy": "popularity.desc",
+            "tmdbId": null,
+            "filters": {
+              "withGenres": "99",
+              "withKeywords": "287067|9882",
+              "voteCountGte": 5
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "TV",
+            "title": "Popüler Dizi",
+            "sortBy": "popularity.desc",
+            "tmdbId": null,
+            "filters": {
+              "withGenres": "99",
+              "withKeywords": "287067|9882",
+              "voteCountGte": 3
+            }
+          }
+        ]
+      },
+      {
+        "id": "fld-belgesel-spor",
+        "title": "Spor",
+        "coverImageUrl": "https://raw.githubusercontent.com/Qt3s/nuvio-tr-koleksiyon/main/assets/covers/belgesel-spor.webp",
+        "heroBackdropUrl": null,
+        "titleLogoUrl": null,
+        "hideTitle": false,
+        "focusGifEnabled": false,
+        "focusGifUrl": null,
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "MOVIE",
+            "title": "Yeni Film",
+            "sortBy": "primary_release_date.desc",
+            "tmdbId": null,
+            "filters": {
+              "withGenres": "99",
+              "withKeywords": "6075|13042|6496",
+              "voteCountGte": 5
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "TV",
+            "title": "Yeni Dizi",
+            "sortBy": "first_air_date.desc",
+            "tmdbId": null,
+            "filters": {
+              "withGenres": "99",
+              "withKeywords": "6075|13042|6496",
+              "voteCountGte": 3
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "MOVIE",
+            "title": "Popüler Film",
+            "sortBy": "popularity.desc",
+            "tmdbId": null,
+            "filters": {
+              "withGenres": "99",
+              "withKeywords": "6075|13042|6496",
+              "voteCountGte": 5
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "TV",
+            "title": "Popüler Dizi",
+            "sortBy": "popularity.desc",
+            "tmdbId": null,
+            "filters": {
+              "withGenres": "99",
+              "withKeywords": "6075|13042|6496",
+              "voteCountGte": 3
+            }
+          }
+        ]
+      },
+      {
+        "id": "fld-belgesel-muzik",
+        "title": "Müzik & Sanat",
+        "coverImageUrl": "https://raw.githubusercontent.com/Qt3s/nuvio-tr-koleksiyon/main/assets/covers/belgesel-muzik.webp",
+        "heroBackdropUrl": null,
+        "titleLogoUrl": null,
+        "hideTitle": false,
+        "focusGifEnabled": false,
+        "focusGifUrl": null,
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "MOVIE",
+            "title": "Yeni Film",
+            "sortBy": "primary_release_date.desc",
+            "tmdbId": null,
+            "filters": {
+              "withGenres": "99,10402",
+              "voteCountGte": 5
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "TV",
+            "title": "Yeni Dizi",
+            "sortBy": "first_air_date.desc",
+            "tmdbId": null,
+            "filters": {
+              "withGenres": "99",
+              "withKeywords": "283297|4048",
+              "voteCountGte": 3
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "MOVIE",
+            "title": "Popüler Film",
+            "sortBy": "popularity.desc",
+            "tmdbId": null,
+            "filters": {
+              "withGenres": "99,10402",
+              "voteCountGte": 5
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "TV",
+            "title": "Popüler Dizi",
+            "sortBy": "popularity.desc",
+            "tmdbId": null,
+            "filters": {
+              "withGenres": "99",
+              "withKeywords": "283297|4048",
+              "voteCountGte": 3
+            }
+          }
+        ]
+      },
+      {
+        "id": "fld-belgesel-biyografi",
+        "title": "Biyografi & Toplum",
+        "coverImageUrl": "https://raw.githubusercontent.com/Qt3s/nuvio-tr-koleksiyon/main/assets/covers/belgesel-biyografi.webp",
+        "heroBackdropUrl": null,
+        "titleLogoUrl": null,
+        "hideTitle": false,
+        "focusGifEnabled": false,
+        "focusGifUrl": null,
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "MOVIE",
+            "title": "Yeni Film",
+            "sortBy": "primary_release_date.desc",
+            "tmdbId": null,
+            "filters": {
+              "withGenres": "99",
+              "withKeywords": "5565|3679",
+              "voteCountGte": 5
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "TV",
+            "title": "Yeni Dizi",
+            "sortBy": "first_air_date.desc",
+            "tmdbId": null,
+            "filters": {
+              "withGenres": "99",
+              "withKeywords": "5565|3679",
+              "voteCountGte": 3
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "MOVIE",
+            "title": "Popüler Film",
+            "sortBy": "popularity.desc",
+            "tmdbId": null,
+            "filters": {
+              "withGenres": "99",
+              "withKeywords": "5565|3679",
+              "voteCountGte": 5
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "TV",
+            "title": "Popüler Dizi",
+            "sortBy": "popularity.desc",
+            "tmdbId": null,
+            "filters": {
+              "withGenres": "99",
+              "withKeywords": "5565|3679",
+              "voteCountGte": 3
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "col-turler",
     "title": "Türler",
     "pinToTop": false,
@@ -1699,66 +2147,6 @@
             "filters": {
               "withGenres": "80",
               "voteCountGte": 30
-            }
-          }
-        ]
-      },
-      {
-        "id": "fld-belgesel",
-        "title": "Belgesel",
-        "coverImageUrl": "https://raw.githubusercontent.com/Qt3s/nuvio-tr-koleksiyon/main/assets/covers/belgesel.webp",
-        "heroBackdropUrl": null,
-        "titleLogoUrl": null,
-        "hideTitle": false,
-        "focusGifEnabled": false,
-        "focusGifUrl": null,
-        "sources": [
-          {
-            "provider": "tmdb",
-            "tmdbSourceType": "DISCOVER",
-            "mediaType": "MOVIE",
-            "title": "Yeni Film",
-            "sortBy": "primary_release_date.desc",
-            "tmdbId": null,
-            "filters": {
-              "withGenres": "99",
-              "voteCountGte": 20
-            }
-          },
-          {
-            "provider": "tmdb",
-            "tmdbSourceType": "DISCOVER",
-            "mediaType": "TV",
-            "title": "Yeni Dizi",
-            "sortBy": "first_air_date.desc",
-            "tmdbId": null,
-            "filters": {
-              "withGenres": "99",
-              "voteCountGte": 15
-            }
-          },
-          {
-            "provider": "tmdb",
-            "tmdbSourceType": "DISCOVER",
-            "mediaType": "MOVIE",
-            "title": "Popüler Film",
-            "sortBy": "popularity.desc",
-            "tmdbId": null,
-            "filters": {
-              "withGenres": "99",
-              "voteCountGte": 20
-            }
-          },
-          {
-            "provider": "tmdb",
-            "tmdbSourceType": "DISCOVER",
-            "mediaType": "TV",
-            "title": "Popüler Dizi",
-            "sortBy": "popularity.desc",
-            "tmdbId": null,
-            "filters": {
-              "withGenres": "99",
-              "voteCountGte": 15
             }
           }
         ]

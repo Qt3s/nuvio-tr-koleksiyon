@@ -2333,42 +2333,42 @@
       "name": "Kanal D",
       "logo": "https://image.tmdb.org/t/p/original/feKY6HaH2FRG3gQ9F7q0EE8rd8P.png",
       "sample_backdrop": "https://image.tmdb.org/t/p/original/3B6KkxzOj3P3zxfPExbbbVXtzeo.jpg",
-      "count": 42
+      "count": 40
     },
     "3093": {
       "id": "3093",
       "name": "Kanal 7",
       "logo": "https://image.tmdb.org/t/p/original/j5sCHmg2vY1sUmgOftAVr7HsuHa.png",
       "sample_backdrop": "https://image.tmdb.org/t/p/original/bhim19hZohZRNNs9fzH0FCnu1n6.jpg",
-      "count": 9
+      "count": 8
     },
     "778": {
       "id": "778",
       "name": "Star TV",
       "logo": "https://image.tmdb.org/t/p/original/qWvC2SCqIGhm7hPGtqaPjL4tPvx.png",
       "sample_backdrop": "https://image.tmdb.org/t/p/original/k75GC46L024L83GVuATYWfZYxJ3.jpg",
-      "count": 48
+      "count": 47
     },
     "36": {
       "id": "36",
       "name": "atv",
       "logo": "https://image.tmdb.org/t/p/original/qCnMXkdER5FYvmy2AGSMnAFH9ue.png",
       "sample_backdrop": "https://image.tmdb.org/t/p/original/puLaqdcTRwFxwv9S3PO6jA3ep7J.jpg",
-      "count": 34
+      "count": 33
     },
     "869": {
       "id": "869",
       "name": "TRT 1",
       "logo": "https://image.tmdb.org/t/p/original/8fbaxxCZinVOqcliL1218MXMhId.png",
       "sample_backdrop": "https://image.tmdb.org/t/p/original/bJxf4Y8UKOBsWoE3gB6N0hfB04G.jpg",
-      "count": 26
+      "count": 28
     },
     "303": {
       "id": "303",
       "name": "FOX",
       "logo": "https://image.tmdb.org/t/p/original/AiTBB9bmnY0F7bMaULSEOtGQYdR.png",
       "sample_backdrop": "https://image.tmdb.org/t/p/original/q0PI5MCG6KvCGPZzIr4nJefZw1h.jpg",
-      "count": 36
+      "count": 34
     },
     "750": {
       "id": "750",
@@ -2382,7 +2382,7 @@
       "name": "YouTube",
       "logo": "https://image.tmdb.org/t/p/original/i9YpTodhXMOAYo0TZrP0UrHeunc.png",
       "sample_backdrop": "https://image.tmdb.org/t/p/original/kJPJhCN76rcyrRYKA2dudK8x81O.jpg",
-      "count": 4
+      "count": 5
     },
     "7380": {
       "id": "7380",
@@ -2396,14 +2396,14 @@
       "name": "TGRT",
       "logo": "https://image.tmdb.org/t/p/original/lybDMY5JWJMniV82qVGPooVZ5Cl.png",
       "sample_backdrop": "https://image.tmdb.org/t/p/original/u12zrpDlxHiQE4DR5OU2Bg2P47S.jpg",
-      "count": 3
+      "count": 2
     },
     "2236": {
       "id": "2236",
       "name": "Kanal 1",
       "logo": "https://image.tmdb.org/t/p/original/ovdg7mo5neFJK4bTkh4Q0JFfd5X.png",
       "sample_backdrop": "https://image.tmdb.org/t/p/original/e6Vf5x3j6pOpbgW5zDE1LR6pdlL.jpg",
-      "count": 2
+      "count": 3
     },
     "2820": {
       "id": "2820",
@@ -2445,14 +2445,7 @@
       "name": "Exxen",
       "logo": "https://image.tmdb.org/t/p/original/4zfhGWmcU1iZzBXam02RWix54FY.png",
       "sample_backdrop": "https://image.tmdb.org/t/p/original/yRfroDcvczmBqyoM0VpTggBG7kO.jpg",
-      "count": 4
-    },
-    "8114": {
-      "id": "8114",
-      "name": "TNT",
-      "logo": "https://image.tmdb.org/t/p/original/wwiushITesfJyNFPP6FadlzaGTm.png",
-      "sample_backdrop": "https://image.tmdb.org/t/p/original/60H7NVQ9W8fto57rD9RbNzR1clu.jpg",
-      "count": 1
+      "count": 5
     },
     "213": {
       "id": "213",
@@ -2461,12 +2454,12 @@
       "sample_backdrop": "https://image.tmdb.org/t/p/original/yazecNX2Zav5b6HopTpdJQUKc3x.jpg",
       "count": 19
     },
-    "4409": {
-      "id": "4409",
-      "name": "GAİN",
-      "logo": "https://image.tmdb.org/t/p/original/jl6MlpZG9y0dHB0FBuzcy3QldvO.png",
-      "sample_backdrop": "https://image.tmdb.org/t/p/original/3awNXEAkCewKiueXU77K06g0vJq.jpg",
-      "count": 5
+    "8114": {
+      "id": "8114",
+      "name": "TNT",
+      "logo": "https://image.tmdb.org/t/p/original/wwiushITesfJyNFPP6FadlzaGTm.png",
+      "sample_backdrop": "https://image.tmdb.org/t/p/original/60H7NVQ9W8fto57rD9RbNzR1clu.jpg",
+      "count": 1
     },
     "2556": {
       "id": "2556",
@@ -2489,19 +2482,19 @@
       "sample_backdrop": "https://image.tmdb.org/t/p/original/sWUHQs8Hv7pCqMEOCXBoYU9wDJZ.jpg",
       "count": 1
     },
-    "2702": {
-      "id": "2702",
-      "name": "TV8",
-      "logo": "https://image.tmdb.org/t/p/original/nX4NrQzkUMjciGpripgTNLMPnJB.png",
-      "sample_backdrop": "https://image.tmdb.org/t/p/original/dyjpEvP9mOc3VZKZZTsh5fIVVmx.jpg",
-      "count": 9
+    "8865": {
+      "id": "8865",
+      "name": "Exxen",
+      "logo": null,
+      "sample_backdrop": "https://image.tmdb.org/t/p/original/pTGCV07qZwEQQIJ9Iet2Eil6Mla.jpg",
+      "count": 1
     },
-    "3183": {
-      "id": "3183",
-      "name": "TRT 2",
-      "logo": "https://image.tmdb.org/t/p/original/ej1K4HtbKkgAipTMPi5WdpsqfVh.png",
-      "sample_backdrop": "https://image.tmdb.org/t/p/original/yQkTGHb0ukDJSsp7JUBcFgkkJqI.jpg",
-      "count": 2
+    "4409": {
+      "id": "4409",
+      "name": "GAİN",
+      "logo": "https://image.tmdb.org/t/p/original/jl6MlpZG9y0dHB0FBuzcy3QldvO.png",
+      "sample_backdrop": "https://image.tmdb.org/t/p/original/3awNXEAkCewKiueXU77K06g0vJq.jpg",
+      "count": 5
     },
     "5615": {
       "id": "5615",
@@ -2516,6 +2509,13 @@
       "logo": "https://image.tmdb.org/t/p/original/3nBQEX5LMCM0wrXbsL6M7dIKAXy.png",
       "sample_backdrop": "https://image.tmdb.org/t/p/original/8qGdsEdvyGGxF8taEFetsJuOdM3.jpg",
       "count": 1
+    },
+    "2702": {
+      "id": "2702",
+      "name": "TV8",
+      "logo": "https://image.tmdb.org/t/p/original/nX4NrQzkUMjciGpripgTNLMPnJB.png",
+      "sample_backdrop": "https://image.tmdb.org/t/p/original/dyjpEvP9mOc3VZKZZTsh5fIVVmx.jpg",
+      "count": 8
     },
     "7986": {
       "id": "7986",
@@ -2544,6 +2544,13 @@
       "logo": "https://image.tmdb.org/t/p/original/fdiJf9mRgm3DGjOuM3IDC5qaU0A.png",
       "sample_backdrop": "https://image.tmdb.org/t/p/original/FOfZFc6tciIpQTafHfuWwr6A3m.jpg",
       "count": 4
+    },
+    "3183": {
+      "id": "3183",
+      "name": "TRT 2",
+      "logo": "https://image.tmdb.org/t/p/original/ej1K4HtbKkgAipTMPi5WdpsqfVh.png",
+      "sample_backdrop": "https://image.tmdb.org/t/p/original/yQkTGHb0ukDJSsp7JUBcFgkkJqI.jpg",
+      "count": 1
     },
     "2739": {
       "id": "2739",
