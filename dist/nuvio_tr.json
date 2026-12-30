@@ -10,7 +10,7 @@
       {
         "id": "fld-gundem-yeni-film",
         "title": "Yeni Film",
-        "coverImageUrl": null,
+        "coverImageUrl": "https://raw.githubusercontent.com/Qt3s/nuvio-tr-koleksiyon/main/assets/covers/gundem-yeni-film.webp",
         "heroBackdropUrl": null,
         "titleLogoUrl": null,
         "hideTitle": false,
@@ -33,7 +33,7 @@
       {
         "id": "fld-gundem-yeni-dizi",
         "title": "Yeni Dizi",
-        "coverImageUrl": null,
+        "coverImageUrl": "https://raw.githubusercontent.com/Qt3s/nuvio-tr-koleksiyon/main/assets/covers/gundem-yeni-dizi.webp",
         "heroBackdropUrl": null,
         "titleLogoUrl": null,
         "hideTitle": false,
@@ -56,7 +56,7 @@
       {
         "id": "fld-gundem-populer-film",
         "title": "Popüler Film",
-        "coverImageUrl": null,
+        "coverImageUrl": "https://raw.githubusercontent.com/Qt3s/nuvio-tr-koleksiyon/main/assets/covers/gundem-populer-film.webp",
         "heroBackdropUrl": null,
         "titleLogoUrl": null,
         "hideTitle": false,
@@ -79,7 +79,7 @@
       {
         "id": "fld-gundem-populer-dizi",
         "title": "Popüler Dizi",
-        "coverImageUrl": null,
+        "coverImageUrl": "https://raw.githubusercontent.com/Qt3s/nuvio-tr-koleksiyon/main/assets/covers/gundem-populer-dizi.webp",
         "heroBackdropUrl": null,
         "titleLogoUrl": null,
         "hideTitle": false,
@@ -112,7 +112,7 @@
       {
         "id": "fld-yerli-yeni-film",
         "title": "Yeni Film",
-        "coverImageUrl": null,
+        "coverImageUrl": "https://raw.githubusercontent.com/Qt3s/nuvio-tr-koleksiyon/main/assets/covers/yerli-yeni-film.webp",
         "heroBackdropUrl": null,
         "titleLogoUrl": null,
         "hideTitle": false,
@@ -136,7 +136,7 @@
       {
         "id": "fld-yerli-yeni-dizi",
         "title": "Yeni Dizi",
-        "coverImageUrl": null,
+        "coverImageUrl": "https://raw.githubusercontent.com/Qt3s/nuvio-tr-koleksiyon/main/assets/covers/yerli-yeni-dizi.webp",
         "heroBackdropUrl": null,
         "titleLogoUrl": null,
         "hideTitle": false,
@@ -159,7 +159,7 @@
       {
         "id": "fld-yerli-populer-film",
         "title": "Popüler Film",
-        "coverImageUrl": null,
+        "coverImageUrl": "https://raw.githubusercontent.com/Qt3s/nuvio-tr-koleksiyon/main/assets/covers/yerli-populer-film.webp",
         "heroBackdropUrl": null,
         "titleLogoUrl": null,
         "hideTitle": false,
@@ -183,7 +183,7 @@
       {
         "id": "fld-yerli-populer-dizi",
         "title": "Popüler Dizi",
-        "coverImageUrl": null,
+        "coverImageUrl": "https://raw.githubusercontent.com/Qt3s/nuvio-tr-koleksiyon/main/assets/covers/yerli-populer-dizi.webp",
         "heroBackdropUrl": null,
         "titleLogoUrl": null,
         "hideTitle": false,
@@ -1342,7 +1342,7 @@
       {
         "id": "fld-aksiyon",
         "title": "Aksiyon",
-        "coverImageUrl": null,
+        "coverImageUrl": "https://raw.githubusercontent.com/Qt3s/nuvio-tr-koleksiyon/main/assets/covers/aksiyon.webp",
         "heroBackdropUrl": null,
         "titleLogoUrl": null,
         "hideTitle": false,
@@ -1402,7 +1402,7 @@
       {
         "id": "fld-macera",
         "title": "Macera",
-        "coverImageUrl": null,
+        "coverImageUrl": "https://raw.githubusercontent.com/Qt3s/nuvio-tr-koleksiyon/main/assets/covers/macera.webp",
         "heroBackdropUrl": null,
         "titleLogoUrl": null,
         "hideTitle": false,
@@ -1462,7 +1462,7 @@
       {
         "id": "fld-animasyon",
         "title": "Animasyon",
-        "coverImageUrl": null,
+        "coverImageUrl": "https://raw.githubusercontent.com/Qt3s/nuvio-tr-koleksiyon/main/assets/covers/animasyon.webp",
         "heroBackdropUrl": null,
         "titleLogoUrl": null,
         "hideTitle": false,
@@ -1522,7 +1522,7 @@
       {
         "id": "fld-anime",
         "title": "Anime",
-        "coverImageUrl": null,
+        "coverImageUrl": "https://raw.githubusercontent.com/Qt3s/nuvio-tr-koleksiyon/main/assets/covers/anime.webp",
         "heroBackdropUrl": null,
         "titleLogoUrl": null,
         "hideTitle": false,
@@ -1586,7 +1586,7 @@
       {
         "id": "fld-komedi",
         "title": "Komedi",
-        "coverImageUrl": null,
+        "coverImageUrl": "https://raw.githubusercontent.com/Qt3s/nuvio-tr-koleksiyon/main/assets/covers/komedi.webp",
         "heroBackdropUrl": null,
         "titleLogoUrl": null,
         "hideTitle": false,
@@ -1646,7 +1646,7 @@
       {
         "id": "fld-suc",
         "title": "Suç",
-        "coverImageUrl": null,
+        "coverImageUrl": "https://raw.githubusercontent.com/Qt3s/nuvio-tr-koleksiyon/main/assets/covers/suc.webp",
         "heroBackdropUrl": null,
         "titleLogoUrl": null,
         "hideTitle": false,
@@ -1706,7 +1706,7 @@
       {
         "id": "fld-belgesel",
         "title": "Belgesel",
-        "coverImageUrl": null,
+        "coverImageUrl": "https://raw.githubusercontent.com/Qt3s/nuvio-tr-koleksiyon/main/assets/covers/belgesel.webp",
         "heroBackdropUrl": null,
         "titleLogoUrl": null,
         "hideTitle": false,
@@ -1766,7 +1766,7 @@
       {
         "id": "fld-dram",
         "title": "Dram",
-        "coverImageUrl": null,
+        "coverImageUrl": "https://raw.githubusercontent.com/Qt3s/nuvio-tr-koleksiyon/main/assets/covers/dram.webp",
         "heroBackdropUrl": null,
         "titleLogoUrl": null,
         "hideTitle": false,
@@ -1826,7 +1826,7 @@
       {
         "id": "fld-aile",
         "title": "Aile",
-        "coverImageUrl": null,
+        "coverImageUrl": "https://raw.githubusercontent.com/Qt3s/nuvio-tr-koleksiyon/main/assets/covers/aile.webp",
         "heroBackdropUrl": null,
         "titleLogoUrl": null,
         "hideTitle": false,
@@ -1886,7 +1886,7 @@
       {
         "id": "fld-fantastik",
         "title": "Fantastik",
-        "coverImageUrl": null,
+        "coverImageUrl": "https://raw.githubusercontent.com/Qt3s/nuvio-tr-koleksiyon/main/assets/covers/fantastik.webp",
         "heroBackdropUrl": null,
         "titleLogoUrl": null,
         "hideTitle": false,
@@ -1946,7 +1946,7 @@
       {
         "id": "fld-tarih",
         "title": "Tarih",
-        "coverImageUrl": null,
+        "coverImageUrl": "https://raw.githubusercontent.com/Qt3s/nuvio-tr-koleksiyon/main/assets/covers/tarih.webp",
         "heroBackdropUrl": null,
         "titleLogoUrl": null,
         "hideTitle": false,
@@ -1982,7 +1982,7 @@
       {
         "id": "fld-korku",
         "title": "Korku",
-        "coverImageUrl": null,
+        "coverImageUrl": "https://raw.githubusercontent.com/Qt3s/nuvio-tr-koleksiyon/main/assets/covers/korku.webp",
         "heroBackdropUrl": null,
         "titleLogoUrl": null,
         "hideTitle": false,
@@ -2018,7 +2018,7 @@
       {
         "id": "fld-muzik",
         "title": "Müzik",
-        "coverImageUrl": null,
+        "coverImageUrl": "https://raw.githubusercontent.com/Qt3s/nuvio-tr-koleksiyon/main/assets/covers/muzik.webp",
         "heroBackdropUrl": null,
         "titleLogoUrl": null,
         "hideTitle": false,
@@ -2054,7 +2054,7 @@
       {
         "id": "fld-gizem",
         "title": "Gizem",
-        "coverImageUrl": null,
+        "coverImageUrl": "https://raw.githubusercontent.com/Qt3s/nuvio-tr-koleksiyon/main/assets/covers/gizem.webp",
         "heroBackdropUrl": null,
         "titleLogoUrl": null,
         "hideTitle": false,
@@ -2114,7 +2114,7 @@
       {
         "id": "fld-romantik",
         "title": "Romantik",
-        "coverImageUrl": null,
+        "coverImageUrl": "https://raw.githubusercontent.com/Qt3s/nuvio-tr-koleksiyon/main/assets/covers/romantik.webp",
         "heroBackdropUrl": null,
         "titleLogoUrl": null,
         "hideTitle": false,
@@ -2150,7 +2150,7 @@
       {
         "id": "fld-bilimkurgu",
         "title": "Bilim Kurgu",
-        "coverImageUrl": null,
+        "coverImageUrl": "https://raw.githubusercontent.com/Qt3s/nuvio-tr-koleksiyon/main/assets/covers/bilimkurgu.webp",
         "heroBackdropUrl": null,
         "titleLogoUrl": null,
         "hideTitle": false,
@@ -2210,7 +2210,7 @@
       {
         "id": "fld-gerilim",
         "title": "Gerilim",
-        "coverImageUrl": null,
+        "coverImageUrl": "https://raw.githubusercontent.com/Qt3s/nuvio-tr-koleksiyon/main/assets/covers/gerilim.webp",
         "heroBackdropUrl": null,
         "titleLogoUrl": null,
         "hideTitle": false,
@@ -2246,7 +2246,7 @@
       {
         "id": "fld-savas",
         "title": "Savaş",
-        "coverImageUrl": null,
+        "coverImageUrl": "https://raw.githubusercontent.com/Qt3s/nuvio-tr-koleksiyon/main/assets/covers/savas.webp",
         "heroBackdropUrl": null,
         "titleLogoUrl": null,
         "hideTitle": false,
@@ -2306,7 +2306,7 @@
       {
         "id": "fld-western",
         "title": "Western",
-        "coverImageUrl": null,
+        "coverImageUrl": "https://raw.githubusercontent.com/Qt3s/nuvio-tr-koleksiyon/main/assets/covers/western.webp",
         "heroBackdropUrl": null,
         "titleLogoUrl": null,
         "hideTitle": false,
@@ -2366,7 +2366,7 @@
       {
         "id": "fld-reality",
         "title": "Reality",
-        "coverImageUrl": null,
+        "coverImageUrl": "https://raw.githubusercontent.com/Qt3s/nuvio-tr-koleksiyon/main/assets/covers/reality.webp",
         "heroBackdropUrl": null,
         "titleLogoUrl": null,
         "hideTitle": false,

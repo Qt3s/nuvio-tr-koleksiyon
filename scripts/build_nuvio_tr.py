@@ -310,6 +310,34 @@ def build():
 
     col_global = collection_obj("col-global-platformlar", "Global Platformlar", global_folders)
 
+# 4.5) Belgeseller
+    col_docs = collection_obj(
+        "col-belgeseller",
+        "Belgeseller",
+        [
+            folder_obj(
+                "belgesel-populer-dizi",
+                "Popüler Belgesel Serileri",
+                [tmdb_source("Popüler Belgesel Serileri", "TV", "popularity.desc", {"withGenres": "99", "voteCountGte": 20})],
+            ),
+            folder_obj(
+                "belgesel-yeni-dizi",
+                "Yeni Belgesel Serileri",
+                [tmdb_source("Yeni Belgesel Serileri", "TV", "first_air_date.desc", {"withGenres": "99", "voteCountGte": 5})],
+            ),
+            folder_obj(
+                "belgesel-populer-film",
+                "Popüler Belgesel Filmleri",
+                [tmdb_source("Popüler Belgesel Filmleri", "MOVIE", "popularity.desc", {"withGenres": "99", "voteCountGte": 30})],
+            ),
+            folder_obj(
+                "belgesel-yeni-film",
+                "Yeni Belgesel Filmleri",
+                [tmdb_source("Yeni Belgesel Filmleri", "MOVIE", "primary_release_date.desc", {"withGenres": "99", "voteCountGte": 10})],
+            ),
+        ],
+    )
+
     # 5) Türler (Kaptain gibi ayrı ayrı, 4'lü yapı)
     genre_defs = [
         ("aksiyon", "Aksiyon", {"withGenres": "28", "voteCountGte": 50}, {"withGenres": "10759", "voteCountGte": 30}),
