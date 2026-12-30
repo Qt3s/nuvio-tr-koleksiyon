@@ -238,18 +238,6 @@
           {
             "provider": "tmdb",
             "tmdbSourceType": "DISCOVER",
-            "mediaType": "TV",
-            "title": "Yeni Dizi",
-            "sortBy": "first_air_date.desc",
-            "tmdbId": null,
-            "filters": {
-              "withWatchProviders": "2235",
-              "watchRegion": "TR"
-            }
-          },
-          {
-            "provider": "tmdb",
-            "tmdbSourceType": "DISCOVER",
             "mediaType": "MOVIE",
             "title": "Popüler Film",
             "sortBy": "popularity.desc",
@@ -263,12 +251,22 @@
             "provider": "tmdb",
             "tmdbSourceType": "DISCOVER",
             "mediaType": "TV",
+            "title": "Yeni Dizi",
+            "sortBy": "first_air_date.desc",
+            "tmdbId": null,
+            "filters": {
+              "withNetworks": "6854"
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "TV",
             "title": "Popüler Dizi",
             "sortBy": "popularity.desc",
             "tmdbId": null,
             "filters": {
-              "withWatchProviders": "2235",
-              "watchRegion": "TR"
+              "withNetworks": "6854"
             }
           }
         ]
@@ -332,18 +330,6 @@
           {
             "provider": "tmdb",
             "tmdbSourceType": "DISCOVER",
-            "mediaType": "TV",
-            "title": "Yeni Dizi",
-            "sortBy": "first_air_date.desc",
-            "tmdbId": null,
-            "filters": {
-              "withWatchProviders": "1791",
-              "watchRegion": "TR"
-            }
-          },
-          {
-            "provider": "tmdb",
-            "tmdbSourceType": "DISCOVER",
             "mediaType": "MOVIE",
             "title": "Popüler Film",
             "sortBy": "popularity.desc",
@@ -357,12 +343,22 @@
             "provider": "tmdb",
             "tmdbSourceType": "DISCOVER",
             "mediaType": "TV",
+            "title": "Yeni Dizi",
+            "sortBy": "first_air_date.desc",
+            "tmdbId": null,
+            "filters": {
+              "withNetworks": "4405"
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "TV",
             "title": "Popüler Dizi",
             "sortBy": "popularity.desc",
             "tmdbId": null,
             "filters": {
-              "withWatchProviders": "1791",
-              "watchRegion": "TR"
+              "withNetworks": "4405"
             }
           }
         ]
@@ -392,18 +388,6 @@
           {
             "provider": "tmdb",
             "tmdbSourceType": "DISCOVER",
-            "mediaType": "TV",
-            "title": "Yeni Dizi",
-            "sortBy": "first_air_date.desc",
-            "tmdbId": null,
-            "filters": {
-              "withWatchProviders": "342",
-              "watchRegion": "TR"
-            }
-          },
-          {
-            "provider": "tmdb",
-            "tmdbSourceType": "DISCOVER",
             "mediaType": "MOVIE",
             "title": "Popüler Film",
             "sortBy": "popularity.desc",
@@ -417,12 +401,22 @@
             "provider": "tmdb",
             "tmdbSourceType": "DISCOVER",
             "mediaType": "TV",
+            "title": "Yeni Dizi",
+            "sortBy": "first_air_date.desc",
+            "tmdbId": null,
+            "filters": {
+              "withNetworks": "1925"
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "TV",
             "title": "Popüler Dizi",
             "sortBy": "popularity.desc",
             "tmdbId": null,
             "filters": {
-              "withWatchProviders": "342",
-              "watchRegion": "TR"
+              "withNetworks": "1925"
             }
           }
         ]
@@ -452,18 +446,6 @@
           {
             "provider": "tmdb",
             "tmdbSourceType": "DISCOVER",
-            "mediaType": "TV",
-            "title": "Yeni Dizi",
-            "sortBy": "first_air_date.desc",
-            "tmdbId": null,
-            "filters": {
-              "withWatchProviders": "1826",
-              "watchRegion": "TR"
-            }
-          },
-          {
-            "provider": "tmdb",
-            "tmdbSourceType": "DISCOVER",
             "mediaType": "MOVIE",
             "title": "Popüler Film",
             "sortBy": "popularity.desc",
@@ -477,12 +459,22 @@
             "provider": "tmdb",
             "tmdbSourceType": "DISCOVER",
             "mediaType": "TV",
+            "title": "Yeni Dizi",
+            "sortBy": "first_air_date.desc",
+            "tmdbId": null,
+            "filters": {
+              "withNetworks": "6972"
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "TV",
             "title": "Popüler Dizi",
             "sortBy": "popularity.desc",
             "tmdbId": null,
             "filters": {
-              "withWatchProviders": "1826",
-              "watchRegion": "TR"
+              "withNetworks": "6972"
             }
           }
         ]
@@ -500,7 +492,7 @@
       {
         "id": "fld-netflix",
         "title": "Netflix",
-        "coverImageUrl": "https://image.tmdb.org/t/p/original/gkBLKY6aHLKHmlyUlZW21l6hW4X.png",
+        "coverImageUrl": "https://raw.githubusercontent.com/Qt3s/nuvio-tr-koleksiyon/main/assets/covers/netflix.webp",
         "heroBackdropUrl": null,
         "titleLogoUrl": null,
         "hideTitle": false,
@@ -560,7 +552,7 @@
       {
         "id": "fld-disney",
         "title": "Disney+",
-        "coverImageUrl": "https://image.tmdb.org/t/p/original/iLCmLLMD70OxdD9URgc9pHUpwV.png",
+        "coverImageUrl": "https://raw.githubusercontent.com/Qt3s/nuvio-tr-koleksiyon/main/assets/covers/disney.webp",
         "heroBackdropUrl": null,
         "titleLogoUrl": null,
         "hideTitle": false,
@@ -620,7 +612,7 @@
       {
         "id": "fld-prime",
         "title": "Amazon Prime Video",
-        "coverImageUrl": "https://image.tmdb.org/t/p/original/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png",
+        "coverImageUrl": "https://raw.githubusercontent.com/Qt3s/nuvio-tr-koleksiyon/main/assets/covers/prime.webp",
         "heroBackdropUrl": null,
         "titleLogoUrl": null,
         "hideTitle": false,
@@ -680,7 +672,7 @@
       {
         "id": "fld-hbomax",
         "title": "HBO Max",
-        "coverImageUrl": "https://image.tmdb.org/t/p/original/726xnvmkuvv7jkz1byAdffROEX4.png",
+        "coverImageUrl": "https://raw.githubusercontent.com/Qt3s/nuvio-tr-koleksiyon/main/assets/covers/hbomax.webp",
         "heroBackdropUrl": null,
         "titleLogoUrl": null,
         "hideTitle": false,
@@ -800,7 +792,7 @@
       {
         "id": "fld-hulu",
         "title": "Hulu",
-        "coverImageUrl": "https://image.tmdb.org/t/p/original/liS0wrb71JJQaA3aAx1CqdXl04v.png",
+        "coverImageUrl": "https://raw.githubusercontent.com/Qt3s/nuvio-tr-koleksiyon/main/assets/covers/hulu.webp",
         "heroBackdropUrl": null,
         "titleLogoUrl": null,
         "hideTitle": false,
@@ -860,7 +852,7 @@
       {
         "id": "fld-paramount",
         "title": "Paramount+",
-        "coverImageUrl": "https://image.tmdb.org/t/p/original/g4Y6n2mUMQbkhEVvZwMKBLLRRTU.png",
+        "coverImageUrl": "https://raw.githubusercontent.com/Qt3s/nuvio-tr-koleksiyon/main/assets/covers/paramount.webp",
         "heroBackdropUrl": null,
         "titleLogoUrl": null,
         "hideTitle": false,
@@ -920,7 +912,7 @@
       {
         "id": "fld-peacock",
         "title": "Peacock",
-        "coverImageUrl": "https://image.tmdb.org/t/p/original/2ugN55zrPQldjWB3nATmI0Gq0Gx.png",
+        "coverImageUrl": "https://raw.githubusercontent.com/Qt3s/nuvio-tr-koleksiyon/main/assets/covers/peacock.webp",
         "heroBackdropUrl": null,
         "titleLogoUrl": null,
         "hideTitle": false,
@@ -980,7 +972,7 @@
       {
         "id": "fld-crunchyroll",
         "title": "Crunchyroll",
-        "coverImageUrl": "https://image.tmdb.org/t/p/original/9TI3yfZq3DrTtLFKD7nNULgOLCf.png",
+        "coverImageUrl": "https://raw.githubusercontent.com/Qt3s/nuvio-tr-koleksiyon/main/assets/covers/crunchyroll.webp",
         "heroBackdropUrl": null,
         "titleLogoUrl": null,
         "hideTitle": false,
@@ -1040,7 +1032,7 @@
       {
         "id": "fld-mubi",
         "title": "MUBI",
-        "coverImageUrl": "https://image.tmdb.org/t/p/original/qghA6M8Gz8laDKFWiHiISXNM5GH.png",
+        "coverImageUrl": "https://raw.githubusercontent.com/Qt3s/nuvio-tr-koleksiyon/main/assets/covers/mubi.webp",
         "heroBackdropUrl": null,
         "titleLogoUrl": null,
         "hideTitle": false,
@@ -1100,7 +1092,7 @@
       {
         "id": "fld-starz",
         "title": "Starz",
-        "coverImageUrl": "https://image.tmdb.org/t/p/original/zkkd3PT46wNOzXRXm2ECvqrIFam.png",
+        "coverImageUrl": "https://raw.githubusercontent.com/Qt3s/nuvio-tr-koleksiyon/main/assets/covers/starz.webp",
         "heroBackdropUrl": null,
         "titleLogoUrl": null,
         "hideTitle": false,
@@ -1280,7 +1272,7 @@
       {
         "id": "fld-tubi",
         "title": "Tubi",
-        "coverImageUrl": "https://image.tmdb.org/t/p/original/ixAeKfzAiL6N0ksQ7SlDHNZ1OuT.png",
+        "coverImageUrl": "https://raw.githubusercontent.com/Qt3s/nuvio-tr-koleksiyon/main/assets/covers/tubi.webp",
         "heroBackdropUrl": null,
         "titleLogoUrl": null,
         "hideTitle": false,
