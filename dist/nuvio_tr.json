@@ -216,10 +216,10 @@
       {
         "id": "fld-tabii",
         "title": "Tabii",
-        "coverImageUrl": "https://image.tmdb.org/t/p/original/coMlFw0TyhSsjYymg1TDagVHFNH.png",
+        "coverImageUrl": "https://raw.githubusercontent.com/Qt3s/nuvio-tr-koleksiyon/main/assets/covers/tabii.png",
         "heroBackdropUrl": "https://image.tmdb.org/t/p/original/t3Vrn4kcAi2HU7dEHrwD1DeAjIx.jpg",
         "titleLogoUrl": null,
-        "hideTitle": false,
+        "hideTitle": true,
         "focusGifEnabled": false,
         "focusGifUrl": null,
         "sources": [
@@ -276,10 +276,10 @@
       {
         "id": "fld-gain",
         "title": "GAIN",
-        "coverImageUrl": "https://image.tmdb.org/t/p/original/jl6MlpZG9y0dHB0FBuzcy3QldvO.png",
+        "coverImageUrl": "https://raw.githubusercontent.com/Qt3s/nuvio-tr-koleksiyon/main/assets/covers/gain.png",
         "heroBackdropUrl": "https://image.tmdb.org/t/p/original/3awNXEAkCewKiueXU77K06g0vJq.jpg",
         "titleLogoUrl": null,
-        "hideTitle": false,
+        "hideTitle": true,
         "focusGifEnabled": false,
         "focusGifUrl": null,
         "sources": [
@@ -310,10 +310,10 @@
       {
         "id": "fld-exxen",
         "title": "Exxen",
-        "coverImageUrl": "https://image.tmdb.org/t/p/original/aCIxr5xFhKXZ6H07JSVmdlQRnNE.png",
+        "coverImageUrl": "https://raw.githubusercontent.com/Qt3s/nuvio-tr-koleksiyon/main/assets/covers/exxen.png",
         "heroBackdropUrl": "https://image.tmdb.org/t/p/original/yRfroDcvczmBqyoM0VpTggBG7kO.jpg",
         "titleLogoUrl": null,
-        "hideTitle": false,
+        "hideTitle": true,
         "focusGifEnabled": false,
         "focusGifUrl": null,
         "sources": [
@@ -430,10 +430,10 @@
       {
         "id": "fld-tod",
         "title": "TOD",
-        "coverImageUrl": "https://image.tmdb.org/t/p/original/eiCuN1MX27vmKxhZ5Btwshf9zD5.png",
+        "coverImageUrl": "https://raw.githubusercontent.com/Qt3s/nuvio-tr-koleksiyon/main/assets/covers/tod.png",
         "heroBackdropUrl": "https://image.tmdb.org/t/p/original/qxdIeeXB7IlZO9lKaAxpoDXY2Bv.jpg",
         "titleLogoUrl": null,
-        "hideTitle": false,
+        "hideTitle": true,
         "focusGifEnabled": false,
         "focusGifUrl": null,
         "sources": [
@@ -503,9 +503,9 @@
         "coverImageUrl": "https://image.tmdb.org/t/p/original/gkBLKY6aHLKHmlyUlZW21l6hW4X.png",
         "heroBackdropUrl": null,
         "titleLogoUrl": null,
-        "hideTitle": false,
-        "focusGifEnabled": false,
-        "focusGifUrl": null,
+        "hideTitle": true,
+        "focusGifEnabled": true,
+        "focusGifUrl": "https://raw.githubusercontent.com/Qt3s/nuvio-tr-koleksiyon/main/assets/animations/netflix.webp",
         "sources": [
           {
             "provider": "tmdb",
@@ -563,9 +563,9 @@
         "coverImageUrl": "https://image.tmdb.org/t/p/original/iLCmLLMD70OxdD9URgc9pHUpwV.png",
         "heroBackdropUrl": null,
         "titleLogoUrl": null,
-        "hideTitle": false,
-        "focusGifEnabled": false,
-        "focusGifUrl": null,
+        "hideTitle": true,
+        "focusGifEnabled": true,
+        "focusGifUrl": "https://raw.githubusercontent.com/Qt3s/nuvio-tr-koleksiyon/main/assets/animations/disney.webp",
         "sources": [
           {
             "provider": "tmdb",
@@ -623,9 +623,9 @@
         "coverImageUrl": "https://image.tmdb.org/t/p/original/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png",
         "heroBackdropUrl": null,
         "titleLogoUrl": null,
-        "hideTitle": false,
-        "focusGifEnabled": false,
-        "focusGifUrl": null,
+        "hideTitle": true,
+        "focusGifEnabled": true,
+        "focusGifUrl": "https://raw.githubusercontent.com/Qt3s/nuvio-tr-koleksiyon/main/assets/animations/prime.webp",
         "sources": [
           {
             "provider": "tmdb",
@@ -683,9 +683,9 @@
         "coverImageUrl": "https://image.tmdb.org/t/p/original/726xnvmkuvv7jkz1byAdffROEX4.png",
         "heroBackdropUrl": null,
         "titleLogoUrl": null,
-        "hideTitle": false,
-        "focusGifEnabled": false,
-        "focusGifUrl": null,
+        "hideTitle": true,
+        "focusGifEnabled": true,
+        "focusGifUrl": "https://raw.githubusercontent.com/Qt3s/nuvio-tr-koleksiyon/main/assets/animations/hbomax.webp",
         "sources": [
           {
             "provider": "tmdb",
@@ -803,9 +803,9 @@
         "coverImageUrl": "https://image.tmdb.org/t/p/original/liS0wrb71JJQaA3aAx1CqdXl04v.png",
         "heroBackdropUrl": null,
         "titleLogoUrl": null,
-        "hideTitle": false,
-        "focusGifEnabled": false,
-        "focusGifUrl": null,
+        "hideTitle": true,
+        "focusGifEnabled": true,
+        "focusGifUrl": "https://raw.githubusercontent.com/Qt3s/nuvio-tr-koleksiyon/main/assets/animations/hulu.webp",
         "sources": [
           {
             "provider": "tmdb",
@@ -863,9 +863,9 @@
         "coverImageUrl": "https://image.tmdb.org/t/p/original/g4Y6n2mUMQbkhEVvZwMKBLLRRTU.png",
         "heroBackdropUrl": null,
         "titleLogoUrl": null,
-        "hideTitle": false,
-        "focusGifEnabled": false,
-        "focusGifUrl": null,
+        "hideTitle": true,
+        "focusGifEnabled": true,
+        "focusGifUrl": "https://raw.githubusercontent.com/Qt3s/nuvio-tr-koleksiyon/main/assets/animations/paramount.webp",
         "sources": [
           {
             "provider": "tmdb",
@@ -923,9 +923,9 @@
         "coverImageUrl": "https://image.tmdb.org/t/p/original/2ugN55zrPQldjWB3nATmI0Gq0Gx.png",
         "heroBackdropUrl": null,
         "titleLogoUrl": null,
-        "hideTitle": false,
-        "focusGifEnabled": false,
-        "focusGifUrl": null,
+        "hideTitle": true,
+        "focusGifEnabled": true,
+        "focusGifUrl": "https://raw.githubusercontent.com/Qt3s/nuvio-tr-koleksiyon/main/assets/animations/peacock.webp",
         "sources": [
           {
             "provider": "tmdb",
@@ -983,9 +983,9 @@
         "coverImageUrl": "https://image.tmdb.org/t/p/original/9TI3yfZq3DrTtLFKD7nNULgOLCf.png",
         "heroBackdropUrl": null,
         "titleLogoUrl": null,
-        "hideTitle": false,
-        "focusGifEnabled": false,
-        "focusGifUrl": null,
+        "hideTitle": true,
+        "focusGifEnabled": true,
+        "focusGifUrl": "https://raw.githubusercontent.com/Qt3s/nuvio-tr-koleksiyon/main/assets/animations/crunchyroll.webp",
         "sources": [
           {
             "provider": "tmdb",
@@ -1043,9 +1043,9 @@
         "coverImageUrl": "https://image.tmdb.org/t/p/original/qghA6M8Gz8laDKFWiHiISXNM5GH.png",
         "heroBackdropUrl": null,
         "titleLogoUrl": null,
-        "hideTitle": false,
-        "focusGifEnabled": false,
-        "focusGifUrl": null,
+        "hideTitle": true,
+        "focusGifEnabled": true,
+        "focusGifUrl": "https://raw.githubusercontent.com/Qt3s/nuvio-tr-koleksiyon/main/assets/animations/mubi.webp",
         "sources": [
           {
             "provider": "tmdb",
@@ -1103,9 +1103,9 @@
         "coverImageUrl": "https://image.tmdb.org/t/p/original/zkkd3PT46wNOzXRXm2ECvqrIFam.png",
         "heroBackdropUrl": null,
         "titleLogoUrl": null,
-        "hideTitle": false,
-        "focusGifEnabled": false,
-        "focusGifUrl": null,
+        "hideTitle": true,
+        "focusGifEnabled": true,
+        "focusGifUrl": "https://raw.githubusercontent.com/Qt3s/nuvio-tr-koleksiyon/main/assets/animations/starz.webp",
         "sources": [
           {
             "provider": "tmdb",
@@ -1343,9 +1343,9 @@
         "coverImageUrl": "https://image.tmdb.org/t/p/original/ixAeKfzAiL6N0ksQ7SlDHNZ1OuT.png",
         "heroBackdropUrl": null,
         "titleLogoUrl": null,
-        "hideTitle": false,
-        "focusGifEnabled": false,
-        "focusGifUrl": null,
+        "hideTitle": true,
+        "focusGifEnabled": true,
+        "focusGifUrl": "https://raw.githubusercontent.com/Qt3s/nuvio-tr-koleksiyon/main/assets/animations/tubi.webp",
         "sources": [
           {
             "provider": "tmdb",

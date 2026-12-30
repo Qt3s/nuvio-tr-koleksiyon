@@ -6,7 +6,9 @@ import urllib.request
 TMDB_API_KEY = os.environ["TMDB_API_KEY"]
 GITHUB_USER = "KULLANICI_ADIN"  # <-- Kendi GitHub kullanıcı adını yaz
 GITHUB_REPO = "nuvio-tr-koleksiyon"
-ASSETS_BASE_URL = f"https://{GITHUB_USER}.github.io/{GITHUB_REPO}/assets"
+ASSETS_BASE_URL = (
+    "https://raw.githubusercontent.com/Qt3s/nuvio-tr-koleksiyon/main/assets"
+)
 
 BASE_URL = "https://api.themoviedb.org/3"
 os.makedirs("dist", exist_ok=True)

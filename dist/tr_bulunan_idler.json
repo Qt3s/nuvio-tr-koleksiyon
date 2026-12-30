@@ -2326,14 +2326,14 @@
       "name": "tabii",
       "logo": "https://image.tmdb.org/t/p/original/fgz7CR1S4zMhND86zVwgKCOhCj4.png",
       "sample_backdrop": "https://image.tmdb.org/t/p/original/t3Vrn4kcAi2HU7dEHrwD1DeAjIx.jpg",
-      "count": 2
+      "count": 3
     },
     "439": {
       "id": "439",
       "name": "Kanal D",
       "logo": "https://image.tmdb.org/t/p/original/feKY6HaH2FRG3gQ9F7q0EE8rd8P.png",
       "sample_backdrop": "https://image.tmdb.org/t/p/original/3B6KkxzOj3P3zxfPExbbbVXtzeo.jpg",
-      "count": 38
+      "count": 36
     },
     "3093": {
       "id": "3093",
@@ -2347,35 +2347,35 @@
       "name": "Star TV",
       "logo": "https://image.tmdb.org/t/p/original/qWvC2SCqIGhm7hPGtqaPjL4tPvx.png",
       "sample_backdrop": "https://image.tmdb.org/t/p/original/k75GC46L024L83GVuATYWfZYxJ3.jpg",
-      "count": 42
+      "count": 41
     },
     "36": {
       "id": "36",
       "name": "atv",
       "logo": "https://image.tmdb.org/t/p/original/qCnMXkdER5FYvmy2AGSMnAFH9ue.png",
       "sample_backdrop": "https://image.tmdb.org/t/p/original/puLaqdcTRwFxwv9S3PO6jA3ep7J.jpg",
-      "count": 26
+      "count": 29
     },
     "869": {
       "id": "869",
       "name": "TRT 1",
       "logo": "https://image.tmdb.org/t/p/original/8fbaxxCZinVOqcliL1218MXMhId.png",
       "sample_backdrop": "https://image.tmdb.org/t/p/original/bJxf4Y8UKOBsWoE3gB6N0hfB04G.jpg",
-      "count": 27
+      "count": 22
     },
     "303": {
       "id": "303",
       "name": "FOX",
       "logo": "https://image.tmdb.org/t/p/original/AiTBB9bmnY0F7bMaULSEOtGQYdR.png",
       "sample_backdrop": "https://image.tmdb.org/t/p/original/q0PI5MCG6KvCGPZzIr4nJefZw1h.jpg",
-      "count": 27
+      "count": 30
     },
     "750": {
       "id": "750",
       "name": "Show TV",
       "logo": "https://image.tmdb.org/t/p/original/5F1z8mqADtXwFUdwui5AQcfqJNn.png",
       "sample_backdrop": "https://image.tmdb.org/t/p/original/q0PI5MCG6KvCGPZzIr4nJefZw1h.jpg",
-      "count": 33
+      "count": 30
     },
     "247": {
       "id": "247",
@@ -2384,26 +2384,12 @@
       "sample_backdrop": "https://image.tmdb.org/t/p/original/kJPJhCN76rcyrRYKA2dudK8x81O.jpg",
       "count": 4
     },
-    "2236": {
-      "id": "2236",
-      "name": "Kanal 1",
-      "logo": "https://image.tmdb.org/t/p/original/ovdg7mo5neFJK4bTkh4Q0JFfd5X.png",
-      "sample_backdrop": "https://image.tmdb.org/t/p/original/e6Vf5x3j6pOpbgW5zDE1LR6pdlL.jpg",
-      "count": 3
-    },
-    "2820": {
-      "id": "2820",
-      "name": "tv2",
-      "logo": "https://image.tmdb.org/t/p/original/rIpGtmlapwhlUzjDroml5gSHBWd.png",
-      "sample_backdrop": "https://image.tmdb.org/t/p/original/e6Vf5x3j6pOpbgW5zDE1LR6pdlL.jpg",
-      "count": 1
-    },
-    "7858": {
-      "id": "7858",
-      "name": "Bloomberg HT",
-      "logo": "https://image.tmdb.org/t/p/original/mPvavBnHFWuniIxIMr6Z7DSDOYi.png",
-      "sample_backdrop": "https://image.tmdb.org/t/p/original/e6Vf5x3j6pOpbgW5zDE1LR6pdlL.jpg",
-      "count": 1
+    "7380": {
+      "id": "7380",
+      "name": "NOW",
+      "logo": "https://image.tmdb.org/t/p/original/h9a0YduugatG4by8vDBrjoQxHpO.png",
+      "sample_backdrop": "https://image.tmdb.org/t/p/original/coimivzQ8V1nQnru7RND7uQGLsX.jpg",
+      "count": 8
     },
     "4964": {
       "id": "4964",
@@ -2412,19 +2398,26 @@
       "sample_backdrop": "https://image.tmdb.org/t/p/original/u12zrpDlxHiQE4DR5OU2Bg2P47S.jpg",
       "count": 3
     },
-    "2847": {
-      "id": "2847",
-      "name": "Kanal 6",
-      "logo": "https://image.tmdb.org/t/p/original/2IbmlZYWPDCAvSXLrYxKsFfMwwx.png",
-      "sample_backdrop": null,
-      "count": 1
+    "2236": {
+      "id": "2236",
+      "name": "Kanal 1",
+      "logo": "https://image.tmdb.org/t/p/original/ovdg7mo5neFJK4bTkh4Q0JFfd5X.png",
+      "sample_backdrop": "https://image.tmdb.org/t/p/original/e6Vf5x3j6pOpbgW5zDE1LR6pdlL.jpg",
+      "count": 2
     },
-    "7380": {
-      "id": "7380",
-      "name": "NOW",
-      "logo": "https://image.tmdb.org/t/p/original/h9a0YduugatG4by8vDBrjoQxHpO.png",
-      "sample_backdrop": "https://image.tmdb.org/t/p/original/coimivzQ8V1nQnru7RND7uQGLsX.jpg",
-      "count": 8
+    "2820": {
+      "id": "2820",
+      "name": "tv2",
+      "logo": "https://image.tmdb.org/t/p/original/rIpGtmlapwhlUzjDroml5gSHBWd.png",
+      "sample_backdrop": "https://image.tmdb.org/t/p/original/e6Vf5x3j6pOpbgW5zDE1LR6pdlL.jpg",
+      "count": 2
+    },
+    "7858": {
+      "id": "7858",
+      "name": "Bloomberg HT",
+      "logo": "https://image.tmdb.org/t/p/original/mPvavBnHFWuniIxIMr6Z7DSDOYi.png",
+      "sample_backdrop": "https://image.tmdb.org/t/p/original/e6Vf5x3j6pOpbgW5zDE1LR6pdlL.jpg",
+      "count": 1
     },
     "1747": {
       "id": "1747",
@@ -2439,6 +2432,13 @@
       "logo": "https://image.tmdb.org/t/p/original/guegiRsNWEtfpiUAnV7hSIYYRZ6.png",
       "sample_backdrop": "https://image.tmdb.org/t/p/original/qxdIeeXB7IlZO9lKaAxpoDXY2Bv.jpg",
       "count": 2
+    },
+    "2847": {
+      "id": "2847",
+      "name": "Kanal 6",
+      "logo": "https://image.tmdb.org/t/p/original/2IbmlZYWPDCAvSXLrYxKsFfMwwx.png",
+      "sample_backdrop": null,
+      "count": 1
     },
     "4405": {
       "id": "4405",
@@ -2494,7 +2494,7 @@
       "name": "TV8",
       "logo": "https://image.tmdb.org/t/p/original/nX4NrQzkUMjciGpripgTNLMPnJB.png",
       "sample_backdrop": "https://image.tmdb.org/t/p/original/dyjpEvP9mOc3VZKZZTsh5fIVVmx.jpg",
-      "count": 7
+      "count": 8
     },
     "3183": {
       "id": "3183",
@@ -2517,6 +2517,13 @@
       "sample_backdrop": "https://image.tmdb.org/t/p/original/8qGdsEdvyGGxF8taEFetsJuOdM3.jpg",
       "count": 1
     },
+    "7986": {
+      "id": "7986",
+      "name": "CNN Türk",
+      "logo": "https://image.tmdb.org/t/p/original/2AxhwjBzgIKsmqlYT3HRSwJEIB2.png",
+      "sample_backdrop": "https://image.tmdb.org/t/p/original/bzYtoh4G12tptv6UMJYZLXXDKOR.jpg",
+      "count": 1
+    },
     "6783": {
       "id": "6783",
       "name": "Max",
@@ -2536,7 +2543,7 @@
       "name": "puhutv",
       "logo": "https://image.tmdb.org/t/p/original/fdiJf9mRgm3DGjOuM3IDC5qaU0A.png",
       "sample_backdrop": "https://image.tmdb.org/t/p/original/FOfZFc6tciIpQTafHfuWwr6A3m.jpg",
-      "count": 2
+      "count": 3
     },
     "2739": {
       "id": "2739",
@@ -2557,20 +2564,6 @@
       "name": "HBO Max",
       "logo": "https://image.tmdb.org/t/p/original/gqWI9y0owo9sxgzZD7TXOeILYI9.png",
       "sample_backdrop": "https://image.tmdb.org/t/p/original/2UA95tbHkDuNtLjfkychP8Zv4gK.jpg",
-      "count": 2
-    },
-    "6339": {
-      "id": "6339",
-      "name": "Flash TV",
-      "logo": "https://image.tmdb.org/t/p/original/b1bxFLDzaiBlo3siddwkn5xzWXs.png",
-      "sample_backdrop": "https://image.tmdb.org/t/p/original/F5tCH6ibPH7eGQoMTA6RumPceO.jpg",
-      "count": 1
-    },
-    "937": {
-      "id": "937",
-      "name": "TRT Çocuk",
-      "logo": "https://image.tmdb.org/t/p/original/gBURNRk8SF6JlvPzxRcHJhP4l9L.png",
-      "sample_backdrop": "https://image.tmdb.org/t/p/original/rFVlcZeJnJQzEHn3eTWnlGReug1.jpg",
       "count": 1
     }
   }
