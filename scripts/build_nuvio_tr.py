@@ -173,7 +173,7 @@ def folder_obj(
       "coverImageUrl": custom_cover or fallback_cover,
       "heroBackdropUrl": custom_backdrop or fallback_backdrop,
       "titleLogoUrl": custom_logo,
-      "hideTitle": bool(custom_cover or custom_anim or fallback_cover),
+      "hideTitle": False,
       "focusGifEnabled": bool(custom_anim),
       "focusGifUrl": custom_anim,
       "sources": sources,
@@ -381,9 +381,7 @@ def build():
       ("starz", "Starz", ["starz"]),
       ("amcplus", "AMC+", ["amc+"]),
       ("mgmplus", "MGM+", ["mgm plus", "mgm+"]),
-      ("shudder", "Shudder", ["shudder"]),
       ("tubi", "Tubi", ["tubi", "tubi tv"]),
-      ("plutotv", "Pluto TV", ["pluto tv"]),
       ("rakuten", "Rakuten TV", ["rakuten tv"]),
   ]
   global_folders = []

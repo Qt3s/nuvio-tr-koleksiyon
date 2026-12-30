@@ -219,7 +219,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/Qt3s/nuvio-tr-koleksiyon/main/assets/covers/tabii.webp",
         "heroBackdropUrl": "https://image.tmdb.org/t/p/original/t3Vrn4kcAi2HU7dEHrwD1DeAjIx.jpg",
         "titleLogoUrl": null,
-        "hideTitle": true,
+        "hideTitle": false,
         "focusGifEnabled": false,
         "focusGifUrl": null,
         "sources": [
@@ -279,7 +279,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/Qt3s/nuvio-tr-koleksiyon/main/assets/covers/gain.webp",
         "heroBackdropUrl": "https://image.tmdb.org/t/p/original/3awNXEAkCewKiueXU77K06g0vJq.jpg",
         "titleLogoUrl": null,
-        "hideTitle": true,
+        "hideTitle": false,
         "focusGifEnabled": false,
         "focusGifUrl": null,
         "sources": [
@@ -313,7 +313,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/Qt3s/nuvio-tr-koleksiyon/main/assets/covers/exxen.webp",
         "heroBackdropUrl": "https://image.tmdb.org/t/p/original/yRfroDcvczmBqyoM0VpTggBG7kO.jpg",
         "titleLogoUrl": null,
-        "hideTitle": true,
+        "hideTitle": false,
         "focusGifEnabled": false,
         "focusGifUrl": null,
         "sources": [
@@ -373,7 +373,7 @@
         "coverImageUrl": "https://image.tmdb.org/t/p/original/uAdngQJkkzQkG5VC5H8kMNbrmfP.png",
         "heroBackdropUrl": "https://image.tmdb.org/t/p/original/FOfZFc6tciIpQTafHfuWwr6A3m.jpg",
         "titleLogoUrl": null,
-        "hideTitle": true,
+        "hideTitle": false,
         "focusGifEnabled": false,
         "focusGifUrl": null,
         "sources": [
@@ -433,7 +433,7 @@
         "coverImageUrl": "https://raw.githubusercontent.com/Qt3s/nuvio-tr-koleksiyon/main/assets/covers/tod.webp",
         "heroBackdropUrl": "https://image.tmdb.org/t/p/original/qxdIeeXB7IlZO9lKaAxpoDXY2Bv.jpg",
         "titleLogoUrl": null,
-        "hideTitle": true,
+        "hideTitle": false,
         "focusGifEnabled": false,
         "focusGifUrl": null,
         "sources": [
@@ -503,7 +503,7 @@
         "coverImageUrl": "https://image.tmdb.org/t/p/original/gkBLKY6aHLKHmlyUlZW21l6hW4X.png",
         "heroBackdropUrl": null,
         "titleLogoUrl": null,
-        "hideTitle": true,
+        "hideTitle": false,
         "focusGifEnabled": true,
         "focusGifUrl": "https://raw.githubusercontent.com/Qt3s/nuvio-tr-koleksiyon/main/assets/animations/netflix.webp",
         "sources": [
@@ -563,7 +563,7 @@
         "coverImageUrl": "https://image.tmdb.org/t/p/original/iLCmLLMD70OxdD9URgc9pHUpwV.png",
         "heroBackdropUrl": null,
         "titleLogoUrl": null,
-        "hideTitle": true,
+        "hideTitle": false,
         "focusGifEnabled": true,
         "focusGifUrl": "https://raw.githubusercontent.com/Qt3s/nuvio-tr-koleksiyon/main/assets/animations/disney.webp",
         "sources": [
@@ -623,7 +623,7 @@
         "coverImageUrl": "https://image.tmdb.org/t/p/original/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png",
         "heroBackdropUrl": null,
         "titleLogoUrl": null,
-        "hideTitle": true,
+        "hideTitle": false,
         "focusGifEnabled": true,
         "focusGifUrl": "https://raw.githubusercontent.com/Qt3s/nuvio-tr-koleksiyon/main/assets/animations/prime.webp",
         "sources": [
@@ -683,7 +683,7 @@
         "coverImageUrl": "https://image.tmdb.org/t/p/original/726xnvmkuvv7jkz1byAdffROEX4.png",
         "heroBackdropUrl": null,
         "titleLogoUrl": null,
-        "hideTitle": true,
+        "hideTitle": false,
         "focusGifEnabled": true,
         "focusGifUrl": "https://raw.githubusercontent.com/Qt3s/nuvio-tr-koleksiyon/main/assets/animations/hbomax.webp",
         "sources": [
@@ -743,7 +743,7 @@
         "coverImageUrl": "https://image.tmdb.org/t/p/original/aeDW7YrusPzEnc2KJIptzfdxR4F.png",
         "heroBackdropUrl": null,
         "titleLogoUrl": null,
-        "hideTitle": true,
+        "hideTitle": false,
         "focusGifEnabled": false,
         "focusGifUrl": null,
         "sources": [
@@ -803,7 +803,7 @@
         "coverImageUrl": "https://image.tmdb.org/t/p/original/liS0wrb71JJQaA3aAx1CqdXl04v.png",
         "heroBackdropUrl": null,
         "titleLogoUrl": null,
-        "hideTitle": true,
+        "hideTitle": false,
         "focusGifEnabled": true,
         "focusGifUrl": "https://raw.githubusercontent.com/Qt3s/nuvio-tr-koleksiyon/main/assets/animations/hulu.webp",
         "sources": [
@@ -863,7 +863,7 @@
         "coverImageUrl": "https://image.tmdb.org/t/p/original/g4Y6n2mUMQbkhEVvZwMKBLLRRTU.png",
         "heroBackdropUrl": null,
         "titleLogoUrl": null,
-        "hideTitle": true,
+        "hideTitle": false,
         "focusGifEnabled": true,
         "focusGifUrl": "https://raw.githubusercontent.com/Qt3s/nuvio-tr-koleksiyon/main/assets/animations/paramount.webp",
         "sources": [
@@ -923,7 +923,7 @@
         "coverImageUrl": "https://image.tmdb.org/t/p/original/2ugN55zrPQldjWB3nATmI0Gq0Gx.png",
         "heroBackdropUrl": null,
         "titleLogoUrl": null,
-        "hideTitle": true,
+        "hideTitle": false,
         "focusGifEnabled": true,
         "focusGifUrl": "https://raw.githubusercontent.com/Qt3s/nuvio-tr-koleksiyon/main/assets/animations/peacock.webp",
         "sources": [
@@ -983,7 +983,7 @@
         "coverImageUrl": "https://image.tmdb.org/t/p/original/9TI3yfZq3DrTtLFKD7nNULgOLCf.png",
         "heroBackdropUrl": null,
         "titleLogoUrl": null,
-        "hideTitle": true,
+        "hideTitle": false,
         "focusGifEnabled": true,
         "focusGifUrl": "https://raw.githubusercontent.com/Qt3s/nuvio-tr-koleksiyon/main/assets/animations/crunchyroll.webp",
         "sources": [
@@ -1043,7 +1043,7 @@
         "coverImageUrl": "https://image.tmdb.org/t/p/original/qghA6M8Gz8laDKFWiHiISXNM5GH.png",
         "heroBackdropUrl": null,
         "titleLogoUrl": null,
-        "hideTitle": true,
+        "hideTitle": false,
         "focusGifEnabled": true,
         "focusGifUrl": "https://raw.githubusercontent.com/Qt3s/nuvio-tr-koleksiyon/main/assets/animations/mubi.webp",
         "sources": [
@@ -1103,7 +1103,7 @@
         "coverImageUrl": "https://image.tmdb.org/t/p/original/zkkd3PT46wNOzXRXm2ECvqrIFam.png",
         "heroBackdropUrl": null,
         "titleLogoUrl": null,
-        "hideTitle": true,
+        "hideTitle": false,
         "focusGifEnabled": true,
         "focusGifUrl": "https://raw.githubusercontent.com/Qt3s/nuvio-tr-koleksiyon/main/assets/animations/starz.webp",
         "sources": [
@@ -1163,7 +1163,7 @@
         "coverImageUrl": "https://image.tmdb.org/t/p/original/1ptgGXMmHcywlZqw23YcUXbz8NH.png",
         "heroBackdropUrl": null,
         "titleLogoUrl": null,
-        "hideTitle": true,
+        "hideTitle": false,
         "focusGifEnabled": false,
         "focusGifUrl": null,
         "sources": [
@@ -1223,7 +1223,7 @@
         "coverImageUrl": "https://image.tmdb.org/t/p/original/8JAY4r4aYkdQ7RipeB4eyGve4aH.png",
         "heroBackdropUrl": null,
         "titleLogoUrl": null,
-        "hideTitle": true,
+        "hideTitle": false,
         "focusGifEnabled": false,
         "focusGifUrl": null,
         "sources": [
@@ -1272,66 +1272,6 @@
             "tmdbId": null,
             "filters": {
               "withWatchProviders": "34",
-              "watchRegion": "US"
-            }
-          }
-        ]
-      },
-      {
-        "id": "fld-shudder",
-        "title": "Shudder",
-        "coverImageUrl": "https://image.tmdb.org/t/p/original/utSkEJ65ZskJt5EzNNZjSIPXjvr.png",
-        "heroBackdropUrl": null,
-        "titleLogoUrl": null,
-        "hideTitle": true,
-        "focusGifEnabled": false,
-        "focusGifUrl": null,
-        "sources": [
-          {
-            "provider": "tmdb",
-            "tmdbSourceType": "DISCOVER",
-            "mediaType": "MOVIE",
-            "title": "Yeni Film",
-            "sortBy": "primary_release_date.desc",
-            "tmdbId": null,
-            "filters": {
-              "withWatchProviders": "99",
-              "watchRegion": "US"
-            }
-          },
-          {
-            "provider": "tmdb",
-            "tmdbSourceType": "DISCOVER",
-            "mediaType": "TV",
-            "title": "Yeni Dizi",
-            "sortBy": "first_air_date.desc",
-            "tmdbId": null,
-            "filters": {
-              "withWatchProviders": "99",
-              "watchRegion": "US"
-            }
-          },
-          {
-            "provider": "tmdb",
-            "tmdbSourceType": "DISCOVER",
-            "mediaType": "MOVIE",
-            "title": "Popüler Film",
-            "sortBy": "popularity.desc",
-            "tmdbId": null,
-            "filters": {
-              "withWatchProviders": "99",
-              "watchRegion": "US"
-            }
-          },
-          {
-            "provider": "tmdb",
-            "tmdbSourceType": "DISCOVER",
-            "mediaType": "TV",
-            "title": "Popüler Dizi",
-            "sortBy": "popularity.desc",
-            "tmdbId": null,
-            "filters": {
-              "withWatchProviders": "99",
               "watchRegion": "US"
             }
           }
@@ -1343,7 +1283,7 @@
         "coverImageUrl": "https://image.tmdb.org/t/p/original/ixAeKfzAiL6N0ksQ7SlDHNZ1OuT.png",
         "heroBackdropUrl": null,
         "titleLogoUrl": null,
-        "hideTitle": true,
+        "hideTitle": false,
         "focusGifEnabled": true,
         "focusGifUrl": "https://raw.githubusercontent.com/Qt3s/nuvio-tr-koleksiyon/main/assets/animations/tubi.webp",
         "sources": [
@@ -1392,66 +1332,6 @@
             "tmdbId": null,
             "filters": {
               "withWatchProviders": "73",
-              "watchRegion": "US"
-            }
-          }
-        ]
-      },
-      {
-        "id": "fld-plutotv",
-        "title": "Pluto TV",
-        "coverImageUrl": "https://image.tmdb.org/t/p/original/7tzScXyBQRd9wasxm7Qk3MRDZ6J.png",
-        "heroBackdropUrl": null,
-        "titleLogoUrl": null,
-        "hideTitle": true,
-        "focusGifEnabled": false,
-        "focusGifUrl": null,
-        "sources": [
-          {
-            "provider": "tmdb",
-            "tmdbSourceType": "DISCOVER",
-            "mediaType": "MOVIE",
-            "title": "Yeni Film",
-            "sortBy": "primary_release_date.desc",
-            "tmdbId": null,
-            "filters": {
-              "withWatchProviders": "300",
-              "watchRegion": "US"
-            }
-          },
-          {
-            "provider": "tmdb",
-            "tmdbSourceType": "DISCOVER",
-            "mediaType": "TV",
-            "title": "Yeni Dizi",
-            "sortBy": "first_air_date.desc",
-            "tmdbId": null,
-            "filters": {
-              "withWatchProviders": "300",
-              "watchRegion": "US"
-            }
-          },
-          {
-            "provider": "tmdb",
-            "tmdbSourceType": "DISCOVER",
-            "mediaType": "MOVIE",
-            "title": "Popüler Film",
-            "sortBy": "popularity.desc",
-            "tmdbId": null,
-            "filters": {
-              "withWatchProviders": "300",
-              "watchRegion": "US"
-            }
-          },
-          {
-            "provider": "tmdb",
-            "tmdbSourceType": "DISCOVER",
-            "mediaType": "TV",
-            "title": "Popüler Dizi",
-            "sortBy": "popularity.desc",
-            "tmdbId": null,
-            "filters": {
-              "withWatchProviders": "300",
               "watchRegion": "US"
             }
           }
