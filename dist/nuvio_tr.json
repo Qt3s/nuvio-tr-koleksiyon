@@ -1,0 +1,2532 @@
+[
+  {
+    "id": "col-gundem",
+    "title": "Öne Çıkanlar",
+    "pinToTop": true,
+    "showAllTab": true,
+    "viewMode": "FOLLOW_LAYOUT",
+    "focusGlowEnabled": true,
+    "folders": [
+      {
+        "id": "fld-gundem-yeni-film",
+        "title": "Yeni Film",
+        "coverImageUrl": null,
+        "heroBackdropUrl": null,
+        "titleLogoUrl": null,
+        "hideTitle": false,
+        "focusGifEnabled": false,
+        "focusGifUrl": null,
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "MOVIE",
+            "title": "Yeni Film",
+            "sortBy": "primary_release_date.desc",
+            "tmdbId": null,
+            "filters": {
+              "voteCountGte": 30
+            }
+          }
+        ]
+      },
+      {
+        "id": "fld-gundem-yeni-dizi",
+        "title": "Yeni Dizi",
+        "coverImageUrl": null,
+        "heroBackdropUrl": null,
+        "titleLogoUrl": null,
+        "hideTitle": false,
+        "focusGifEnabled": false,
+        "focusGifUrl": null,
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "TV",
+            "title": "Yeni Dizi",
+            "sortBy": "first_air_date.desc",
+            "tmdbId": null,
+            "filters": {
+              "voteCountGte": 20
+            }
+          }
+        ]
+      },
+      {
+        "id": "fld-gundem-populer-film",
+        "title": "Popüler Film",
+        "coverImageUrl": null,
+        "heroBackdropUrl": null,
+        "titleLogoUrl": null,
+        "hideTitle": false,
+        "focusGifEnabled": false,
+        "focusGifUrl": null,
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "MOVIE",
+            "title": "Popüler Film",
+            "sortBy": "popularity.desc",
+            "tmdbId": null,
+            "filters": {
+              "voteCountGte": 100
+            }
+          }
+        ]
+      },
+      {
+        "id": "fld-gundem-populer-dizi",
+        "title": "Popüler Dizi",
+        "coverImageUrl": null,
+        "heroBackdropUrl": null,
+        "titleLogoUrl": null,
+        "hideTitle": false,
+        "focusGifEnabled": false,
+        "focusGifUrl": null,
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "TV",
+            "title": "Popüler Dizi",
+            "sortBy": "popularity.desc",
+            "tmdbId": null,
+            "filters": {
+              "voteCountGte": 100
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "col-yerli-yapimlar",
+    "title": "Yerli Yapımlar",
+    "pinToTop": false,
+    "showAllTab": true,
+    "viewMode": "FOLLOW_LAYOUT",
+    "focusGlowEnabled": true,
+    "folders": [
+      {
+        "id": "fld-yerli-yeni-film",
+        "title": "Yeni Film",
+        "coverImageUrl": null,
+        "heroBackdropUrl": null,
+        "titleLogoUrl": null,
+        "hideTitle": false,
+        "focusGifEnabled": false,
+        "focusGifUrl": null,
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "MOVIE",
+            "title": "Yeni Türk Filmleri",
+            "sortBy": "primary_release_date.desc",
+            "tmdbId": null,
+            "filters": {
+              "withOriginalLanguage": "tr",
+              "voteCountGte": 5
+            }
+          }
+        ]
+      },
+      {
+        "id": "fld-yerli-yeni-dizi",
+        "title": "Yeni Dizi",
+        "coverImageUrl": null,
+        "heroBackdropUrl": null,
+        "titleLogoUrl": null,
+        "hideTitle": false,
+        "focusGifEnabled": false,
+        "focusGifUrl": null,
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "TV",
+            "title": "Yeni Yerli Diziler",
+            "sortBy": "first_air_date.desc",
+            "tmdbId": null,
+            "filters": {
+              "withOriginalLanguage": "tr"
+            }
+          }
+        ]
+      },
+      {
+        "id": "fld-yerli-populer-film",
+        "title": "Popüler Film",
+        "coverImageUrl": null,
+        "heroBackdropUrl": null,
+        "titleLogoUrl": null,
+        "hideTitle": false,
+        "focusGifEnabled": false,
+        "focusGifUrl": null,
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "MOVIE",
+            "title": "Popüler Türk Filmleri",
+            "sortBy": "popularity.desc",
+            "tmdbId": null,
+            "filters": {
+              "withOriginalLanguage": "tr",
+              "voteCountGte": 10
+            }
+          }
+        ]
+      },
+      {
+        "id": "fld-yerli-populer-dizi",
+        "title": "Popüler Dizi",
+        "coverImageUrl": null,
+        "heroBackdropUrl": null,
+        "titleLogoUrl": null,
+        "hideTitle": false,
+        "focusGifEnabled": false,
+        "focusGifUrl": null,
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "TV",
+            "title": "Popüler Yerli Diziler",
+            "sortBy": "popularity.desc",
+            "tmdbId": null,
+            "filters": {
+              "withOriginalLanguage": "tr"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "col-yerel-platformlar",
+    "title": "Yerel Platformlar",
+    "pinToTop": false,
+    "showAllTab": true,
+    "viewMode": "FOLLOW_LAYOUT",
+    "focusGlowEnabled": true,
+    "folders": [
+      {
+        "id": "fld-tabii",
+        "title": "Tabii",
+        "coverImageUrl": "https://image.tmdb.org/t/p/original/coMlFw0TyhSsjYymg1TDagVHFNH.png",
+        "heroBackdropUrl": "https://image.tmdb.org/t/p/original/t3Vrn4kcAi2HU7dEHrwD1DeAjIx.jpg",
+        "titleLogoUrl": null,
+        "hideTitle": false,
+        "focusGifEnabled": false,
+        "focusGifUrl": null,
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "MOVIE",
+            "title": "Yeni Film",
+            "sortBy": "primary_release_date.desc",
+            "tmdbId": null,
+            "filters": {
+              "withWatchProviders": "2235",
+              "watchRegion": "TR"
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "TV",
+            "title": "Yeni Dizi",
+            "sortBy": "first_air_date.desc",
+            "tmdbId": null,
+            "filters": {
+              "withWatchProviders": "2235",
+              "watchRegion": "TR"
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "MOVIE",
+            "title": "Popüler Film",
+            "sortBy": "popularity.desc",
+            "tmdbId": null,
+            "filters": {
+              "withWatchProviders": "2235",
+              "watchRegion": "TR"
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "TV",
+            "title": "Popüler Dizi",
+            "sortBy": "popularity.desc",
+            "tmdbId": null,
+            "filters": {
+              "withWatchProviders": "2235",
+              "watchRegion": "TR"
+            }
+          }
+        ]
+      },
+      {
+        "id": "fld-gain",
+        "title": "GAIN",
+        "coverImageUrl": "https://image.tmdb.org/t/p/original/jl6MlpZG9y0dHB0FBuzcy3QldvO.png",
+        "heroBackdropUrl": "https://image.tmdb.org/t/p/original/3awNXEAkCewKiueXU77K06g0vJq.jpg",
+        "titleLogoUrl": null,
+        "hideTitle": false,
+        "focusGifEnabled": false,
+        "focusGifUrl": null,
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "TV",
+            "title": "Yeni Dizi",
+            "sortBy": "first_air_date.desc",
+            "tmdbId": null,
+            "filters": {
+              "withNetworks": "4409"
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "TV",
+            "title": "Popüler Dizi",
+            "sortBy": "popularity.desc",
+            "tmdbId": null,
+            "filters": {
+              "withNetworks": "4409"
+            }
+          }
+        ]
+      },
+      {
+        "id": "fld-exxen",
+        "title": "Exxen",
+        "coverImageUrl": "https://image.tmdb.org/t/p/original/aCIxr5xFhKXZ6H07JSVmdlQRnNE.png",
+        "heroBackdropUrl": "https://image.tmdb.org/t/p/original/yRfroDcvczmBqyoM0VpTggBG7kO.jpg",
+        "titleLogoUrl": null,
+        "hideTitle": false,
+        "focusGifEnabled": false,
+        "focusGifUrl": null,
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "MOVIE",
+            "title": "Yeni Film",
+            "sortBy": "primary_release_date.desc",
+            "tmdbId": null,
+            "filters": {
+              "withWatchProviders": "1791",
+              "watchRegion": "TR"
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "TV",
+            "title": "Yeni Dizi",
+            "sortBy": "first_air_date.desc",
+            "tmdbId": null,
+            "filters": {
+              "withWatchProviders": "1791",
+              "watchRegion": "TR"
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "MOVIE",
+            "title": "Popüler Film",
+            "sortBy": "popularity.desc",
+            "tmdbId": null,
+            "filters": {
+              "withWatchProviders": "1791",
+              "watchRegion": "TR"
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "TV",
+            "title": "Popüler Dizi",
+            "sortBy": "popularity.desc",
+            "tmdbId": null,
+            "filters": {
+              "withWatchProviders": "1791",
+              "watchRegion": "TR"
+            }
+          }
+        ]
+      },
+      {
+        "id": "fld-puhutv",
+        "title": "PuhuTV",
+        "coverImageUrl": "https://image.tmdb.org/t/p/original/uAdngQJkkzQkG5VC5H8kMNbrmfP.png",
+        "heroBackdropUrl": "https://image.tmdb.org/t/p/original/FOfZFc6tciIpQTafHfuWwr6A3m.jpg",
+        "titleLogoUrl": null,
+        "hideTitle": false,
+        "focusGifEnabled": false,
+        "focusGifUrl": null,
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "MOVIE",
+            "title": "Yeni Film",
+            "sortBy": "primary_release_date.desc",
+            "tmdbId": null,
+            "filters": {
+              "withWatchProviders": "342",
+              "watchRegion": "TR"
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "TV",
+            "title": "Yeni Dizi",
+            "sortBy": "first_air_date.desc",
+            "tmdbId": null,
+            "filters": {
+              "withWatchProviders": "342",
+              "watchRegion": "TR"
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "MOVIE",
+            "title": "Popüler Film",
+            "sortBy": "popularity.desc",
+            "tmdbId": null,
+            "filters": {
+              "withWatchProviders": "342",
+              "watchRegion": "TR"
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "TV",
+            "title": "Popüler Dizi",
+            "sortBy": "popularity.desc",
+            "tmdbId": null,
+            "filters": {
+              "withWatchProviders": "342",
+              "watchRegion": "TR"
+            }
+          }
+        ]
+      },
+      {
+        "id": "fld-tod",
+        "title": "TOD",
+        "coverImageUrl": "https://image.tmdb.org/t/p/original/eiCuN1MX27vmKxhZ5Btwshf9zD5.png",
+        "heroBackdropUrl": "https://image.tmdb.org/t/p/original/qxdIeeXB7IlZO9lKaAxpoDXY2Bv.jpg",
+        "titleLogoUrl": null,
+        "hideTitle": false,
+        "focusGifEnabled": false,
+        "focusGifUrl": null,
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "MOVIE",
+            "title": "Yeni Film",
+            "sortBy": "primary_release_date.desc",
+            "tmdbId": null,
+            "filters": {
+              "withWatchProviders": "1826",
+              "watchRegion": "TR"
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "TV",
+            "title": "Yeni Dizi",
+            "sortBy": "first_air_date.desc",
+            "tmdbId": null,
+            "filters": {
+              "withWatchProviders": "1826",
+              "watchRegion": "TR"
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "MOVIE",
+            "title": "Popüler Film",
+            "sortBy": "popularity.desc",
+            "tmdbId": null,
+            "filters": {
+              "withWatchProviders": "1826",
+              "watchRegion": "TR"
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "TV",
+            "title": "Popüler Dizi",
+            "sortBy": "popularity.desc",
+            "tmdbId": null,
+            "filters": {
+              "withWatchProviders": "1826",
+              "watchRegion": "TR"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "col-global-platformlar",
+    "title": "Global Platformlar",
+    "pinToTop": false,
+    "showAllTab": true,
+    "viewMode": "FOLLOW_LAYOUT",
+    "focusGlowEnabled": true,
+    "folders": [
+      {
+        "id": "fld-netflix",
+        "title": "Netflix",
+        "coverImageUrl": "https://image.tmdb.org/t/p/original/gkBLKY6aHLKHmlyUlZW21l6hW4X.png",
+        "heroBackdropUrl": null,
+        "titleLogoUrl": null,
+        "hideTitle": false,
+        "focusGifEnabled": false,
+        "focusGifUrl": null,
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "MOVIE",
+            "title": "Yeni Film",
+            "sortBy": "primary_release_date.desc",
+            "tmdbId": null,
+            "filters": {
+              "withWatchProviders": "8",
+              "watchRegion": "TR"
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "TV",
+            "title": "Yeni Dizi",
+            "sortBy": "first_air_date.desc",
+            "tmdbId": null,
+            "filters": {
+              "withWatchProviders": "8",
+              "watchRegion": "TR"
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "MOVIE",
+            "title": "Popüler Film",
+            "sortBy": "popularity.desc",
+            "tmdbId": null,
+            "filters": {
+              "withWatchProviders": "8",
+              "watchRegion": "TR"
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "TV",
+            "title": "Popüler Dizi",
+            "sortBy": "popularity.desc",
+            "tmdbId": null,
+            "filters": {
+              "withWatchProviders": "8",
+              "watchRegion": "TR"
+            }
+          }
+        ]
+      },
+      {
+        "id": "fld-disney",
+        "title": "Disney+",
+        "coverImageUrl": "https://image.tmdb.org/t/p/original/iLCmLLMD70OxdD9URgc9pHUpwV.png",
+        "heroBackdropUrl": null,
+        "titleLogoUrl": null,
+        "hideTitle": false,
+        "focusGifEnabled": false,
+        "focusGifUrl": null,
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "MOVIE",
+            "title": "Yeni Film",
+            "sortBy": "primary_release_date.desc",
+            "tmdbId": null,
+            "filters": {
+              "withWatchProviders": "337",
+              "watchRegion": "TR"
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "TV",
+            "title": "Yeni Dizi",
+            "sortBy": "first_air_date.desc",
+            "tmdbId": null,
+            "filters": {
+              "withWatchProviders": "337",
+              "watchRegion": "TR"
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "MOVIE",
+            "title": "Popüler Film",
+            "sortBy": "popularity.desc",
+            "tmdbId": null,
+            "filters": {
+              "withWatchProviders": "337",
+              "watchRegion": "TR"
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "TV",
+            "title": "Popüler Dizi",
+            "sortBy": "popularity.desc",
+            "tmdbId": null,
+            "filters": {
+              "withWatchProviders": "337",
+              "watchRegion": "TR"
+            }
+          }
+        ]
+      },
+      {
+        "id": "fld-prime",
+        "title": "Amazon Prime Video",
+        "coverImageUrl": "https://image.tmdb.org/t/p/original/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png",
+        "heroBackdropUrl": null,
+        "titleLogoUrl": null,
+        "hideTitle": false,
+        "focusGifEnabled": false,
+        "focusGifUrl": null,
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "MOVIE",
+            "title": "Yeni Film",
+            "sortBy": "primary_release_date.desc",
+            "tmdbId": null,
+            "filters": {
+              "withWatchProviders": "119",
+              "watchRegion": "TR"
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "TV",
+            "title": "Yeni Dizi",
+            "sortBy": "first_air_date.desc",
+            "tmdbId": null,
+            "filters": {
+              "withWatchProviders": "119",
+              "watchRegion": "TR"
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "MOVIE",
+            "title": "Popüler Film",
+            "sortBy": "popularity.desc",
+            "tmdbId": null,
+            "filters": {
+              "withWatchProviders": "119",
+              "watchRegion": "TR"
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "TV",
+            "title": "Popüler Dizi",
+            "sortBy": "popularity.desc",
+            "tmdbId": null,
+            "filters": {
+              "withWatchProviders": "119",
+              "watchRegion": "TR"
+            }
+          }
+        ]
+      },
+      {
+        "id": "fld-hbomax",
+        "title": "HBO Max",
+        "coverImageUrl": "https://image.tmdb.org/t/p/original/726xnvmkuvv7jkz1byAdffROEX4.png",
+        "heroBackdropUrl": null,
+        "titleLogoUrl": null,
+        "hideTitle": false,
+        "focusGifEnabled": false,
+        "focusGifUrl": null,
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "MOVIE",
+            "title": "Yeni Film",
+            "sortBy": "primary_release_date.desc",
+            "tmdbId": null,
+            "filters": {
+              "withWatchProviders": "1899",
+              "watchRegion": "TR"
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "TV",
+            "title": "Yeni Dizi",
+            "sortBy": "first_air_date.desc",
+            "tmdbId": null,
+            "filters": {
+              "withWatchProviders": "1899",
+              "watchRegion": "TR"
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "MOVIE",
+            "title": "Popüler Film",
+            "sortBy": "popularity.desc",
+            "tmdbId": null,
+            "filters": {
+              "withWatchProviders": "1899",
+              "watchRegion": "TR"
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "TV",
+            "title": "Popüler Dizi",
+            "sortBy": "popularity.desc",
+            "tmdbId": null,
+            "filters": {
+              "withWatchProviders": "1899",
+              "watchRegion": "TR"
+            }
+          }
+        ]
+      },
+      {
+        "id": "fld-appletv",
+        "title": "Apple TV+",
+        "coverImageUrl": "https://image.tmdb.org/t/p/original/aeDW7YrusPzEnc2KJIptzfdxR4F.png",
+        "heroBackdropUrl": null,
+        "titleLogoUrl": null,
+        "hideTitle": false,
+        "focusGifEnabled": false,
+        "focusGifUrl": null,
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "MOVIE",
+            "title": "Yeni Film",
+            "sortBy": "primary_release_date.desc",
+            "tmdbId": null,
+            "filters": {
+              "withWatchProviders": "350",
+              "watchRegion": "US"
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "TV",
+            "title": "Yeni Dizi",
+            "sortBy": "first_air_date.desc",
+            "tmdbId": null,
+            "filters": {
+              "withWatchProviders": "350",
+              "watchRegion": "US"
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "MOVIE",
+            "title": "Popüler Film",
+            "sortBy": "popularity.desc",
+            "tmdbId": null,
+            "filters": {
+              "withWatchProviders": "350",
+              "watchRegion": "US"
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "TV",
+            "title": "Popüler Dizi",
+            "sortBy": "popularity.desc",
+            "tmdbId": null,
+            "filters": {
+              "withWatchProviders": "350",
+              "watchRegion": "US"
+            }
+          }
+        ]
+      },
+      {
+        "id": "fld-hulu",
+        "title": "Hulu",
+        "coverImageUrl": "https://image.tmdb.org/t/p/original/liS0wrb71JJQaA3aAx1CqdXl04v.png",
+        "heroBackdropUrl": null,
+        "titleLogoUrl": null,
+        "hideTitle": false,
+        "focusGifEnabled": false,
+        "focusGifUrl": null,
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "MOVIE",
+            "title": "Yeni Film",
+            "sortBy": "primary_release_date.desc",
+            "tmdbId": null,
+            "filters": {
+              "withWatchProviders": "15",
+              "watchRegion": "US"
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "TV",
+            "title": "Yeni Dizi",
+            "sortBy": "first_air_date.desc",
+            "tmdbId": null,
+            "filters": {
+              "withWatchProviders": "15",
+              "watchRegion": "US"
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "MOVIE",
+            "title": "Popüler Film",
+            "sortBy": "popularity.desc",
+            "tmdbId": null,
+            "filters": {
+              "withWatchProviders": "15",
+              "watchRegion": "US"
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "TV",
+            "title": "Popüler Dizi",
+            "sortBy": "popularity.desc",
+            "tmdbId": null,
+            "filters": {
+              "withWatchProviders": "15",
+              "watchRegion": "US"
+            }
+          }
+        ]
+      },
+      {
+        "id": "fld-paramount",
+        "title": "Paramount+",
+        "coverImageUrl": "https://image.tmdb.org/t/p/original/g4Y6n2mUMQbkhEVvZwMKBLLRRTU.png",
+        "heroBackdropUrl": null,
+        "titleLogoUrl": null,
+        "hideTitle": false,
+        "focusGifEnabled": false,
+        "focusGifUrl": null,
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "MOVIE",
+            "title": "Yeni Film",
+            "sortBy": "primary_release_date.desc",
+            "tmdbId": null,
+            "filters": {
+              "withWatchProviders": "2303",
+              "watchRegion": "US"
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "TV",
+            "title": "Yeni Dizi",
+            "sortBy": "first_air_date.desc",
+            "tmdbId": null,
+            "filters": {
+              "withWatchProviders": "2303",
+              "watchRegion": "US"
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "MOVIE",
+            "title": "Popüler Film",
+            "sortBy": "popularity.desc",
+            "tmdbId": null,
+            "filters": {
+              "withWatchProviders": "2303",
+              "watchRegion": "US"
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "TV",
+            "title": "Popüler Dizi",
+            "sortBy": "popularity.desc",
+            "tmdbId": null,
+            "filters": {
+              "withWatchProviders": "2303",
+              "watchRegion": "US"
+            }
+          }
+        ]
+      },
+      {
+        "id": "fld-peacock",
+        "title": "Peacock",
+        "coverImageUrl": "https://image.tmdb.org/t/p/original/2ugN55zrPQldjWB3nATmI0Gq0Gx.png",
+        "heroBackdropUrl": null,
+        "titleLogoUrl": null,
+        "hideTitle": false,
+        "focusGifEnabled": false,
+        "focusGifUrl": null,
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "MOVIE",
+            "title": "Yeni Film",
+            "sortBy": "primary_release_date.desc",
+            "tmdbId": null,
+            "filters": {
+              "withWatchProviders": "386",
+              "watchRegion": "US"
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "TV",
+            "title": "Yeni Dizi",
+            "sortBy": "first_air_date.desc",
+            "tmdbId": null,
+            "filters": {
+              "withWatchProviders": "386",
+              "watchRegion": "US"
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "MOVIE",
+            "title": "Popüler Film",
+            "sortBy": "popularity.desc",
+            "tmdbId": null,
+            "filters": {
+              "withWatchProviders": "386",
+              "watchRegion": "US"
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "TV",
+            "title": "Popüler Dizi",
+            "sortBy": "popularity.desc",
+            "tmdbId": null,
+            "filters": {
+              "withWatchProviders": "386",
+              "watchRegion": "US"
+            }
+          }
+        ]
+      },
+      {
+        "id": "fld-crunchyroll",
+        "title": "Crunchyroll",
+        "coverImageUrl": "https://image.tmdb.org/t/p/original/9TI3yfZq3DrTtLFKD7nNULgOLCf.png",
+        "heroBackdropUrl": null,
+        "titleLogoUrl": null,
+        "hideTitle": false,
+        "focusGifEnabled": false,
+        "focusGifUrl": null,
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "MOVIE",
+            "title": "Yeni Film",
+            "sortBy": "primary_release_date.desc",
+            "tmdbId": null,
+            "filters": {
+              "withWatchProviders": "283",
+              "watchRegion": "TR"
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "TV",
+            "title": "Yeni Dizi",
+            "sortBy": "first_air_date.desc",
+            "tmdbId": null,
+            "filters": {
+              "withWatchProviders": "283",
+              "watchRegion": "TR"
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "MOVIE",
+            "title": "Popüler Film",
+            "sortBy": "popularity.desc",
+            "tmdbId": null,
+            "filters": {
+              "withWatchProviders": "283",
+              "watchRegion": "TR"
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "TV",
+            "title": "Popüler Dizi",
+            "sortBy": "popularity.desc",
+            "tmdbId": null,
+            "filters": {
+              "withWatchProviders": "283",
+              "watchRegion": "TR"
+            }
+          }
+        ]
+      },
+      {
+        "id": "fld-mubi",
+        "title": "MUBI",
+        "coverImageUrl": "https://image.tmdb.org/t/p/original/qghA6M8Gz8laDKFWiHiISXNM5GH.png",
+        "heroBackdropUrl": null,
+        "titleLogoUrl": null,
+        "hideTitle": false,
+        "focusGifEnabled": false,
+        "focusGifUrl": null,
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "MOVIE",
+            "title": "Yeni Film",
+            "sortBy": "primary_release_date.desc",
+            "tmdbId": null,
+            "filters": {
+              "withWatchProviders": "11",
+              "watchRegion": "TR"
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "TV",
+            "title": "Yeni Dizi",
+            "sortBy": "first_air_date.desc",
+            "tmdbId": null,
+            "filters": {
+              "withWatchProviders": "11",
+              "watchRegion": "TR"
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "MOVIE",
+            "title": "Popüler Film",
+            "sortBy": "popularity.desc",
+            "tmdbId": null,
+            "filters": {
+              "withWatchProviders": "11",
+              "watchRegion": "TR"
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "TV",
+            "title": "Popüler Dizi",
+            "sortBy": "popularity.desc",
+            "tmdbId": null,
+            "filters": {
+              "withWatchProviders": "11",
+              "watchRegion": "TR"
+            }
+          }
+        ]
+      },
+      {
+        "id": "fld-starz",
+        "title": "Starz",
+        "coverImageUrl": "https://image.tmdb.org/t/p/original/zkkd3PT46wNOzXRXm2ECvqrIFam.png",
+        "heroBackdropUrl": null,
+        "titleLogoUrl": null,
+        "hideTitle": false,
+        "focusGifEnabled": false,
+        "focusGifUrl": null,
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "MOVIE",
+            "title": "Yeni Film",
+            "sortBy": "primary_release_date.desc",
+            "tmdbId": null,
+            "filters": {
+              "withWatchProviders": "43",
+              "watchRegion": "US"
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "TV",
+            "title": "Yeni Dizi",
+            "sortBy": "first_air_date.desc",
+            "tmdbId": null,
+            "filters": {
+              "withWatchProviders": "43",
+              "watchRegion": "US"
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "MOVIE",
+            "title": "Popüler Film",
+            "sortBy": "popularity.desc",
+            "tmdbId": null,
+            "filters": {
+              "withWatchProviders": "43",
+              "watchRegion": "US"
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "TV",
+            "title": "Popüler Dizi",
+            "sortBy": "popularity.desc",
+            "tmdbId": null,
+            "filters": {
+              "withWatchProviders": "43",
+              "watchRegion": "US"
+            }
+          }
+        ]
+      },
+      {
+        "id": "fld-amcplus",
+        "title": "AMC+",
+        "coverImageUrl": "https://image.tmdb.org/t/p/original/1ptgGXMmHcywlZqw23YcUXbz8NH.png",
+        "heroBackdropUrl": null,
+        "titleLogoUrl": null,
+        "hideTitle": false,
+        "focusGifEnabled": false,
+        "focusGifUrl": null,
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "MOVIE",
+            "title": "Yeni Film",
+            "sortBy": "primary_release_date.desc",
+            "tmdbId": null,
+            "filters": {
+              "withWatchProviders": "526",
+              "watchRegion": "US"
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "TV",
+            "title": "Yeni Dizi",
+            "sortBy": "first_air_date.desc",
+            "tmdbId": null,
+            "filters": {
+              "withWatchProviders": "526",
+              "watchRegion": "US"
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "MOVIE",
+            "title": "Popüler Film",
+            "sortBy": "popularity.desc",
+            "tmdbId": null,
+            "filters": {
+              "withWatchProviders": "526",
+              "watchRegion": "US"
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "TV",
+            "title": "Popüler Dizi",
+            "sortBy": "popularity.desc",
+            "tmdbId": null,
+            "filters": {
+              "withWatchProviders": "526",
+              "watchRegion": "US"
+            }
+          }
+        ]
+      },
+      {
+        "id": "fld-mgmplus",
+        "title": "MGM+",
+        "coverImageUrl": "https://image.tmdb.org/t/p/original/8JAY4r4aYkdQ7RipeB4eyGve4aH.png",
+        "heroBackdropUrl": null,
+        "titleLogoUrl": null,
+        "hideTitle": false,
+        "focusGifEnabled": false,
+        "focusGifUrl": null,
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "MOVIE",
+            "title": "Yeni Film",
+            "sortBy": "primary_release_date.desc",
+            "tmdbId": null,
+            "filters": {
+              "withWatchProviders": "34",
+              "watchRegion": "US"
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "TV",
+            "title": "Yeni Dizi",
+            "sortBy": "first_air_date.desc",
+            "tmdbId": null,
+            "filters": {
+              "withWatchProviders": "34",
+              "watchRegion": "US"
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "MOVIE",
+            "title": "Popüler Film",
+            "sortBy": "popularity.desc",
+            "tmdbId": null,
+            "filters": {
+              "withWatchProviders": "34",
+              "watchRegion": "US"
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "TV",
+            "title": "Popüler Dizi",
+            "sortBy": "popularity.desc",
+            "tmdbId": null,
+            "filters": {
+              "withWatchProviders": "34",
+              "watchRegion": "US"
+            }
+          }
+        ]
+      },
+      {
+        "id": "fld-shudder",
+        "title": "Shudder",
+        "coverImageUrl": "https://image.tmdb.org/t/p/original/utSkEJ65ZskJt5EzNNZjSIPXjvr.png",
+        "heroBackdropUrl": null,
+        "titleLogoUrl": null,
+        "hideTitle": false,
+        "focusGifEnabled": false,
+        "focusGifUrl": null,
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "MOVIE",
+            "title": "Yeni Film",
+            "sortBy": "primary_release_date.desc",
+            "tmdbId": null,
+            "filters": {
+              "withWatchProviders": "99",
+              "watchRegion": "US"
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "TV",
+            "title": "Yeni Dizi",
+            "sortBy": "first_air_date.desc",
+            "tmdbId": null,
+            "filters": {
+              "withWatchProviders": "99",
+              "watchRegion": "US"
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "MOVIE",
+            "title": "Popüler Film",
+            "sortBy": "popularity.desc",
+            "tmdbId": null,
+            "filters": {
+              "withWatchProviders": "99",
+              "watchRegion": "US"
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "TV",
+            "title": "Popüler Dizi",
+            "sortBy": "popularity.desc",
+            "tmdbId": null,
+            "filters": {
+              "withWatchProviders": "99",
+              "watchRegion": "US"
+            }
+          }
+        ]
+      },
+      {
+        "id": "fld-tubi",
+        "title": "Tubi",
+        "coverImageUrl": "https://image.tmdb.org/t/p/original/ixAeKfzAiL6N0ksQ7SlDHNZ1OuT.png",
+        "heroBackdropUrl": null,
+        "titleLogoUrl": null,
+        "hideTitle": false,
+        "focusGifEnabled": false,
+        "focusGifUrl": null,
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "MOVIE",
+            "title": "Yeni Film",
+            "sortBy": "primary_release_date.desc",
+            "tmdbId": null,
+            "filters": {
+              "withWatchProviders": "73",
+              "watchRegion": "US"
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "TV",
+            "title": "Yeni Dizi",
+            "sortBy": "first_air_date.desc",
+            "tmdbId": null,
+            "filters": {
+              "withWatchProviders": "73",
+              "watchRegion": "US"
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "MOVIE",
+            "title": "Popüler Film",
+            "sortBy": "popularity.desc",
+            "tmdbId": null,
+            "filters": {
+              "withWatchProviders": "73",
+              "watchRegion": "US"
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "TV",
+            "title": "Popüler Dizi",
+            "sortBy": "popularity.desc",
+            "tmdbId": null,
+            "filters": {
+              "withWatchProviders": "73",
+              "watchRegion": "US"
+            }
+          }
+        ]
+      },
+      {
+        "id": "fld-plutotv",
+        "title": "Pluto TV",
+        "coverImageUrl": "https://image.tmdb.org/t/p/original/7tzScXyBQRd9wasxm7Qk3MRDZ6J.png",
+        "heroBackdropUrl": null,
+        "titleLogoUrl": null,
+        "hideTitle": false,
+        "focusGifEnabled": false,
+        "focusGifUrl": null,
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "MOVIE",
+            "title": "Yeni Film",
+            "sortBy": "primary_release_date.desc",
+            "tmdbId": null,
+            "filters": {
+              "withWatchProviders": "300",
+              "watchRegion": "US"
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "TV",
+            "title": "Yeni Dizi",
+            "sortBy": "first_air_date.desc",
+            "tmdbId": null,
+            "filters": {
+              "withWatchProviders": "300",
+              "watchRegion": "US"
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "MOVIE",
+            "title": "Popüler Film",
+            "sortBy": "popularity.desc",
+            "tmdbId": null,
+            "filters": {
+              "withWatchProviders": "300",
+              "watchRegion": "US"
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "TV",
+            "title": "Popüler Dizi",
+            "sortBy": "popularity.desc",
+            "tmdbId": null,
+            "filters": {
+              "withWatchProviders": "300",
+              "watchRegion": "US"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "col-turler",
+    "title": "Türler",
+    "pinToTop": false,
+    "showAllTab": true,
+    "viewMode": "FOLLOW_LAYOUT",
+    "focusGlowEnabled": true,
+    "folders": [
+      {
+        "id": "fld-aksiyon",
+        "title": "Aksiyon",
+        "coverImageUrl": null,
+        "heroBackdropUrl": null,
+        "titleLogoUrl": null,
+        "hideTitle": false,
+        "focusGifEnabled": false,
+        "focusGifUrl": null,
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "MOVIE",
+            "title": "Yeni Film",
+            "sortBy": "primary_release_date.desc",
+            "tmdbId": null,
+            "filters": {
+              "withGenres": "28",
+              "voteCountGte": 50
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "TV",
+            "title": "Yeni Dizi",
+            "sortBy": "first_air_date.desc",
+            "tmdbId": null,
+            "filters": {
+              "withGenres": "10759",
+              "voteCountGte": 30
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "MOVIE",
+            "title": "Popüler Film",
+            "sortBy": "popularity.desc",
+            "tmdbId": null,
+            "filters": {
+              "withGenres": "28",
+              "voteCountGte": 50
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "TV",
+            "title": "Popüler Dizi",
+            "sortBy": "popularity.desc",
+            "tmdbId": null,
+            "filters": {
+              "withGenres": "10759",
+              "voteCountGte": 30
+            }
+          }
+        ]
+      },
+      {
+        "id": "fld-macera",
+        "title": "Macera",
+        "coverImageUrl": null,
+        "heroBackdropUrl": null,
+        "titleLogoUrl": null,
+        "hideTitle": false,
+        "focusGifEnabled": false,
+        "focusGifUrl": null,
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "MOVIE",
+            "title": "Yeni Film",
+            "sortBy": "primary_release_date.desc",
+            "tmdbId": null,
+            "filters": {
+              "withGenres": "12",
+              "voteCountGte": 50
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "TV",
+            "title": "Yeni Dizi",
+            "sortBy": "first_air_date.desc",
+            "tmdbId": null,
+            "filters": {
+              "withGenres": "10759",
+              "voteCountGte": 30
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "MOVIE",
+            "title": "Popüler Film",
+            "sortBy": "popularity.desc",
+            "tmdbId": null,
+            "filters": {
+              "withGenres": "12",
+              "voteCountGte": 50
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "TV",
+            "title": "Popüler Dizi",
+            "sortBy": "popularity.desc",
+            "tmdbId": null,
+            "filters": {
+              "withGenres": "10759",
+              "voteCountGte": 30
+            }
+          }
+        ]
+      },
+      {
+        "id": "fld-animasyon",
+        "title": "Animasyon",
+        "coverImageUrl": null,
+        "heroBackdropUrl": null,
+        "titleLogoUrl": null,
+        "hideTitle": false,
+        "focusGifEnabled": false,
+        "focusGifUrl": null,
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "MOVIE",
+            "title": "Yeni Film",
+            "sortBy": "primary_release_date.desc",
+            "tmdbId": null,
+            "filters": {
+              "withGenres": "16",
+              "voteCountGte": 50
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "TV",
+            "title": "Yeni Dizi",
+            "sortBy": "first_air_date.desc",
+            "tmdbId": null,
+            "filters": {
+              "withGenres": "16",
+              "voteCountGte": 30
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "MOVIE",
+            "title": "Popüler Film",
+            "sortBy": "popularity.desc",
+            "tmdbId": null,
+            "filters": {
+              "withGenres": "16",
+              "voteCountGte": 50
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "TV",
+            "title": "Popüler Dizi",
+            "sortBy": "popularity.desc",
+            "tmdbId": null,
+            "filters": {
+              "withGenres": "16",
+              "voteCountGte": 30
+            }
+          }
+        ]
+      },
+      {
+        "id": "fld-anime",
+        "title": "Anime",
+        "coverImageUrl": null,
+        "heroBackdropUrl": null,
+        "titleLogoUrl": null,
+        "hideTitle": false,
+        "focusGifEnabled": false,
+        "focusGifUrl": null,
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "MOVIE",
+            "title": "Yeni Film",
+            "sortBy": "primary_release_date.desc",
+            "tmdbId": null,
+            "filters": {
+              "withGenres": "16",
+              "withOriginalLanguage": "ja",
+              "voteCountGte": 25
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "TV",
+            "title": "Yeni Dizi",
+            "sortBy": "first_air_date.desc",
+            "tmdbId": null,
+            "filters": {
+              "withGenres": "16",
+              "withOriginalLanguage": "ja",
+              "voteCountGte": 20
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "MOVIE",
+            "title": "Popüler Film",
+            "sortBy": "popularity.desc",
+            "tmdbId": null,
+            "filters": {
+              "withGenres": "16",
+              "withOriginalLanguage": "ja",
+              "voteCountGte": 25
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "TV",
+            "title": "Popüler Dizi",
+            "sortBy": "popularity.desc",
+            "tmdbId": null,
+            "filters": {
+              "withGenres": "16",
+              "withOriginalLanguage": "ja",
+              "voteCountGte": 20
+            }
+          }
+        ]
+      },
+      {
+        "id": "fld-komedi",
+        "title": "Komedi",
+        "coverImageUrl": null,
+        "heroBackdropUrl": null,
+        "titleLogoUrl": null,
+        "hideTitle": false,
+        "focusGifEnabled": false,
+        "focusGifUrl": null,
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "MOVIE",
+            "title": "Yeni Film",
+            "sortBy": "primary_release_date.desc",
+            "tmdbId": null,
+            "filters": {
+              "withGenres": "35",
+              "voteCountGte": 50
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "TV",
+            "title": "Yeni Dizi",
+            "sortBy": "first_air_date.desc",
+            "tmdbId": null,
+            "filters": {
+              "withGenres": "35",
+              "voteCountGte": 30
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "MOVIE",
+            "title": "Popüler Film",
+            "sortBy": "popularity.desc",
+            "tmdbId": null,
+            "filters": {
+              "withGenres": "35",
+              "voteCountGte": 50
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "TV",
+            "title": "Popüler Dizi",
+            "sortBy": "popularity.desc",
+            "tmdbId": null,
+            "filters": {
+              "withGenres": "35",
+              "voteCountGte": 30
+            }
+          }
+        ]
+      },
+      {
+        "id": "fld-suc",
+        "title": "Suç",
+        "coverImageUrl": null,
+        "heroBackdropUrl": null,
+        "titleLogoUrl": null,
+        "hideTitle": false,
+        "focusGifEnabled": false,
+        "focusGifUrl": null,
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "MOVIE",
+            "title": "Yeni Film",
+            "sortBy": "primary_release_date.desc",
+            "tmdbId": null,
+            "filters": {
+              "withGenres": "80",
+              "voteCountGte": 50
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "TV",
+            "title": "Yeni Dizi",
+            "sortBy": "first_air_date.desc",
+            "tmdbId": null,
+            "filters": {
+              "withGenres": "80",
+              "voteCountGte": 30
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "MOVIE",
+            "title": "Popüler Film",
+            "sortBy": "popularity.desc",
+            "tmdbId": null,
+            "filters": {
+              "withGenres": "80",
+              "voteCountGte": 50
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "TV",
+            "title": "Popüler Dizi",
+            "sortBy": "popularity.desc",
+            "tmdbId": null,
+            "filters": {
+              "withGenres": "80",
+              "voteCountGte": 30
+            }
+          }
+        ]
+      },
+      {
+        "id": "fld-belgesel",
+        "title": "Belgesel",
+        "coverImageUrl": null,
+        "heroBackdropUrl": null,
+        "titleLogoUrl": null,
+        "hideTitle": false,
+        "focusGifEnabled": false,
+        "focusGifUrl": null,
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "MOVIE",
+            "title": "Yeni Film",
+            "sortBy": "primary_release_date.desc",
+            "tmdbId": null,
+            "filters": {
+              "withGenres": "99",
+              "voteCountGte": 20
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "TV",
+            "title": "Yeni Dizi",
+            "sortBy": "first_air_date.desc",
+            "tmdbId": null,
+            "filters": {
+              "withGenres": "99",
+              "voteCountGte": 15
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "MOVIE",
+            "title": "Popüler Film",
+            "sortBy": "popularity.desc",
+            "tmdbId": null,
+            "filters": {
+              "withGenres": "99",
+              "voteCountGte": 20
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "TV",
+            "title": "Popüler Dizi",
+            "sortBy": "popularity.desc",
+            "tmdbId": null,
+            "filters": {
+              "withGenres": "99",
+              "voteCountGte": 15
+            }
+          }
+        ]
+      },
+      {
+        "id": "fld-dram",
+        "title": "Dram",
+        "coverImageUrl": null,
+        "heroBackdropUrl": null,
+        "titleLogoUrl": null,
+        "hideTitle": false,
+        "focusGifEnabled": false,
+        "focusGifUrl": null,
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "MOVIE",
+            "title": "Yeni Film",
+            "sortBy": "primary_release_date.desc",
+            "tmdbId": null,
+            "filters": {
+              "withGenres": "18",
+              "voteCountGte": 50
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "TV",
+            "title": "Yeni Dizi",
+            "sortBy": "first_air_date.desc",
+            "tmdbId": null,
+            "filters": {
+              "withGenres": "18",
+              "voteCountGte": 30
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "MOVIE",
+            "title": "Popüler Film",
+            "sortBy": "popularity.desc",
+            "tmdbId": null,
+            "filters": {
+              "withGenres": "18",
+              "voteCountGte": 50
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "TV",
+            "title": "Popüler Dizi",
+            "sortBy": "popularity.desc",
+            "tmdbId": null,
+            "filters": {
+              "withGenres": "18",
+              "voteCountGte": 30
+            }
+          }
+        ]
+      },
+      {
+        "id": "fld-aile",
+        "title": "Aile",
+        "coverImageUrl": null,
+        "heroBackdropUrl": null,
+        "titleLogoUrl": null,
+        "hideTitle": false,
+        "focusGifEnabled": false,
+        "focusGifUrl": null,
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "MOVIE",
+            "title": "Yeni Film",
+            "sortBy": "primary_release_date.desc",
+            "tmdbId": null,
+            "filters": {
+              "withGenres": "10751",
+              "voteCountGte": 40
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "TV",
+            "title": "Yeni Dizi",
+            "sortBy": "first_air_date.desc",
+            "tmdbId": null,
+            "filters": {
+              "withGenres": "10751",
+              "voteCountGte": 25
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "MOVIE",
+            "title": "Popüler Film",
+            "sortBy": "popularity.desc",
+            "tmdbId": null,
+            "filters": {
+              "withGenres": "10751",
+              "voteCountGte": 40
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "TV",
+            "title": "Popüler Dizi",
+            "sortBy": "popularity.desc",
+            "tmdbId": null,
+            "filters": {
+              "withGenres": "10751",
+              "voteCountGte": 25
+            }
+          }
+        ]
+      },
+      {
+        "id": "fld-fantastik",
+        "title": "Fantastik",
+        "coverImageUrl": null,
+        "heroBackdropUrl": null,
+        "titleLogoUrl": null,
+        "hideTitle": false,
+        "focusGifEnabled": false,
+        "focusGifUrl": null,
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "MOVIE",
+            "title": "Yeni Film",
+            "sortBy": "primary_release_date.desc",
+            "tmdbId": null,
+            "filters": {
+              "withGenres": "14",
+              "voteCountGte": 50
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "TV",
+            "title": "Yeni Dizi",
+            "sortBy": "first_air_date.desc",
+            "tmdbId": null,
+            "filters": {
+              "withGenres": "10765",
+              "voteCountGte": 30
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "MOVIE",
+            "title": "Popüler Film",
+            "sortBy": "popularity.desc",
+            "tmdbId": null,
+            "filters": {
+              "withGenres": "14",
+              "voteCountGte": 50
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "TV",
+            "title": "Popüler Dizi",
+            "sortBy": "popularity.desc",
+            "tmdbId": null,
+            "filters": {
+              "withGenres": "10765",
+              "voteCountGte": 30
+            }
+          }
+        ]
+      },
+      {
+        "id": "fld-tarih",
+        "title": "Tarih",
+        "coverImageUrl": null,
+        "heroBackdropUrl": null,
+        "titleLogoUrl": null,
+        "hideTitle": false,
+        "focusGifEnabled": false,
+        "focusGifUrl": null,
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "MOVIE",
+            "title": "Yeni Film",
+            "sortBy": "primary_release_date.desc",
+            "tmdbId": null,
+            "filters": {
+              "withGenres": "36",
+              "voteCountGte": 40
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "MOVIE",
+            "title": "Popüler Film",
+            "sortBy": "popularity.desc",
+            "tmdbId": null,
+            "filters": {
+              "withGenres": "36",
+              "voteCountGte": 40
+            }
+          }
+        ]
+      },
+      {
+        "id": "fld-korku",
+        "title": "Korku",
+        "coverImageUrl": null,
+        "heroBackdropUrl": null,
+        "titleLogoUrl": null,
+        "hideTitle": false,
+        "focusGifEnabled": false,
+        "focusGifUrl": null,
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "MOVIE",
+            "title": "Yeni Film",
+            "sortBy": "primary_release_date.desc",
+            "tmdbId": null,
+            "filters": {
+              "withGenres": "27",
+              "voteCountGte": 40
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "MOVIE",
+            "title": "Popüler Film",
+            "sortBy": "popularity.desc",
+            "tmdbId": null,
+            "filters": {
+              "withGenres": "27",
+              "voteCountGte": 40
+            }
+          }
+        ]
+      },
+      {
+        "id": "fld-muzik",
+        "title": "Müzik",
+        "coverImageUrl": null,
+        "heroBackdropUrl": null,
+        "titleLogoUrl": null,
+        "hideTitle": false,
+        "focusGifEnabled": false,
+        "focusGifUrl": null,
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "MOVIE",
+            "title": "Yeni Film",
+            "sortBy": "primary_release_date.desc",
+            "tmdbId": null,
+            "filters": {
+              "withGenres": "10402",
+              "voteCountGte": 30
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "MOVIE",
+            "title": "Popüler Film",
+            "sortBy": "popularity.desc",
+            "tmdbId": null,
+            "filters": {
+              "withGenres": "10402",
+              "voteCountGte": 30
+            }
+          }
+        ]
+      },
+      {
+        "id": "fld-gizem",
+        "title": "Gizem",
+        "coverImageUrl": null,
+        "heroBackdropUrl": null,
+        "titleLogoUrl": null,
+        "hideTitle": false,
+        "focusGifEnabled": false,
+        "focusGifUrl": null,
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "MOVIE",
+            "title": "Yeni Film",
+            "sortBy": "primary_release_date.desc",
+            "tmdbId": null,
+            "filters": {
+              "withGenres": "9648",
+              "voteCountGte": 40
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "TV",
+            "title": "Yeni Dizi",
+            "sortBy": "first_air_date.desc",
+            "tmdbId": null,
+            "filters": {
+              "withGenres": "9648",
+              "voteCountGte": 25
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "MOVIE",
+            "title": "Popüler Film",
+            "sortBy": "popularity.desc",
+            "tmdbId": null,
+            "filters": {
+              "withGenres": "9648",
+              "voteCountGte": 40
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "TV",
+            "title": "Popüler Dizi",
+            "sortBy": "popularity.desc",
+            "tmdbId": null,
+            "filters": {
+              "withGenres": "9648",
+              "voteCountGte": 25
+            }
+          }
+        ]
+      },
+      {
+        "id": "fld-romantik",
+        "title": "Romantik",
+        "coverImageUrl": null,
+        "heroBackdropUrl": null,
+        "titleLogoUrl": null,
+        "hideTitle": false,
+        "focusGifEnabled": false,
+        "focusGifUrl": null,
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "MOVIE",
+            "title": "Yeni Film",
+            "sortBy": "primary_release_date.desc",
+            "tmdbId": null,
+            "filters": {
+              "withGenres": "10749",
+              "voteCountGte": 40
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "MOVIE",
+            "title": "Popüler Film",
+            "sortBy": "popularity.desc",
+            "tmdbId": null,
+            "filters": {
+              "withGenres": "10749",
+              "voteCountGte": 40
+            }
+          }
+        ]
+      },
+      {
+        "id": "fld-bilimkurgu",
+        "title": "Bilim Kurgu",
+        "coverImageUrl": null,
+        "heroBackdropUrl": null,
+        "titleLogoUrl": null,
+        "hideTitle": false,
+        "focusGifEnabled": false,
+        "focusGifUrl": null,
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "MOVIE",
+            "title": "Yeni Film",
+            "sortBy": "primary_release_date.desc",
+            "tmdbId": null,
+            "filters": {
+              "withGenres": "878",
+              "voteCountGte": 50
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "TV",
+            "title": "Yeni Dizi",
+            "sortBy": "first_air_date.desc",
+            "tmdbId": null,
+            "filters": {
+              "withGenres": "10765",
+              "voteCountGte": 30
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "MOVIE",
+            "title": "Popüler Film",
+            "sortBy": "popularity.desc",
+            "tmdbId": null,
+            "filters": {
+              "withGenres": "878",
+              "voteCountGte": 50
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "TV",
+            "title": "Popüler Dizi",
+            "sortBy": "popularity.desc",
+            "tmdbId": null,
+            "filters": {
+              "withGenres": "10765",
+              "voteCountGte": 30
+            }
+          }
+        ]
+      },
+      {
+        "id": "fld-gerilim",
+        "title": "Gerilim",
+        "coverImageUrl": null,
+        "heroBackdropUrl": null,
+        "titleLogoUrl": null,
+        "hideTitle": false,
+        "focusGifEnabled": false,
+        "focusGifUrl": null,
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "MOVIE",
+            "title": "Yeni Film",
+            "sortBy": "primary_release_date.desc",
+            "tmdbId": null,
+            "filters": {
+              "withGenres": "53",
+              "voteCountGte": 50
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "MOVIE",
+            "title": "Popüler Film",
+            "sortBy": "popularity.desc",
+            "tmdbId": null,
+            "filters": {
+              "withGenres": "53",
+              "voteCountGte": 50
+            }
+          }
+        ]
+      },
+      {
+        "id": "fld-savas",
+        "title": "Savaş",
+        "coverImageUrl": null,
+        "heroBackdropUrl": null,
+        "titleLogoUrl": null,
+        "hideTitle": false,
+        "focusGifEnabled": false,
+        "focusGifUrl": null,
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "MOVIE",
+            "title": "Yeni Film",
+            "sortBy": "primary_release_date.desc",
+            "tmdbId": null,
+            "filters": {
+              "withGenres": "10752",
+              "voteCountGte": 40
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "TV",
+            "title": "Yeni Dizi",
+            "sortBy": "first_air_date.desc",
+            "tmdbId": null,
+            "filters": {
+              "withGenres": "10768",
+              "voteCountGte": 20
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "MOVIE",
+            "title": "Popüler Film",
+            "sortBy": "popularity.desc",
+            "tmdbId": null,
+            "filters": {
+              "withGenres": "10752",
+              "voteCountGte": 40
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "TV",
+            "title": "Popüler Dizi",
+            "sortBy": "popularity.desc",
+            "tmdbId": null,
+            "filters": {
+              "withGenres": "10768",
+              "voteCountGte": 20
+            }
+          }
+        ]
+      },
+      {
+        "id": "fld-western",
+        "title": "Western",
+        "coverImageUrl": null,
+        "heroBackdropUrl": null,
+        "titleLogoUrl": null,
+        "hideTitle": false,
+        "focusGifEnabled": false,
+        "focusGifUrl": null,
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "MOVIE",
+            "title": "Yeni Film",
+            "sortBy": "primary_release_date.desc",
+            "tmdbId": null,
+            "filters": {
+              "withGenres": "37",
+              "voteCountGte": 30
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "TV",
+            "title": "Yeni Dizi",
+            "sortBy": "first_air_date.desc",
+            "tmdbId": null,
+            "filters": {
+              "withGenres": "37",
+              "voteCountGte": 20
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "MOVIE",
+            "title": "Popüler Film",
+            "sortBy": "popularity.desc",
+            "tmdbId": null,
+            "filters": {
+              "withGenres": "37",
+              "voteCountGte": 30
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "TV",
+            "title": "Popüler Dizi",
+            "sortBy": "popularity.desc",
+            "tmdbId": null,
+            "filters": {
+              "withGenres": "37",
+              "voteCountGte": 20
+            }
+          }
+        ]
+      },
+      {
+        "id": "fld-reality",
+        "title": "Reality",
+        "coverImageUrl": null,
+        "heroBackdropUrl": null,
+        "titleLogoUrl": null,
+        "hideTitle": false,
+        "focusGifEnabled": false,
+        "focusGifUrl": null,
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "TV",
+            "title": "Yeni Dizi",
+            "sortBy": "first_air_date.desc",
+            "tmdbId": null,
+            "filters": {
+              "withGenres": "10764",
+              "voteCountGte": 15
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "TV",
+            "title": "Popüler Dizi",
+            "sortBy": "popularity.desc",
+            "tmdbId": null,
+            "filters": {
+              "withGenres": "10764",
+              "voteCountGte": 15
+            }
+          }
+        ]
+      }
+    ]
+  }
+]

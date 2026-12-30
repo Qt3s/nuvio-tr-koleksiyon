@@ -1,0 +1,2577 @@
+{
+  "providers_tr": {
+    "netflix": {
+      "id": "8",
+      "name": "Netflix",
+      "region": "TR",
+      "logo": "https://image.tmdb.org/t/p/original/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
+    },
+    "amazon prime video": {
+      "id": "119",
+      "name": "Amazon Prime Video",
+      "region": "TR",
+      "logo": "https://image.tmdb.org/t/p/original/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png"
+    },
+    "disney plus": {
+      "id": "337",
+      "name": "Disney Plus",
+      "region": "TR",
+      "logo": "https://image.tmdb.org/t/p/original/iLCmLLMD70OxdD9URgc9pHUpwV.png"
+    },
+    "youtube premium": {
+      "id": "188",
+      "name": "YouTube Premium",
+      "region": "TR",
+      "logo": "https://image.tmdb.org/t/p/original/44ytWgaekeV3535EKiCEiEv4hib.png"
+    },
+    "justwatch tv beta": {
+      "id": "2791",
+      "name": "JustWatch TV Beta",
+      "region": "TR",
+      "logo": "https://image.tmdb.org/t/p/original/xH6mPyalPS0fjO4N2VYvXZx30dA.png"
+    },
+    "apple tv store": {
+      "id": "2",
+      "name": "Apple TV Store",
+      "region": "TR",
+      "logo": "https://image.tmdb.org/t/p/original/r2TvTKOnkn3zNco2GsmR1IcvUdK.png"
+    },
+    "mubi": {
+      "id": "11",
+      "name": "MUBI",
+      "region": "TR",
+      "logo": "https://image.tmdb.org/t/p/original/qghA6M8Gz8laDKFWiHiISXNM5GH.png"
+    },
+    "curiosity stream": {
+      "id": "190",
+      "name": "Curiosity Stream",
+      "region": "TR",
+      "logo": "https://image.tmdb.org/t/p/original/hzKVwoasJXOvw4See9Ef4xVm6a0.png"
+    },
+    "tv+": {
+      "id": "1904",
+      "name": "TV+",
+      "region": "TR",
+      "logo": "https://image.tmdb.org/t/p/original/1979mDHz4LhcDhU9mztmdQMGt9e.png"
+    },
+    "docsville": {
+      "id": "475",
+      "name": "DOCSVILLE",
+      "region": "TR",
+      "logo": "https://image.tmdb.org/t/p/original/y1S2ha1b0v6r8t0G7pVi0tjybkD.png"
+    },
+    "wow presents plus": {
+      "id": "546",
+      "name": "WOW Presents Plus",
+      "region": "TR",
+      "logo": "https://image.tmdb.org/t/p/original/5gX7pcpzmDUKrBOBdQcDwY6BmHJ.png"
+    },
+    "magellan tv": {
+      "id": "551",
+      "name": "Magellan TV",
+      "region": "TR",
+      "logo": "https://image.tmdb.org/t/p/original/nWOrfdZwXrvj3RJy8KDHTKLsHH2.png"
+    },
+    "broadwayhd": {
+      "id": "554",
+      "name": "BroadwayHD",
+      "region": "TR",
+      "logo": "https://image.tmdb.org/t/p/original/mCmayDDUrljtwAL4LdZxQNqGpdW.png"
+    },
+    "filmzie": {
+      "id": "559",
+      "name": "Filmzie",
+      "region": "TR",
+      "logo": "https://image.tmdb.org/t/p/original/mWYM01PPElsKzpAVqGWW4Bg6jXr.png"
+    },
+    "dekkoo": {
+      "id": "444",
+      "name": "Dekkoo",
+      "region": "TR",
+      "logo": "https://image.tmdb.org/t/p/original/lrbuVYWeQVmOIU0ef3PjTd3S3BL.png"
+    },
+    "true story": {
+      "id": "567",
+      "name": "True Story",
+      "region": "TR",
+      "logo": "https://image.tmdb.org/t/p/original/8GhqUONuCqGOO4J8WaKwJNVgKPB.png"
+    },
+    "docalliance films": {
+      "id": "569",
+      "name": "DocAlliance Films",
+      "region": "TR",
+      "logo": "https://image.tmdb.org/t/p/original/2krrZManY55Nxe0Ays8RYmJyuBl.png"
+    },
+    "hoichoi": {
+      "id": "315",
+      "name": "Hoichoi",
+      "region": "TR",
+      "logo": "https://image.tmdb.org/t/p/original/5hRN5rP8flMJ4zE6aVPsBr36Orw.png"
+    },
+    "eventive": {
+      "id": "677",
+      "name": "Eventive",
+      "region": "TR",
+      "logo": "https://image.tmdb.org/t/p/original/qMxMO56xKrmHSIoTHtx8rsnob4E.png"
+    },
+    "cultpix": {
+      "id": "692",
+      "name": "Cultpix",
+      "region": "TR",
+      "logo": "https://image.tmdb.org/t/p/original/3aVmoEV7qoykwv3a9KTOWntUiQz.png"
+    },
+    "takflix": {
+      "id": "1771",
+      "name": "Takflix",
+      "region": "TR",
+      "logo": "https://image.tmdb.org/t/p/original/4wpKiUfoIaMgOGrkByEApupM8iJ.png"
+    },
+    "exxen": {
+      "id": "1791",
+      "name": "Exxen",
+      "region": "TR",
+      "logo": "https://image.tmdb.org/t/p/original/aCIxr5xFhKXZ6H07JSVmdlQRnNE.png"
+    },
+    "sun nxt": {
+      "id": "309",
+      "name": "Sun Nxt",
+      "region": "TR",
+      "logo": "https://image.tmdb.org/t/p/original/aOdc0phvarGQPIWe9qTZgKMbuJ1.png"
+    },
+    "tod tv": {
+      "id": "1826",
+      "name": "TOD TV",
+      "region": "TR",
+      "logo": "https://image.tmdb.org/t/p/original/eiCuN1MX27vmKxhZ5Btwshf9zD5.png"
+    },
+    "crunchyroll": {
+      "id": "283",
+      "name": "Crunchyroll",
+      "region": "TR",
+      "logo": "https://image.tmdb.org/t/p/original/9TI3yfZq3DrTtLFKD7nNULgOLCf.png"
+    },
+    "shahid vip": {
+      "id": "1715",
+      "name": "Shahid VIP",
+      "region": "TR",
+      "logo": "https://image.tmdb.org/t/p/original/vounAESqOKlhTk7IqZ62i4Ais9m.png"
+    },
+    "jolt film": {
+      "id": "2330",
+      "name": "Jolt Film",
+      "region": "TR",
+      "logo": "https://image.tmdb.org/t/p/original/gWxTChrdAKS5O9GaoEdPeDos5IM.png"
+    },
+    "found tv": {
+      "id": "2478",
+      "name": "FOUND TV",
+      "region": "TR",
+      "logo": "https://image.tmdb.org/t/p/original/grOi86KbC5hMKrgmlj1NoJziN46.png"
+    },
+    "hbo max": {
+      "id": "1899",
+      "name": "HBO Max",
+      "region": "TR",
+      "logo": "https://image.tmdb.org/t/p/original/726xnvmkuvv7jkz1byAdffROEX4.png"
+    },
+    "bloodstream": {
+      "id": "2555",
+      "name": "Bloodstream",
+      "region": "TR",
+      "logo": "https://image.tmdb.org/t/p/original/zIPTfKHm7IETcIxd0Ckzarmuzxc.png"
+    },
+    "tivibu": {
+      "id": "1833",
+      "name": "Tivibu",
+      "region": "TR",
+      "logo": "https://image.tmdb.org/t/p/original/vBj7BOflQ23Q4yHcSpt3sv6qyud.png"
+    },
+    "movieme": {
+      "id": "2565",
+      "name": "MovieMe",
+      "region": "TR",
+      "logo": "https://image.tmdb.org/t/p/original/2g18igrybmzO1amMWOGRa9wVev1.png"
+    },
+    "kableone": {
+      "id": "2603",
+      "name": "KableOne",
+      "region": "TR",
+      "logo": "https://image.tmdb.org/t/p/original/qQGAhhZv7Ul1yvntVHPpLT5icKb.png"
+    },
+    "caixaforum+": {
+      "id": "2620",
+      "name": "CaixaForum+",
+      "region": "TR",
+      "logo": "https://image.tmdb.org/t/p/original/oI146z4YJRi0smx3KetNJIrQb1X.png"
+    },
+    "artiflix": {
+      "id": "2623",
+      "name": "Artiflix",
+      "region": "TR",
+      "logo": "https://image.tmdb.org/t/p/original/e1L7WKKO6QQQbNvwmeNtjrkhlxu.png"
+    },
+    "amazon video": {
+      "id": "10",
+      "name": "Amazon Video",
+      "region": "TR",
+      "logo": "https://image.tmdb.org/t/p/original/yWBzCH5EICpJ10dOl5iyg6uEthy.png"
+    },
+    "artify": {
+      "id": "2685",
+      "name": "Artify",
+      "region": "TR",
+      "logo": "https://image.tmdb.org/t/p/original/lQfpJoTAllou0i9doRwivvCZBcj.png"
+    },
+    "pijama films": {
+      "id": "2765",
+      "name": "Pijama Films",
+      "region": "TR",
+      "logo": "https://image.tmdb.org/t/p/original/8hCRb7SQUBQ3eZsyiUrOPbCJeA9.png"
+    },
+    "mubi amazon channel": {
+      "id": "201",
+      "name": "MUBI Amazon Channel",
+      "region": "TR",
+      "logo": "https://image.tmdb.org/t/p/original/xiiodRUXebLtKOGKhoseLST1V74.png"
+    },
+    "d-smart go": {
+      "id": "1905",
+      "name": "D-Smart Go",
+      "region": "TR",
+      "logo": "https://image.tmdb.org/t/p/original/cRIguLeGL0Idsq9nU1PJRqSjZZT.png"
+    },
+    "lionsgate+ amazon channel": {
+      "id": "2358",
+      "name": "Lionsgate+ Amazon Channel",
+      "region": "TR",
+      "logo": "https://image.tmdb.org/t/p/original/hSrJzi0npZvTlE1u4b9Xg0tYoV.png"
+    },
+    "mgm plus amazon channel": {
+      "id": "2141",
+      "name": "MGM Plus Amazon Channel",
+      "region": "TR",
+      "logo": "https://image.tmdb.org/t/p/original/8QQtE9qpTIBxTYdvKRcwHOYfklo.png"
+    },
+    "turk on video amazon channel": {
+      "id": "693",
+      "name": "Turk On Video Amazon Channel",
+      "region": "TR",
+      "logo": "https://image.tmdb.org/t/p/original/Ag8OQshWEERqTBBVyt3eToIVQmJ.png"
+    },
+    "indieflix shorts amazon channel": {
+      "id": "2405",
+      "name": "IndieFlix Shorts Amazon Channel",
+      "region": "TR",
+      "logo": "https://image.tmdb.org/t/p/original/ruCoPekRuvVDQwlWA2wrilOWXs8.png"
+    },
+    "the hollywood channel amazon channel": {
+      "id": "2937",
+      "name": "The Hollywood Channel Amazon Channel",
+      "region": "TR",
+      "logo": "https://image.tmdb.org/t/p/original/npHLsmK1oICJR9kbdAEhef9U3Q3.png"
+    },
+    "tabii": {
+      "id": "2235",
+      "name": "tabii",
+      "region": "TR",
+      "logo": "https://image.tmdb.org/t/p/original/coMlFw0TyhSsjYymg1TDagVHFNH.png"
+    },
+    "puhutv": {
+      "id": "342",
+      "name": "puhutv",
+      "region": "TR",
+      "logo": "https://image.tmdb.org/t/p/original/uAdngQJkkzQkG5VC5H8kMNbrmfP.png"
+    }
+  },
+  "providers_us": {
+    "netflix": {
+      "id": "8",
+      "name": "Netflix",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
+    },
+    "amazon prime video": {
+      "id": "9",
+      "name": "Amazon Prime Video",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png"
+    },
+    "apple tv": {
+      "id": "350",
+      "name": "Apple TV",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/aeDW7YrusPzEnc2KJIptzfdxR4F.png"
+    },
+    "disney plus": {
+      "id": "337",
+      "name": "Disney Plus",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/iLCmLLMD70OxdD9URgc9pHUpwV.png"
+    },
+    "hulu": {
+      "id": "15",
+      "name": "Hulu",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/liS0wrb71JJQaA3aAx1CqdXl04v.png"
+    },
+    "justwatch tv free": {
+      "id": "2285",
+      "name": "JustWatch TV Free",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/83PO4RY6RRJ7QcnTcax5krlBlL3.png"
+    },
+    "amazon video": {
+      "id": "10",
+      "name": "Amazon Video",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/yWBzCH5EICpJ10dOl5iyg6uEthy.png"
+    },
+    "apple tv store": {
+      "id": "2",
+      "name": "Apple TV Store",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/r2TvTKOnkn3zNco2GsmR1IcvUdK.png"
+    },
+    "fubotv": {
+      "id": "257",
+      "name": "fuboTV",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/7jEI6TaNr6V9jZrd19NFnxQAGUt.png"
+    },
+    "justwatch tv store": {
+      "id": "2784",
+      "name": "JustWatch TV Store",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/yaG1B5qWFg0ieYuX7MJIpOLnWjq.png"
+    },
+    "hbo max amazon channel": {
+      "id": "1825",
+      "name": "HBO Max Amazon Channel",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/m7cewZTFp8XPc8srBKeEwdnOQCv.png"
+    },
+    "justwatch tv plus": {
+      "id": "2785",
+      "name": "JustWatch TV Plus",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/wtb68UvVMw1scC2XrOd0ymaf26b.png"
+    },
+    "crunchyroll": {
+      "id": "283",
+      "name": "Crunchyroll",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/9TI3yfZq3DrTtLFKD7nNULgOLCf.png"
+    },
+    "mgm+ amazon channel": {
+      "id": "583",
+      "name": "MGM+ Amazon Channel",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/8QQtE9qpTIBxTYdvKRcwHOYfklo.png"
+    },
+    "paramount plus premium": {
+      "id": "2303",
+      "name": "Paramount Plus Premium",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/g4Y6n2mUMQbkhEVvZwMKBLLRRTU.png"
+    },
+    "paramount plus essential": {
+      "id": "2616",
+      "name": "Paramount Plus Essential",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/uNV1s3S8ygxzuj7H2VJas8ioeXV.png"
+    },
+    "peacock premium": {
+      "id": "386",
+      "name": "Peacock Premium",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/2ugN55zrPQldjWB3nATmI0Gq0Gx.png"
+    },
+    "philo": {
+      "id": "2383",
+      "name": "Philo",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/ayl159JbbPi1VccsaNeLxkKTCgv.png"
+    },
+    "brew": {
+      "id": "2736",
+      "name": "Brew",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/kzQfwUYCdIclbypwxowcz3pBXdQ.png"
+    },
+    "curiosity stream": {
+      "id": "190",
+      "name": "Curiosity Stream",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/hzKVwoasJXOvw4See9Ef4xVm6a0.png"
+    },
+    "google play movies": {
+      "id": "3",
+      "name": "Google Play Movies",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/qk0A1yXeGlXiQlHuwmVBWg3Zr3x.png"
+    },
+    "youtube": {
+      "id": "192",
+      "name": "YouTube",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/azVokk6IrHkDzb0HdxP8Hv2UdRL.png"
+    },
+    "crunchyroll amazon channel": {
+      "id": "1968",
+      "name": "Crunchyroll Amazon Channel",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/gvP8rDAjZuScR8KGlsSMgax3uFJ.png"
+    },
+    "amc plus apple tv channel": {
+      "id": "1854",
+      "name": "AMC Plus Apple TV channel",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/8H46gJcDHVxOuomEtcuRNeW4xcM.png"
+    },
+    "britbox apple tv channel": {
+      "id": "1852",
+      "name": "Britbox Apple TV channel",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/5BAKAIBQc3vcQ1Omz0W8PAoEEIS.png"
+    },
+    "paramount+ amazon channel": {
+      "id": "582",
+      "name": "Paramount+ Amazon Channel",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/lWi7AEUEPDkLKcUatGUPRGCZlv3.png"
+    },
+    "discovery+ amazon channel": {
+      "id": "584",
+      "name": "Discovery+ Amazon Channel",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/7kVnKOe6z99ih5QLCG5JZ5rXdd8.png"
+    },
+    "amc+ amazon channel": {
+      "id": "528",
+      "name": "AMC+ Amazon Channel",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/eDAFdmOuhx8gjW6NUcmoZqDsv3H.png"
+    },
+    "the roku channel": {
+      "id": "207",
+      "name": "The Roku Channel",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/iS5etKRskm6MU7gZ5T4MEiler0g.png"
+    },
+    "amc+ roku premium channel": {
+      "id": "635",
+      "name": "AMC+ Roku Premium Channel",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/maBnTX6W8XvqGcnTFi7V025JW4z.png"
+    },
+    "amc+": {
+      "id": "526",
+      "name": "AMC+",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/1ptgGXMmHcywlZqw23YcUXbz8NH.png"
+    },
+    "mgm plus roku premium channel": {
+      "id": "636",
+      "name": "MGM Plus Roku Premium Channel",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/74KcHWKZFq8wjycghHG3DWCJowu.png"
+    },
+    "youtube premium": {
+      "id": "188",
+      "name": "YouTube Premium",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/44ytWgaekeV3535EKiCEiEv4hib.png"
+    },
+    "the cw": {
+      "id": "83",
+      "name": "The CW",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/bnCAFLOb6yVCYtuOKXT9c7iLWWD.png"
+    },
+    "kanopy": {
+      "id": "191",
+      "name": "Kanopy",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/tz5X8LglTKvLbpnCYU15b3IybRY.png"
+    },
+    "hoopla": {
+      "id": "212",
+      "name": "Hoopla",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/qlHxyyvtFt5M101P1ELnVUI6IGR.png"
+    },
+    "fandango at home": {
+      "id": "7",
+      "name": "Fandango At Home",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/cnha7RGoPnPDfyYFDWRO1ue4nQv.png"
+    },
+    "youtube tv": {
+      "id": "2528",
+      "name": "YouTube TV",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/8IZzPSbNeBX72X5Jb3iRUVbSnK7.png"
+    },
+    "fandango at home free": {
+      "id": "332",
+      "name": "Fandango at Home Free",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/cnha7RGoPnPDfyYFDWRO1ue4nQv.png"
+    },
+    "criterion channel": {
+      "id": "258",
+      "name": "Criterion Channel",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/qRLg7VSbmz2NzrWwW84UgCjcIqo.png"
+    },
+    "pbs": {
+      "id": "209",
+      "name": "PBS",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/uxOl1DK2kNswlPw5H0c1SC5knxm.png"
+    },
+    "fxnow": {
+      "id": "123",
+      "name": "FXNow",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/hKMr0q8EBEKh9BbMwlvZMHuf2FL.png"
+    },
+    "flixhouse": {
+      "id": "2239",
+      "name": "FlixHouse",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/nl89DxKkXkkcKBQOWObvUgWzAnd.png"
+    },
+    "amc": {
+      "id": "80",
+      "name": "AMC",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/sxtPQ1R3rdToGZW2ioi0WS8HsfH.png"
+    },
+    "sun nxt": {
+      "id": "309",
+      "name": "Sun Nxt",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/aOdc0phvarGQPIWe9qTZgKMbuJ1.png"
+    },
+    "fandor": {
+      "id": "25",
+      "name": "Fandor",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/dQjFpnvV5KU813Vur8QK6vQ6HzH.png"
+    },
+    "nbc": {
+      "id": "79",
+      "name": "NBC",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/oJjvgZDVQzHMnBarBGSFwU5ZsnT.png"
+    },
+    "mgm plus": {
+      "id": "34",
+      "name": "MGM Plus",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/8JAY4r4aYkdQ7RipeB4eyGve4aH.png"
+    },
+    "freeform": {
+      "id": "211",
+      "name": "Freeform",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/piqnJXItUCwIjWy0mdBxK1pDgFw.png"
+    },
+    "a&e": {
+      "id": "156",
+      "name": "A&E",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/u7VZraDY76VnZUntq4ebRk5LGEO.png"
+    },
+    "lifetime": {
+      "id": "157",
+      "name": "Lifetime",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/x8RGb2hRAkd7AD3MhRKm6LhrZXh.png"
+    },
+    "shudder": {
+      "id": "99",
+      "name": "Shudder",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/utSkEJ65ZskJt5EzNNZjSIPXjvr.png"
+    },
+    "acorn tv": {
+      "id": "87",
+      "name": "Acorn TV",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/evVbQShFsZ2VganOSYl6GfH9z7R.png"
+    },
+    "sundance now": {
+      "id": "143",
+      "name": "Sundance Now",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/jq10y5YxhkFeetWc3oPP9VASNeH.png"
+    },
+    "mubi": {
+      "id": "11",
+      "name": "MUBI",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/qghA6M8Gz8laDKFWiHiISXNM5GH.png"
+    },
+    "britbox": {
+      "id": "151",
+      "name": "BritBox",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/nOQY4OdpY4S19XqX3z4jm3FrjM7.png"
+    },
+    "netflix kids": {
+      "id": "175",
+      "name": "Netflix Kids",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/kARynlhleZGjp5fQw7GNfO4ukN6.png"
+    },
+    "allblk": {
+      "id": "251",
+      "name": "ALLBLK",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/yRUC6QR9R0lARgWndEyfYcyqEhp.png"
+    },
+    "history vault": {
+      "id": "268",
+      "name": "History Vault",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/duizuTCr1cN6MpYPQTfZQzyPT9G.png"
+    },
+    "paramount+ roku premium channel": {
+      "id": "633",
+      "name": "Paramount+ Roku Premium Channel",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/bpsMryhgMJJ4OZuLoPc3jEKZvte.png"
+    },
+    "wwe network": {
+      "id": "260",
+      "name": "WWE Network",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/wy96jFx1o9Vxqq6hEz8NFxaNp1s.png"
+    },
+    "pure flix": {
+      "id": "278",
+      "name": "Pure Flix",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/1HB3SsK1am0dAiGv3cISCbiuEiP.png"
+    },
+    "lifetime movie club": {
+      "id": "284",
+      "name": "Lifetime Movie Club",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/6eVFdH4jkqLSzP3ibwI5yeO5bxB.png"
+    },
+    "pbs kids amazon channel": {
+      "id": "293",
+      "name": "PBS Kids Amazon Channel",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/yEqS1IwOGwT25xwVAnDhaAWAfV1.png"
+    },
+    "cinemax amazon channel": {
+      "id": "289",
+      "name": "Cinemax Amazon Channel",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/m0MUtCbanDjAOwTqLj3xonDmMlQ.png"
+    },
+    "hallmark+ amazon channel": {
+      "id": "290",
+      "name": "Hallmark+ Amazon Channel",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/8iBCQ2pvKfy0LE9VkPIeRvX5jxb.png"
+    },
+    "pbs masterpiece amazon channel": {
+      "id": "294",
+      "name": "PBS Masterpiece Amazon Channel",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/7T1crcoguLvNPiac3Mlppoo5Nhf.png"
+    },
+    "mz choice amazon channel": {
+      "id": "291",
+      "name": "MZ Choice Amazon Channel",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/4hm2dxm9WlAiGMtCTJHmlLP9q46.png"
+    },
+    "sling tv": {
+      "id": "299",
+      "name": "Sling TV",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/yGrf3oXSB05yERHyHj6dYiO9QBC.png"
+    },
+    "pluto tv": {
+      "id": "300",
+      "name": "Pluto TV",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/7tzScXyBQRd9wasxm7Qk3MRDZ6J.png"
+    },
+    "byutv": {
+      "id": "2129",
+      "name": "BYUtv",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/kR2Fhd9aadIyxnKRwCg4MSS0tkz.png"
+    },
+    "hidive": {
+      "id": "430",
+      "name": "HiDive",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/tXGw7tENMMUV7zqLSVhPUOKgazh.png"
+    },
+    "vix": {
+      "id": "457",
+      "name": "VIX ",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/oaXs0EmYVOYYgNoWHjstC5ciysz.png"
+    },
+    "night flight plus": {
+      "id": "455",
+      "name": "Night Flight Plus",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/mGXUqpxgLt2Ikk0N43y24tbAiNJ.png"
+    },
+    "dekkoo": {
+      "id": "444",
+      "name": "Dekkoo",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/lrbuVYWeQVmOIU0ef3PjTd3S3BL.png"
+    },
+    "retrocrush": {
+      "id": "446",
+      "name": "Retrocrush",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/4iwygwiUGUVzgzIw2z952oTjvzr.png"
+    },
+    "shout! factory tv": {
+      "id": "439",
+      "name": "Shout! Factory TV",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/dkvwS5QdsJoLx5gruvLzYRdyZgd.png"
+    },
+    "ovid": {
+      "id": "433",
+      "name": "OVID",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/gbl8zVPbs5CpD0QwrALMxYQGyDN.png"
+    },
+    "chai flicks": {
+      "id": "438",
+      "name": "Chai Flicks",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/PJfgQ8u1gB6RIUDgCr7THZu4lW.png"
+    },
+    "mhz choice": {
+      "id": "427",
+      "name": "Mhz Choice",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/5ldSzXkJWUdzAC4B9KMwiU7i66Z.png"
+    },
+    "shudder amazon channel": {
+      "id": "204",
+      "name": "Shudder Amazon Channel",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/4OKLhaMjhFdf2Q65xj00MAMQ8s9.png"
+    },
+    "mubi amazon channel": {
+      "id": "201",
+      "name": "MUBI Amazon Channel",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/xiiodRUXebLtKOGKhoseLST1V74.png"
+    },
+    "acorntv amazon channel": {
+      "id": "196",
+      "name": "AcornTV Amazon Channel",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/aZaiV9IiNo9tIFdCWnoJP0EjLmb.png"
+    },
+    "britbox amazon channel": {
+      "id": "197",
+      "name": "BritBox Amazon Channel",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/m6yqD0bxwIkxiJhJSS9jOb1p0dY.png"
+    },
+    "starz amazon channel": {
+      "id": "1794",
+      "name": "Starz Amazon Channel",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/sEgjFBdkzVeOkt9rwwuHsloMwxq.png"
+    },
+    "fandor amazon channel": {
+      "id": "199",
+      "name": "Fandor Amazon Channel",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/9KB5YiwgQ9dpXVd6kaFJYBreccN.png"
+    },
+    "screambox amazon channel": {
+      "id": "202",
+      "name": "Screambox Amazon Channel",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/sYHCod34BDSQJvSeATz7SNeTBdo.png"
+    },
+    "sundance now amazon channel": {
+      "id": "205",
+      "name": "Sundance Now Amazon Channel",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/rrx9xyr3yt1UudO2HoLqqLiBgNd.png"
+    },
+    "adult swim": {
+      "id": "318",
+      "name": "Adult Swim",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/8kxQ2sWiGQJGdRgP7yeKiWp93Sg.png"
+    },
+    "usa network": {
+      "id": "322",
+      "name": "USA Network",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/6OtsUKIBU0JoJQ5wCZ68u5Xh3sV.png"
+    },
+    "flixfling": {
+      "id": "331",
+      "name": "FlixFling",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/evn6Ed6uIHQnTMKt9cuHtV9IqfJ.png"
+    },
+    "youtube free": {
+      "id": "235",
+      "name": "YouTube Free",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/bgJgtAcu1GZDvqUZq58xXXz2DCW.png"
+    },
+    "rakuten viki": {
+      "id": "344",
+      "name": "Rakuten Viki",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/udsddXSp2oJG21S2aFu7yYdJDca.png"
+    },
+    "tcm": {
+      "id": "361",
+      "name": "TCM",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/elu5IKQ5snXkDIUySRDwMErwfVw.png"
+    },
+    "tnt": {
+      "id": "363",
+      "name": "TNT",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/fDguQ0cx862upPkZGpnX4MBAdPV.png"
+    },
+    "bbc america": {
+      "id": "397",
+      "name": "BBC America",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/71qDMvhslvnHV50Nw8zjJk8fP3S.png"
+    },
+    "indieflix": {
+      "id": "368",
+      "name": "IndieFlix",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/gd1MpoQsyhZBHSB3xa7owEj3V6l.png"
+    },
+    "vimeo": {
+      "id": "2529",
+      "name": "Vimeo",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/2b3uc1e2bFLF4uVGpmnhvKnf0Yf.png"
+    },
+    "here tv": {
+      "id": "417",
+      "name": "Here TV",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/sl2thOUPy6URCIoWU6Pr3kLs8Y9.png"
+    },
+    "flix premiere": {
+      "id": "432",
+      "name": "Flix Premiere",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/kdSsJ2hO34ECmdirbUE2Xbe67f1.png"
+    },
+    "tbs": {
+      "id": "506",
+      "name": "TBS",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/rjWg8HVRMuJpznrlD8r28dbMEYi.png"
+    },
+    "asiancrush": {
+      "id": "514",
+      "name": "AsianCrush",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/phYqMSDZeFYiINu4flhfg05CXi1.png"
+    },
+    "docsville": {
+      "id": "475",
+      "name": "DOCSVILLE",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/y1S2ha1b0v6r8t0G7pVi0tjybkD.png"
+    },
+    "revry": {
+      "id": "473",
+      "name": "Revry",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/9gJ0HHd9CokbZxXxvwT14m1U8Jk.png"
+    },
+    "spectrum on demand": {
+      "id": "486",
+      "name": "Spectrum On Demand",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/gpijFQEkC53P6LWgZNvSPi0jX2P.png"
+    },
+    "hi-yah": {
+      "id": "503",
+      "name": "Hi-YAH",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/9KusdPG2YZQLGJB6tg6nwVOBi3P.png"
+    },
+    "tru tv": {
+      "id": "507",
+      "name": "tru TV",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/1A9hg2zYTkr56N9rydlf6Y6gex0.png"
+    },
+    "disneynow": {
+      "id": "508",
+      "name": "DisneyNOW",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/AgSkk2Kop8qxrIFgda3u0M9726Y.png"
+    },
+    "plex": {
+      "id": "538",
+      "name": "Plex",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/c9uUCqNjgwqgv9K6NlwDpmDQSjg.png"
+    },
+    "wow presents plus": {
+      "id": "546",
+      "name": "WOW Presents Plus",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/5gX7pcpzmDUKrBOBdQcDwY6BmHJ.png"
+    },
+    "magellan tv": {
+      "id": "551",
+      "name": "Magellan TV",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/nWOrfdZwXrvj3RJy8KDHTKLsHH2.png"
+    },
+    "broadwayhd": {
+      "id": "554",
+      "name": "BroadwayHD",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/mCmayDDUrljtwAL4LdZxQNqGpdW.png"
+    },
+    "filmzie": {
+      "id": "559",
+      "name": "Filmzie",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/mWYM01PPElsKzpAVqGWW4Bg6jXr.png"
+    },
+    "true story": {
+      "id": "567",
+      "name": "True Story",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/8GhqUONuCqGOO4J8WaKwJNVgKPB.png"
+    },
+    "moviesaints": {
+      "id": "562",
+      "name": "MovieSaints",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/8l3XQdcHxewe2oKDaaWPt3MwfJF.png"
+    },
+    "docalliance films": {
+      "id": "569",
+      "name": "DocAlliance Films",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/2krrZManY55Nxe0Ays8RYmJyuBl.png"
+    },
+    "ondemandkorea": {
+      "id": "575",
+      "name": "OnDemandKorea",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/i4SfocrepzTTMMdakAdoQqr7w7y.png"
+    },
+    "hoichoi": {
+      "id": "315",
+      "name": "Hoichoi",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/5hRN5rP8flMJ4zE6aVPsBr36Orw.png"
+    },
+    "darkroom": {
+      "id": "2308",
+      "name": "Darkroom",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/5xMSwtgON8LE017cwGgYALZzIla.png"
+    },
+    "iqiyi": {
+      "id": "581",
+      "name": "iQIYI",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/uOrEM4cNrfroppdRSxsbbW85uxi.png"
+    },
+    "metrograph": {
+      "id": "585",
+      "name": "Metrograph",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/7CoxpQuxfZRyDqiZozyvj51xquO.png"
+    },
+    "amazon prime video free with ads": {
+      "id": "613",
+      "name": "Amazon Prime Video Free with Ads",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/suzvUvpASlZRU5LChkfOFigyzDF.png"
+    },
+    "public domain movies": {
+      "id": "638",
+      "name": "Public Domain Movies",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/MXKo5SdDmdMLCMx5hHE0t5RxNZ.png"
+    },
+    "eternal family": {
+      "id": "2411",
+      "name": "Eternal Family",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/yTuRc3SbpRbFdJTmYRgrcvv6sdk.png"
+    },
+    "fawesome": {
+      "id": "2409",
+      "name": "Fawesome",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/j2eZiMDNQ6SDNZOu9LJ3wpN5tMx.png"
+    },
+    "cultpix": {
+      "id": "692",
+      "name": "Cultpix",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/3aVmoEV7qoykwv3a9KTOWntUiQz.png"
+    },
+    "eventive": {
+      "id": "677",
+      "name": "Eventive",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/qMxMO56xKrmHSIoTHtx8rsnob4E.png"
+    },
+    "aha": {
+      "id": "532",
+      "name": "aha",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/lQfufiZGM4PKayHZrWDADGC1aU3.png"
+    },
+    "shortstv amazon channel": {
+      "id": "688",
+      "name": "ShortsTV Amazon Channel",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/pqUaE4UBNNhV5PgEZqA7GMVOHq3.png"
+    },
+    "takflix": {
+      "id": "1771",
+      "name": "Takflix",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/4wpKiUfoIaMgOGrkByEApupM8iJ.png"
+    },
+    "klassiki": {
+      "id": "1793",
+      "name": "Klassiki",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/1MqyFZLVp8rbpBq4e7EYH4w7fqi.png"
+    },
+    "netflix standard with ads": {
+      "id": "1796",
+      "name": "Netflix Standard with Ads",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/5LI5vushNklC7TYvvKit2uLZP38.png"
+    },
+    "hbo max": {
+      "id": "1899",
+      "name": "HBO Max",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/726xnvmkuvv7jkz1byAdffROEX4.png"
+    },
+    "cohen media amazon channel": {
+      "id": "1811",
+      "name": "Cohen Media Amazon Channel",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/44OhcIM4j7QWuEHwpS5f27HfJdU.png"
+    },
+    "espn": {
+      "id": "1718",
+      "name": "ESPN",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/dLhRhogB1Jd3acwbJiKIUJbANU5.png"
+    },
+    "vix premium amazon channel": {
+      "id": "1866",
+      "name": "ViX Premium Amazon Channel",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/fjP1h6WJhOK3Te2J6VkXuJEjrs7.png"
+    },
+    "runtime": {
+      "id": "1875",
+      "name": "Runtime",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/17C683WAwlJ5RyWffhmT8dVlh1d.png"
+    },
+    "fandango": {
+      "id": "60",
+      "name": "Fandango",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/ccAnvld9oycaXLql98KNmyq8GGj.png"
+    },
+    "discovery +": {
+      "id": "520",
+      "name": "Discovery +",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/1GwZ1TnlLgTEuCeI41l0ZUUfPRW.png"
+    },
+    "espn plus": {
+      "id": "1768",
+      "name": "ESPN Plus",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/tzXVTYMgspK0LOtvQPRm2pAgTfR.png"
+    },
+    "angel studios": {
+      "id": "1956",
+      "name": "Angel Studios",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/5HJ5wE3s7neatQGgRl1eSx8mFwe.png"
+    },
+    "cineverse": {
+      "id": "1957",
+      "name": "Cineverse",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/1A3euQoORew1edi5NQINpt5OQR9.png"
+    },
+    "lionsgate+ amazon channel": {
+      "id": "2358",
+      "name": "Lionsgate+ Amazon Channel",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/hSrJzi0npZvTlE1u4b9Xg0tYoV.png"
+    },
+    "midnight pulp": {
+      "id": "1960",
+      "name": "Midnight Pulp",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/bY5xXgPPx55nEu5PkjVCRVvdpBv.png"
+    },
+    "starz": {
+      "id": "43",
+      "name": "Starz",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/zkkd3PT46wNOzXRXm2ECvqrIFam.png"
+    },
+    "xumo play": {
+      "id": "1963",
+      "name": "Xumo Play",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/7cWl92bKom5hjRVIwJuqrHUhlkZ.png"
+    },
+    "national geographic": {
+      "id": "1964",
+      "name": "National Geographic",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/8aUzIVb5hNPDAuj5PPr92Bi04X5.png"
+    },
+    "shahid vip": {
+      "id": "1715",
+      "name": "Shahid VIP",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/vounAESqOKlhTk7IqZ62i4Ais9m.png"
+    },
+    "myfilmfriend": {
+      "id": "1972",
+      "name": "myfilmfriend",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/vQ8XhUCGpU0BBOYvPldzmfo3aHk.png"
+    },
+    "outside watch": {
+      "id": "1976",
+      "name": "Outside Watch",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/2h6LXkkRORLaFIDO2Lc5LChpPGg.png"
+    },
+    "full moon amazon channel": {
+      "id": "597",
+      "name": "Full Moon Amazon Channel",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/8Uj54CaLyGakv6aIPWVSNgpR6Kg.png"
+    },
+    "univer video": {
+      "id": "1860",
+      "name": "Univer Video",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/i1UAg6NOgbpH10kncw3qktcpcDp.png"
+    },
+    "glewedtv": {
+      "id": "1990",
+      "name": "GlewedTV",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/kwSwuzoSbDwYHGjc6odslTzbNxR.png"
+    },
+    "a&e crime central apple tv channel": {
+      "id": "2033",
+      "name": "A&E Crime Central Apple TV channel",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/93i1ocMXzsOaaDEVhbOgzDDGrvz.png"
+    },
+    "acorn tv apple tv channel": {
+      "id": "2034",
+      "name": "Acorn TV Apple TV channel",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/cV5zZCqKt92z28MIG0hU5MPXUOO.png"
+    },
+    "allblk apple tv channel": {
+      "id": "2036",
+      "name": "ALLBLK Apple TV channel",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/2wD0dz0mSK3A9tUWhFQO89GL3lb.png"
+    },
+    "up faith & family apple tv channel": {
+      "id": "2045",
+      "name": "UP Faith & Family Apple TV channel",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/lCMkAf1RMC496LYNM4EG1wh5zHP.png"
+    },
+    "tastemade apple tv channel": {
+      "id": "2047",
+      "name": "Tastemade Apple TV channel",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/vmdPhhspquN1gopSbVqhNWT8nNU.png"
+    },
+    "shudder apple tv channel": {
+      "id": "2049",
+      "name": "Shudder Apple TV channel",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/niQvuJ42CRbM712ofbgFyYE2Pvm.png"
+    },
+    "screenpix apple tv channel": {
+      "id": "2050",
+      "name": "ScreenPix Apple TV channel",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/pdCOEPMH5jTmcm76dIMlzEgGNpT.png"
+    },
+    "outtv apple tv channel": {
+      "id": "2044",
+      "name": "OUTtv Apple TV channel",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/3fFfZjrWrbHoxNOHNz7vkYVXB0s.png"
+    },
+    "lifetime movie club apple tv channel": {
+      "id": "2055",
+      "name": "Lifetime Movie Club Apple TV channel",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/4ebSYJH98t4HJoHEoDrIuVY8Xsk.png"
+    },
+    "hallmark+ apple tv channel": {
+      "id": "2058",
+      "name": "Hallmark+ Apple TV channel",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/6Dgdrrx9mOqF8J05EN5e5sX8BHu.png"
+    },
+    "eros now select apple tv channel": {
+      "id": "2059",
+      "name": "Eros Now Select Apple TV channel",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/7y4VBMHxkGZQ26aEIXGbvSbVR4l.png"
+    },
+    "curiositystream apple tv channel": {
+      "id": "2060",
+      "name": "CuriosityStream Apple TV channel",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/hXGj0CVZkzxj6mYKYjxhrfNxYDm.png"
+    },
+    "cinemax apple tv channel": {
+      "id": "2061",
+      "name": "Cinemax Apple TV channel",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/4kMkJr0eONe6VkYwRofX2A7xoRt.png"
+    },
+    "bbc select apple tv channel": {
+      "id": "2039",
+      "name": "BBC Select Apple Tv channel",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/mdi2RhHdjPYWRgHFVSyPZS7TNL.png"
+    },
+    "carnegie hall+ apple tv channel": {
+      "id": "2042",
+      "name": "Carnegie Hall+ Apple TV channel",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/hLqj0zV9oC1c3awNKN8gKhNdM2l.png"
+    },
+    "ifc films unlimited apple tv channel": {
+      "id": "2056",
+      "name": "IFC Films Unlimited Apple TV channel",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/zZ8lE45PBr5uJHRiDjlTX0Ua2Bn.png"
+    },
+    "history vault apple tv channel": {
+      "id": "2057",
+      "name": "HISTORY Vault Apple TV channel",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/f6MCQr25BHh5MYAky26mDg6OBuN.png"
+    },
+    "history vault amazon channel": {
+      "id": "2073",
+      "name": "HISTORY Vault Amazon Channel",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/xvJCxLXQuUmcxLdYVxtK1KfXyUN.png"
+    },
+    "carnegie hall+ amazon channel": {
+      "id": "2071",
+      "name": "Carnegie Hall+ Amazon Channel",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/wC7i97cTNDlWEXnZLwqii9YAlIz.png"
+    },
+    "lifetime movie club amazon channel": {
+      "id": "2089",
+      "name": "Lifetime Movie Club Amazon Channel",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/sxS5LBoaTwNyaqFB3KJ6tulzcoa.png"
+    },
+    "film movement plus": {
+      "id": "579",
+      "name": "Film Movement Plus",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/uyhxCRVXmPvXNgPIqYcVaziwz29.png"
+    },
+    "amazon prime video with ads": {
+      "id": "2100",
+      "name": "Amazon Prime Video with Ads",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/qJ89rOiDeDFVbEwjTZv1QlCh0Ov.png"
+    },
+    "starz apple tv channel": {
+      "id": "1855",
+      "name": "Starz Apple TV channel",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/zAjOzl4gvqUsOsA6CbhihLb3HwM.png"
+    },
+    "troma now": {
+      "id": "2078",
+      "name": "Troma NOW",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/r8L3Eiul5ZGYGRpqvxRXAUdi2zd.png"
+    },
+    "jolt film": {
+      "id": "2330",
+      "name": "Jolt Film",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/gWxTChrdAKS5O9GaoEdPeDos5IM.png"
+    },
+    "kino film collection": {
+      "id": "2135",
+      "name": "Kino Film Collection",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/nyacPATv4lXwsHWbT1BRIjLL3F.png"
+    },
+    "strand releasing amazon channel": {
+      "id": "2174",
+      "name": "Strand Releasing Amazon Channel",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/jhczURwS0V3I65njeVxzoVdASCQ.png"
+    },
+    "peacock premium plus": {
+      "id": "387",
+      "name": "Peacock Premium Plus",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/6MvLdeqEyoOvqnkpiiaTWZ6isbJ.png"
+    },
+    "allblk amazon channel": {
+      "id": "2064",
+      "name": "ALLBLK Amazon channel ",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/7dt3Cl5DiQAJ8EGTLT1xKkNod4M.png"
+    },
+    "apple tv amazon channel": {
+      "id": "2243",
+      "name": "Apple TV Amazon Channel",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/mqeYCtvvZeaF97MIl1GAEpUZIv6.png"
+    },
+    "stingray classica amazon channel": {
+      "id": "2273",
+      "name": "Stingray Classica Amazon Channel",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/uWmXUuW08tP06ecJp836cgLt76d.png"
+    },
+    "stingray djazz amazon channel": {
+      "id": "2274",
+      "name": "Stingray Djazz Amazon Channel",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/5k5Bw7Zir9hc4NagyVndfS6pLaN.png"
+    },
+    "stingray karaoke amazon channel": {
+      "id": "2275",
+      "name": "Stingray Karaoke Amazon Channel",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/hlZuRtAmc4pIA0ItPCbNzXhUTbE.png"
+    },
+    "acaciatv amazon channel": {
+      "id": "2314",
+      "name": "Acaciatv Amazon Channel",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/dhnSjIhhX8P3eN2NeNtcBhXVtDa.png"
+    },
+    "alchemiya amazon channel": {
+      "id": "2316",
+      "name": "Alchemiya Amazon Channel",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/rtaMulaVENuhMlwa2sZGiytCTkf.png"
+    },
+    "all warrior network amazon channel": {
+      "id": "2317",
+      "name": "All warrior network Amazon Channel",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/aBms9PFOVX3M7YpmRki359VsMzS.png"
+    },
+    "amebatv amazon channel": {
+      "id": "2318",
+      "name": "Amebatv Amazon Channel",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/2SesUJfJpWzI6fVA8aUQlO1WgBe.png"
+    },
+    "aspire tv amazon channel": {
+      "id": "2320",
+      "name": "Aspire TV Amazon Channel",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/wtYBekpcbso7VrO0RiEGCevEm3F.png"
+    },
+    "befit amazon channel": {
+      "id": "2321",
+      "name": "BeFit Amazon Channel",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/juXNGADK7eGkha5vOgVMddwCGNK.png"
+    },
+    "best of british tv amazon channel": {
+      "id": "2323",
+      "name": "Best of British Tv Amazon Channel",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/gJXtgOGOyuP454iMVtCvBtGlRW5.png"
+    },
+    "baeble amazon channel": {
+      "id": "2324",
+      "name": "Baeble Amazon Channel",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/wU1HroCUcrIWIlfKpEAeosFtbzF.png"
+    },
+    "best westerns ever amazon channel": {
+      "id": "2325",
+      "name": "Best Westerns Ever Amazon Channel",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/8UmLiP9Qi2029WqIYj50aY9hqEg.png"
+    },
+    "broadway hd amazon channel": {
+      "id": "2326",
+      "name": "Broadway HD Amazon Channel",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/zX9c1AjKexzTyDkMsiEV3noo75g.png"
+    },
+    "brown sugar amazon channel": {
+      "id": "2327",
+      "name": "Brown Sugar Amazon Channel",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/sOuPFbfzc7hMmfiM9u0uZ6G9J1B.png"
+    },
+    "bfi player amazon channel": {
+      "id": "287",
+      "name": "BFI Player Amazon Channel",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/cEiNfJLkLHUqLQHZhSSsd3kCRWk.png"
+    },
+    "the coda collection amazon channel": {
+      "id": "2366",
+      "name": "The Coda Collection Amazon Channel",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/lCapaTMLEvPpY8PwuWhK9uQDEw0.png"
+    },
+    "midnight pulp amazon channel": {
+      "id": "2367",
+      "name": "Midnight Pulp Amazon Channel",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/vrg8b3HBZj3fkB6DAniSB2hwIHP.png"
+    },
+    "daring docs amazon channel": {
+      "id": "2369",
+      "name": "Daring Docs Amazon Channel",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/osayoZlrt983bOhyrQcBmECrvn2.png"
+    },
+    "dekkoo amazon channel": {
+      "id": "2371",
+      "name": "Dekkoo Amazon Channel",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/aZVDEewgGeOHkXR3KeRQxpAtoA3.png"
+    },
+    "doccom amazon channel": {
+      "id": "2376",
+      "name": "DocCom Amazon Channel",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/pvai4oDLlcv2WvUKszxORWqbvuG.png"
+    },
+    "docuramafilms amazon channel": {
+      "id": "2377",
+      "name": "DocuramaFilms Amazon Channel",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/n1OxMzLYRxMgPnh5qmPj1Wa1VCj.png"
+    },
+    "dove amazon channel": {
+      "id": "2378",
+      "name": "Dove Amazon Channel",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/eu14ufDg1NHhF6e3FF4xtdFsDy3.png"
+    },
+    "dox amazon channel": {
+      "id": "2379",
+      "name": "Dox Amazon Channel",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/l5myTfvZasFRRCaw2fBE50ALgOi.png"
+    },
+    "hidive amazon channel": {
+      "id": "2390",
+      "name": "Hidive Amazon Channel",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/530M1lCLehcMT8868SBKGH79l1f.png"
+    },
+    "echoboom amazon channel": {
+      "id": "2392",
+      "name": "Echoboom Amazon Channel ",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/xjZgESA7my5Qveen6bu0ZpKOMCy.png"
+    },
+    "fear factory amazon channel": {
+      "id": "2394",
+      "name": "Fear Factory Amazon Channel",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/kU17yW9WknPS5i0sncFPVwJoRQF.png"
+    },
+    "film movement plus amazon channel": {
+      "id": "2395",
+      "name": "Film Movement Plus Amazon Channel",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/cipoGouvDiZyrIJj4ALpBJXCfuf.png"
+    },
+    "fitfusion amazon channel": {
+      "id": "2396",
+      "name": "Fitfusion Amazon Channel",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/eB6qByAhJLLUoLuOv9N4YE3n0bV.png"
+    },
+    "food matters amazon channel": {
+      "id": "2398",
+      "name": "Food Matters Amazon Channel",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/ho5olYSJWB7vxJExQiAyukOidbQ.png"
+    },
+    "fuse+ amazon channel": {
+      "id": "2401",
+      "name": "Fuse+ Amazon Channel",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/px8maYEdoU96sIPAwHyCcCXmv47.png"
+    },
+    "abc": {
+      "id": "148",
+      "name": "ABC",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/7Y7OpXC0IlXJCvoAuhaYFwG88VX.png"
+    },
+    "hi-yah amazon channel": {
+      "id": "2403",
+      "name": "Hi-YAH Amazon Channel",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/3bPKdMSVzHSfxU1l6Osk1sNDN8c.png"
+    },
+    "indie club amazon channel": {
+      "id": "2404",
+      "name": "Indie Club Amazon Channel",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/qhM6Q9LJON1tat6LUyWjF30PVlh.png"
+    },
+    "indieflix shorts amazon channel": {
+      "id": "2405",
+      "name": "IndieFlix Shorts Amazon Channel",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/ruCoPekRuvVDQwlWA2wrilOWXs8.png"
+    },
+    "here tv  amazon channel": {
+      "id": "2406",
+      "name": "Here TV  Amazon Channel",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/cztbD5cxrKzB4oVWTSh89Hw04Zh.png"
+    },
+    "filmbox+ now amazon channel": {
+      "id": "602",
+      "name": "FILMBOX+ Now Amazon Channel",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/wQLALoQ4nLTUOlQuyPaJ8TSlcki.png"
+    },
+    "gaia amazon channel": {
+      "id": "2164",
+      "name": "Gaia Amazon Channel",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/h59x2zRxw901jnGkF27SitBl9WG.png"
+    },
+    "france channel amazon channel": {
+      "id": "2400",
+      "name": "France Channel Amazon Channel",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/3eC343yrBj2IQFK1iHmpsT2PCpI.png"
+    },
+    "indiepix unlimited amazon channel": {
+      "id": "2407",
+      "name": "IndiePix Unlimited Amazon Channel",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/2mzGEm3b7nHtLD0yRQzqRhaF6Pd.png"
+    },
+    "doki amazon channel": {
+      "id": "2408",
+      "name": "Doki Amazon Channel",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/p273nu1QKtkBNvtPdFvAYDtZPNU.png"
+    },
+    "kartoon channel amazon channel": {
+      "id": "2414",
+      "name": "Kartoon Channel Amazon Channel",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/67qpJzIBuP0ItYge1Irdf6B6ChS.png"
+    },
+    "kidstream amazon channel": {
+      "id": "2415",
+      "name": "Kidstream Amazon Channel",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/jhMvCM7xeTcfkgH3BFdlmwScMey.png"
+    },
+    "magnolia selects amazon channel": {
+      "id": "2418",
+      "name": "Magnolia Selects Amazon Channel",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/wa47u0PUumQhlYISZdjIk6RMIc8.png"
+    },
+    "monsters and nightmares amazon channel": {
+      "id": "2419",
+      "name": "Monsters and Nightmares Amazon Channel",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/ftUVvMLk6JXLDfjR8uyDoLnjcjD.png"
+    },
+    "marquee tv amazon channel": {
+      "id": "2420",
+      "name": "Marquee TV Amazon Channel",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/lg0TVxmyiCymBbqsBy96zYP8oXJ.png"
+    },
+    "outside tv features amzon channel": {
+      "id": "2424",
+      "name": "Outside TV Features Amzon Channel",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/7FLUBPhIQhPRAQh41pDVMpAwfNn.png"
+    },
+    "passionflix amazon channel": {
+      "id": "2427",
+      "name": "Passionflix Amazon Channel",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/oAkoWEv9cgMTcEpsevSgWSy7cTI.png"
+    },
+    "pinoy box office amazon channel": {
+      "id": "2428",
+      "name": "Pinoy Box Office Amazon Channel",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/eQwpdiiZc4PKIQ1XOWIQ1seX1s.png"
+    },
+    "pbs documentaries amazon channel": {
+      "id": "2430",
+      "name": "PBS Documentaries Amazon Channel",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/elf6uhwfpEk4RcRw6eaNt1kCRkD.png"
+    },
+    "pbs living amazon channel": {
+      "id": "2431",
+      "name": "PBS Living Amazon Channel",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/gzSUBEE1wi4yn0Q7JkntELI00Vh.png"
+    },
+    "pixl amazon channel": {
+      "id": "2432",
+      "name": "PixL Amazon Channel",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/8DI4O7n17UJ3YpOjF1gTMDIaGGU.png"
+    },
+    "great american pure flix amazon channel": {
+      "id": "2433",
+      "name": "Great American Pure Flix Amazon Channel",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/vhTkfi6eJvfchNiZhcFZN6c7xyA.png"
+    },
+    "revry amazon channel": {
+      "id": "2435",
+      "name": "Revry Amazon Channel",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/se7mPwMSj9X4LFifYEwDjB9J0ZL.png"
+    },
+    "ryan and friends plus amazon channel": {
+      "id": "2436",
+      "name": "Ryan and Friends Plus Amazon Channel",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/o0HiYXTggdUEVsznkMb2RYz36nV.png"
+    },
+    "sensical amazon channel": {
+      "id": "2438",
+      "name": "Sensical Amazon Channel",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/59M2LvuIT2aAsdROSuOo8ykm0jq.png"
+    },
+    "zenlife by stingray amazon channel": {
+      "id": "2439",
+      "name": "ZenLIFE by Stingray Amazon Channel",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/kb99N4oU1DSQhpdw5TslTzohknt.png"
+    },
+    "demand africa amazon channel": {
+      "id": "2442",
+      "name": "Demand Africa Amazon Channel",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/x6GZUQoxXzRS0DhLGx5bcHuADmQ.png"
+    },
+    "the surf network amazon channel": {
+      "id": "2443",
+      "name": "The Surf Network Amazon Channel",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/ieXzHnfIU5VB14pSNu2sZ3tEyhL.png"
+    },
+    "toku amazon channel": {
+      "id": "2444",
+      "name": "Toku Amazon Channel",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/zwPcMbvP1YxlRMyl4csidPzul9y.png"
+    },
+    "moviesphere+ amazon channel": {
+      "id": "2445",
+      "name": "MovieSphere+ Amazon Channel",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/w7cYL8FeVkk9kCXxTw3A3lsUwbS.png"
+    },
+    "true royalty amazon channel": {
+      "id": "2446",
+      "name": "True Royalty Amazon Channel",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/kv67kU7lUjEzFE1KcnM3UYq2lnR.png"
+    },
+    "fuel tv+ amazon channel": {
+      "id": "2448",
+      "name": "FUEL TV+ Amazon Channel",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/3HgKvlrc2sXuw5dsIvKwCHx5I5v.png"
+    },
+    "dreamscape kids amazon channel": {
+      "id": "2452",
+      "name": "Dreamscape Kids Amazon Channel",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/ruScCCBZW9xrkyH0qqX6bm1Ziey.png"
+    },
+    "green planet stream amazon channel": {
+      "id": "2454",
+      "name": "Green Planet Stream Amazon Channel",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/lfY2sd5PVvAHcP0MxrlPkqblbvk.png"
+    },
+    "yoga and fitness tv amazon channel": {
+      "id": "2462",
+      "name": "Yoga and Fitness TV Amazon channel",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/rGMOsmZ0KXoTwx9NJDBeeGSOeLK.png"
+    },
+    "young hollywood amazon channel": {
+      "id": "2464",
+      "name": "Young Hollywood Amazon Channel",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/u3cFNar1xYHRA9ZvWxSIelPMuGk.png"
+    },
+    "vemox cine amazon channel": {
+      "id": "2465",
+      "name": "Vemox Cine Amazon Channel",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/2kRH1G4A4R47PpuAg2hbT8PqSYZ.png"
+    },
+    "warriors and gangsters amazon channel": {
+      "id": "2466",
+      "name": "Warriors and Gangsters Amazon Channel",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/dbJXIwws47A5pKvLkFpndXqAMMB.png"
+    },
+    "xive tv documentaries amazon channel": {
+      "id": "2467",
+      "name": "Xive TV Documentaries Amazon Channel",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/uUUkEFbVF4YJ4tQ6j8BTOKWvslJ.png"
+    },
+    "xltv amazon channel": {
+      "id": "2468",
+      "name": "XLTV Amazon Channel ",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/akdX1tHIOXVYDEsG7YP5pMm6Hgu.png"
+    },
+    "yipee kids tv amazon channel": {
+      "id": "2470",
+      "name": "Yipee Kids TV Amazon Channel",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/jSykIQOzqusd8tCt3WfzULI1PEf.png"
+    },
+    "shout! factory amazon channel": {
+      "id": "600",
+      "name": "Shout! Factory Amazon Channel",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/9Wk3LUELKApZulFn5Dgy3LHA0k5.png"
+    },
+    "up faith & family amazon channel": {
+      "id": "2066",
+      "name": "UP Faith & Family Amazon Channel ",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/nzjCsWXW6u4aBgyI7YWvQ7q8L7T.png"
+    },
+    "tastemade amazon channel": {
+      "id": "2068",
+      "name": "Tastemade Amazon Channel ",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/7S1nvdVxhxqtufc0aUh0g8dI510.png"
+    },
+    "viaplay amazon channel": {
+      "id": "2296",
+      "name": "Viaplay Amazon Channel",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/uzQwIQhImb08Tpk5AXDDWtMMz5P.png"
+    },
+    "qello concerts by stingray amazon channel": {
+      "id": "2266",
+      "name": "Qello Concerts by Stingray Amazon Channel",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/bu8CC77KtuiBsqMbHqyLq0nyprP.png"
+    },
+    "found tv": {
+      "id": "2478",
+      "name": "FOUND TV",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/grOi86KbC5hMKrgmlj1NoJziN46.png"
+    },
+    "gaiam tv yoga & fit": {
+      "id": "2480",
+      "name": "Gaiam TV Yoga & Fit",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/yP4P9e4itCThj1nL3L2vU9ggbJH.png"
+    },
+    "kocowa": {
+      "id": "464",
+      "name": "Kocowa",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/4Dk5102Kofb7WHODCpOXycfR9zx.png"
+    },
+    "history": {
+      "id": "155",
+      "name": "History",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/s58P1gHyWQxtdaNS5KehBpv15f6.png"
+    },
+    "retrocrush amazon channel": {
+      "id": "295",
+      "name": "RetroCrush Amazon Channel",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/rt0OQ1Pukz5payXMJSQN9xP0Fhz.png"
+    },
+    "screenpix amazon channel": {
+      "id": "2069",
+      "name": "ScreenPix Amazon Channel ",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/ts1M3B1MsQR3IXKb4DZD5VpgCl.png"
+    },
+    "mometu": {
+      "id": "2533",
+      "name": "Mometu",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/39RKpuv7GXyg1nSNxGzdpASltpf.png"
+    },
+    "hallmark tv amazon channel": {
+      "id": "1746",
+      "name": "Hallmark TV Amazon Channel",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/mofQ6z1ifFRedZEHU4Dhp89vdfd.png"
+    },
+    "peacock premium plus amazon channel": {
+      "id": "2553",
+      "name": "Peacock Premium Plus Amazon Channel",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/6yphBmF44DZ17h88APLYUGoq7Yl.png"
+    },
+    "bloodstream": {
+      "id": "2555",
+      "name": "Bloodstream",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/zIPTfKHm7IETcIxd0Ckzarmuzxc.png"
+    },
+    "movieme": {
+      "id": "2565",
+      "name": "MovieMe",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/2g18igrybmzO1amMWOGRa9wVev1.png"
+    },
+    "tubi tv": {
+      "id": "73",
+      "name": "Tubi TV",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/ixAeKfzAiL6N0ksQ7SlDHNZ1OuT.png"
+    },
+    "kableone": {
+      "id": "2603",
+      "name": "KableOne",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/qQGAhhZv7Ul1yvntVHPpLT5icKb.png"
+    },
+    "kqed": {
+      "id": "2621",
+      "name": "KQED",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/4q3fQhxoi1MrLE2KSgwTU8vYVSC.png"
+    },
+    "starz roku premium channel": {
+      "id": "634",
+      "name": "Starz Roku Premium Channel",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/tGkT44AxZILDARd39HpHsj2kbDh.png"
+    },
+    "weta+": {
+      "id": "2657",
+      "name": "WETA+",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/3vjQGJpT3wx060Ocf4rVdClcqlm.png"
+    },
+    "caixaforum+": {
+      "id": "2620",
+      "name": "CaixaForum+",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/oI146z4YJRi0smx3KetNJIrQb1X.png"
+    },
+    "yow.tv": {
+      "id": "2667",
+      "name": "YOW.tv",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/ykZXiwCMRPtlSGju4h0Q0JZLrSR.png"
+    },
+    "wonder project amazon channel": {
+      "id": "2668",
+      "name": "Wonder Project Amazon Channel",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/meca2npffcVzWPiwbL2RZhnFUfN.png"
+    },
+    "artiflix": {
+      "id": "2623",
+      "name": "Artiflix",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/e1L7WKKO6QQQbNvwmeNtjrkhlxu.png"
+    },
+    "curiositystream amazon channel": {
+      "id": "603",
+      "name": "CuriosityStream Amazon Channel",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/4pIL8OSrmA9xupxPkg7gqJOfOgX.png"
+    },
+    "amasian tv": {
+      "id": "2679",
+      "name": "Amasian TV",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/vZy1ren7jmJ4nnRBgA3tDNZ24gI.png"
+    },
+    "artify": {
+      "id": "2685",
+      "name": "Artify",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/lQfpJoTAllou0i9doRwivvCZBcj.png"
+    },
+    "cineverse amazon channel": {
+      "id": "2704",
+      "name": "Cineverse Amazon Channel",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/3S1278sFKnZACpPQ4brrfAESn62.png"
+    },
+    "arrow": {
+      "id": "529",
+      "name": "ARROW",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/9cOFwmNHSSwgq9h41mhO3FugEp7.png"
+    },
+    "sony pictures core amazon channel": {
+      "id": "2745",
+      "name": "Sony Pictures Core Amazon Channel",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/uLHUS2EcpRZnPt14xSb7PjIj7oN.png"
+    },
+    "howdy amazon channel": {
+      "id": "2754",
+      "name": "Howdy Amazon Channel",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/9O6CD5RT5SgPVmJorTBcPpvbAUf.png"
+    },
+    "pijama films": {
+      "id": "2765",
+      "name": "Pijama Films",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/8hCRb7SQUBQ3eZsyiUrOPbCJeA9.png"
+    },
+    "filmtap": {
+      "id": "2782",
+      "name": "Filmtap",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/gTsleG6uW7bsHpDdz0oiPE1JWao.png"
+    },
+    "binge movies & tv": {
+      "id": "2786",
+      "name": "BINGE Movies & TV",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/idJXLxo8OZuMjLjfQ4B01evgViO.png"
+    },
+    "docubay amazon channel": {
+      "id": "604",
+      "name": "DocuBay Amazon Channel",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/2nJTqw474VRRwsXHet1XEMyE2Xs.png"
+    },
+    "amazon mx player": {
+      "id": "1898",
+      "name": "Amazon MX Player",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/uJkQsecNO1GuxGGpoDCX0TJNroq.png"
+    },
+    "cinefest amazon channel": {
+      "id": "2364",
+      "name": "Cinefest Amazon Channel",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/gTFFE5R0q1fKvPwRhodORlIV1NN.png"
+    },
+    "tencent video": {
+      "id": "623",
+      "name": "Tencent Video",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/2mEyExltLxPUs9FxwriTBvX0GsN.png"
+    },
+    "pbs kids": {
+      "id": "2796",
+      "name": "PBS Kids",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/otwOz7MGhSyN6dxKPkxa7KEXNE9.png"
+    },
+    "curiosity university amazon channel": {
+      "id": "2835",
+      "name": "Curiosity University Amazon Channel",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/p3U9ULnr3ci7L5KIGoz5DFGVMPz.png"
+    },
+    "nextup comedy amazon channel": {
+      "id": "2864",
+      "name": "NextUp Comedy Amazon Channel",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/7JYXD89i05ny6Ny73h3YeDi5pvg.png"
+    },
+    "paramount plus apple tv channel": {
+      "id": "1853",
+      "name": "Paramount Plus Apple TV channel",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/ds6NPHOgyb4YUg3CNxvjlVMlzhk.png"
+    },
+    "myoutdoortv": {
+      "id": "264",
+      "name": "MyOutdoorTV",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/370IlU8aImxkNcsdva1YBVJSM52.png"
+    },
+    "vice tv": {
+      "id": "458",
+      "name": "Vice TV ",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/lJzFd35CBpKsUGRjudWNmvgzsuQ.png"
+    },
+    "bravo tv": {
+      "id": "365",
+      "name": "Bravo TV",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/pDukmPV9YTI8lu0F94fdeZ5LM0D.png"
+    },
+    "food network": {
+      "id": "366",
+      "name": "Food Network",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/8f4hw1UbZPXFBB8KlxX7p8gnS1l.png"
+    },
+    "tlc": {
+      "id": "412",
+      "name": "TLC",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/lLY435FoT0GwcAH6vjKZrOj0mmm.png"
+    },
+    "hgtv": {
+      "id": "406",
+      "name": "HGTV",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/yFPAtNFC2GKL1INQJjOdEKupYqd.png"
+    },
+    "investigation discovery": {
+      "id": "408",
+      "name": "Investigation Discovery",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/fcEWGLA8qaZaYsotVpAntT3UJ7.png"
+    },
+    "science channel": {
+      "id": "411",
+      "name": "Science Channel",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/jN6LEuS8OqA5kCswjcaxNuq7c0k.png"
+    },
+    "animal planet": {
+      "id": "399",
+      "name": "Animal Planet",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/dhqszOJLBxGLWX7KpZrk9yRYSF3.png"
+    },
+    "discovery": {
+      "id": "403",
+      "name": "Discovery",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/86aSeczEwPyxYsI0ui3wDroPQDq.png"
+    },
+    "travel channel": {
+      "id": "413",
+      "name": "Travel Channel",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/asmrnm8aY8YviwTk2IiHTqqNQrw.png"
+    },
+    "vh1": {
+      "id": "422",
+      "name": "VH1",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/29Qk9X8xo03tmAEWgR0vGjR6ohv.png"
+    },
+    "dreamworkstv amazon channel": {
+      "id": "263",
+      "name": "DreamWorksTV Amazon Channel",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/xwoXHENgOJ3hOkssNBeiaLItiwA.png"
+    },
+    "wetv": {
+      "id": "509",
+      "name": "WeTV",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/zsO01axLDRBexzkSFqDUJRWLAKy.png"
+    },
+    "the oprah winfrey network": {
+      "id": "555",
+      "name": "The Oprah Winfrey Network",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/mVPZjj8vr0BLvZkJCbPFvPDlS0H.png"
+    },
+    "ovation tv": {
+      "id": "1953",
+      "name": "Ovation TV",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/c9Rqj1pTZwJSl9ww4cXHZ9x6yQg.png"
+    },
+    "fyi network": {
+      "id": "1962",
+      "name": "FYI Network",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/gTNywdoKBrGEzKQGy4sARh7yl0u.png"
+    },
+    "sling tv orange": {
+      "id": "1809",
+      "name": "Sling TV Orange",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/6q6VNhxY1hAnium9jb96UU1vbSc.png"
+    },
+    "toon goggles": {
+      "id": "2030",
+      "name": "Toon Goggles",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/qZuPswVR97AppxO83Zwpmw5tg0O.png"
+    },
+    "sundance now apple tv channel": {
+      "id": "2048",
+      "name": "Sundance Now Apple TV channel",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/nNwpQJg7xuH3fd8vGuSCBYic8lN.png"
+    },
+    "motorvision tv amazon channel": {
+      "id": "2262",
+      "name": "Motorvision TV Amazon Channel",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/wRj97WhFAC4FeK0EBfDf9Q3eyQF.png"
+    },
+    "best tv ever amazon channel": {
+      "id": "2322",
+      "name": "Best tv ever Amazon Channel",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/dt0XKNfgh1Tr2gUIf6jCyZUOkN5.png"
+    },
+    "daily burn amazon channel": {
+      "id": "2368",
+      "name": "Daily Burn Amazon Channel",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/sYQOhMbrzT1f0dnV0G7MbAiyZEw.png"
+    },
+    "cocina on amazon channel": {
+      "id": "2393",
+      "name": "Cocina ON Amazon Channel",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/343IXQK5jI6QBdvXOiXntKNtDjz.png"
+    },
+    "hopster amazon channel": {
+      "id": "1890",
+      "name": "Hopster Amazon Channel",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/jXGtFi8JNcZTIunugThRiUP0ikm.png"
+    },
+    "kocowa amazon channel": {
+      "id": "2413",
+      "name": "Kocowa Amazon Channel",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/86wZT2RCNTAXEIjAUbQNui0Zt9s.png"
+    },
+    "magnolia network amazon channel": {
+      "id": "2417",
+      "name": "Magnolia Network Amazon Channel",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/stEvOqMZTc6UXNNmJJM2uT2xJtt.png"
+    },
+    "myoutdoor tv amazon channel": {
+      "id": "2423",
+      "name": "MyOutdoor TV Amazon Channel",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/jvCCaoGynJJKxQt19RMb91iDCfi.png"
+    },
+    "pbs america amazon channel": {
+      "id": "2429",
+      "name": "PBS America Amazon Channel",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/peYG5aSr0QsGcrxK5XKUjOWIxOd.png"
+    },
+    "reelz+ amazon channel": {
+      "id": "2434",
+      "name": "REELZ+ Amazon Channel",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/p7yFmSFmFIhVbHDfDTv1UfHGWg2.png"
+    },
+    "fidotv channel amazon channel": {
+      "id": "2453",
+      "name": "FidoTV Channel Amazon Channel",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/7I5rrZGe8J3fNsULOOQIZUPo1Nm.png"
+    },
+    "watchit.kid amazon channel": {
+      "id": "2459",
+      "name": "Watchit.Kid Amazon Channel",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/x4KnI9nzDcaQag5DKODjgLSwxiH.png"
+    },
+    "planet earth amazon channel": {
+      "id": "2473",
+      "name": "Planet Earth Amazon Channel",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/xAn8JbUAsXuosU41QUz3sYb9pjs.png"
+    },
+    "the great courses amazon channel": {
+      "id": "2172",
+      "name": "The Great Courses Amazon Channel",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/f8pmJHnXQT3ppLu1CtBnchRCuMw.png"
+    },
+    "danime amazon channel": {
+      "id": "2494",
+      "name": "dAnime Amazon Channel",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/cWLs4mF8U7AHNJARWglgEzj3q5R.png"
+    },
+    "oxygen": {
+      "id": "487",
+      "name": "OXYGEN",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/fMmb7eWUBWoCheFPLAwQL88OSQy.png"
+    },
+    "fox one amazon channel": {
+      "id": "2554",
+      "name": "FOX One Amazon Channel",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/7kBKScwD3ap5oEpClvvIaouSmQo.png"
+    },
+    "fox one": {
+      "id": "2545",
+      "name": "FOX One",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/3DISZLFW73F5JxwzMCGfBhbATOg.png"
+    },
+    "thirteen": {
+      "id": "2622",
+      "name": "Thirteen",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/qYwV8OE3lHYyPeiqBtHwERXGaqt.png"
+    },
+    "blutv amazon channel": {
+      "id": "1707",
+      "name": "BluTV Amazon Channel",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/sWH5Fc8DEWe2wWI0AJ1I61nDleH.png"
+    },
+    "inside outside amazon channel": {
+      "id": "2410",
+      "name": "Inside Outside Amazon Channel",
+      "region": "US",
+      "logo": "https://image.tmdb.org/t/p/original/ikoxJP2ENhrA2CZijG9VbffLCCp.png"
+    }
+  },
+  "networks_tr": {
+    "1024": {
+      "id": "1024",
+      "name": "Prime Video",
+      "logo": "https://image.tmdb.org/t/p/original/w7HfLNm9CWwRmAMU58udl2L7We7.png",
+      "sample_backdrop": "https://image.tmdb.org/t/p/original/3P08tbT8Qhclaj5a2nxOyyNGrkU.jpg",
+      "count": 2
+    },
+    "6854": {
+      "id": "6854",
+      "name": "tabii",
+      "logo": "https://image.tmdb.org/t/p/original/fgz7CR1S4zMhND86zVwgKCOhCj4.png",
+      "sample_backdrop": "https://image.tmdb.org/t/p/original/t3Vrn4kcAi2HU7dEHrwD1DeAjIx.jpg",
+      "count": 2
+    },
+    "439": {
+      "id": "439",
+      "name": "Kanal D",
+      "logo": "https://image.tmdb.org/t/p/original/feKY6HaH2FRG3gQ9F7q0EE8rd8P.png",
+      "sample_backdrop": "https://image.tmdb.org/t/p/original/3B6KkxzOj3P3zxfPExbbbVXtzeo.jpg",
+      "count": 38
+    },
+    "3093": {
+      "id": "3093",
+      "name": "Kanal 7",
+      "logo": "https://image.tmdb.org/t/p/original/j5sCHmg2vY1sUmgOftAVr7HsuHa.png",
+      "sample_backdrop": "https://image.tmdb.org/t/p/original/bhim19hZohZRNNs9fzH0FCnu1n6.jpg",
+      "count": 8
+    },
+    "778": {
+      "id": "778",
+      "name": "Star TV",
+      "logo": "https://image.tmdb.org/t/p/original/qWvC2SCqIGhm7hPGtqaPjL4tPvx.png",
+      "sample_backdrop": "https://image.tmdb.org/t/p/original/k75GC46L024L83GVuATYWfZYxJ3.jpg",
+      "count": 42
+    },
+    "36": {
+      "id": "36",
+      "name": "atv",
+      "logo": "https://image.tmdb.org/t/p/original/qCnMXkdER5FYvmy2AGSMnAFH9ue.png",
+      "sample_backdrop": "https://image.tmdb.org/t/p/original/puLaqdcTRwFxwv9S3PO6jA3ep7J.jpg",
+      "count": 26
+    },
+    "869": {
+      "id": "869",
+      "name": "TRT 1",
+      "logo": "https://image.tmdb.org/t/p/original/8fbaxxCZinVOqcliL1218MXMhId.png",
+      "sample_backdrop": "https://image.tmdb.org/t/p/original/bJxf4Y8UKOBsWoE3gB6N0hfB04G.jpg",
+      "count": 27
+    },
+    "303": {
+      "id": "303",
+      "name": "FOX",
+      "logo": "https://image.tmdb.org/t/p/original/AiTBB9bmnY0F7bMaULSEOtGQYdR.png",
+      "sample_backdrop": "https://image.tmdb.org/t/p/original/q0PI5MCG6KvCGPZzIr4nJefZw1h.jpg",
+      "count": 27
+    },
+    "750": {
+      "id": "750",
+      "name": "Show TV",
+      "logo": "https://image.tmdb.org/t/p/original/5F1z8mqADtXwFUdwui5AQcfqJNn.png",
+      "sample_backdrop": "https://image.tmdb.org/t/p/original/q0PI5MCG6KvCGPZzIr4nJefZw1h.jpg",
+      "count": 33
+    },
+    "247": {
+      "id": "247",
+      "name": "YouTube",
+      "logo": "https://image.tmdb.org/t/p/original/i9YpTodhXMOAYo0TZrP0UrHeunc.png",
+      "sample_backdrop": "https://image.tmdb.org/t/p/original/kJPJhCN76rcyrRYKA2dudK8x81O.jpg",
+      "count": 4
+    },
+    "2236": {
+      "id": "2236",
+      "name": "Kanal 1",
+      "logo": "https://image.tmdb.org/t/p/original/ovdg7mo5neFJK4bTkh4Q0JFfd5X.png",
+      "sample_backdrop": "https://image.tmdb.org/t/p/original/e6Vf5x3j6pOpbgW5zDE1LR6pdlL.jpg",
+      "count": 3
+    },
+    "2820": {
+      "id": "2820",
+      "name": "tv2",
+      "logo": "https://image.tmdb.org/t/p/original/rIpGtmlapwhlUzjDroml5gSHBWd.png",
+      "sample_backdrop": "https://image.tmdb.org/t/p/original/e6Vf5x3j6pOpbgW5zDE1LR6pdlL.jpg",
+      "count": 1
+    },
+    "7858": {
+      "id": "7858",
+      "name": "Bloomberg HT",
+      "logo": "https://image.tmdb.org/t/p/original/mPvavBnHFWuniIxIMr6Z7DSDOYi.png",
+      "sample_backdrop": "https://image.tmdb.org/t/p/original/e6Vf5x3j6pOpbgW5zDE1LR6pdlL.jpg",
+      "count": 1
+    },
+    "4964": {
+      "id": "4964",
+      "name": "TGRT",
+      "logo": "https://image.tmdb.org/t/p/original/lybDMY5JWJMniV82qVGPooVZ5Cl.png",
+      "sample_backdrop": "https://image.tmdb.org/t/p/original/u12zrpDlxHiQE4DR5OU2Bg2P47S.jpg",
+      "count": 3
+    },
+    "2847": {
+      "id": "2847",
+      "name": "Kanal 6",
+      "logo": "https://image.tmdb.org/t/p/original/2IbmlZYWPDCAvSXLrYxKsFfMwwx.png",
+      "sample_backdrop": null,
+      "count": 1
+    },
+    "7380": {
+      "id": "7380",
+      "name": "NOW",
+      "logo": "https://image.tmdb.org/t/p/original/h9a0YduugatG4by8vDBrjoQxHpO.png",
+      "sample_backdrop": "https://image.tmdb.org/t/p/original/coimivzQ8V1nQnru7RND7uQGLsX.jpg",
+      "count": 8
+    },
+    "1747": {
+      "id": "1747",
+      "name": "BluTV",
+      "logo": "https://image.tmdb.org/t/p/original/SpogF10E1WMv7hHOj4L62aq3ZL.png",
+      "sample_backdrop": "https://image.tmdb.org/t/p/original/wsswvMZYVti7Z3i8a8DgK8sd9WP.jpg",
+      "count": 7
+    },
+    "6972": {
+      "id": "6972",
+      "name": "TOD",
+      "logo": "https://image.tmdb.org/t/p/original/guegiRsNWEtfpiUAnV7hSIYYRZ6.png",
+      "sample_backdrop": "https://image.tmdb.org/t/p/original/qxdIeeXB7IlZO9lKaAxpoDXY2Bv.jpg",
+      "count": 2
+    },
+    "4405": {
+      "id": "4405",
+      "name": "Exxen",
+      "logo": "https://image.tmdb.org/t/p/original/4zfhGWmcU1iZzBXam02RWix54FY.png",
+      "sample_backdrop": "https://image.tmdb.org/t/p/original/yRfroDcvczmBqyoM0VpTggBG7kO.jpg",
+      "count": 4
+    },
+    "8114": {
+      "id": "8114",
+      "name": "TNT",
+      "logo": "https://image.tmdb.org/t/p/original/wwiushITesfJyNFPP6FadlzaGTm.png",
+      "sample_backdrop": "https://image.tmdb.org/t/p/original/60H7NVQ9W8fto57rD9RbNzR1clu.jpg",
+      "count": 1
+    },
+    "213": {
+      "id": "213",
+      "name": "Netflix",
+      "logo": "https://image.tmdb.org/t/p/original/wwemzKWzjKYJFfCeiB57q3r4Bcm.png",
+      "sample_backdrop": "https://image.tmdb.org/t/p/original/yazecNX2Zav5b6HopTpdJQUKc3x.jpg",
+      "count": 17
+    },
+    "4409": {
+      "id": "4409",
+      "name": "GAİN",
+      "logo": "https://image.tmdb.org/t/p/original/jl6MlpZG9y0dHB0FBuzcy3QldvO.png",
+      "sample_backdrop": "https://image.tmdb.org/t/p/original/3awNXEAkCewKiueXU77K06g0vJq.jpg",
+      "count": 4
+    },
+    "2556": {
+      "id": "2556",
+      "name": "MBC 4",
+      "logo": "https://image.tmdb.org/t/p/original/j6RmGEhE1V9MktLAgBilxUPVfAa.png",
+      "sample_backdrop": "https://image.tmdb.org/t/p/original/sWUHQs8Hv7pCqMEOCXBoYU9wDJZ.jpg",
+      "count": 1
+    },
+    "3626": {
+      "id": "3626",
+      "name": "MBC Shahid",
+      "logo": "https://image.tmdb.org/t/p/original/2DZp9RW2QfkNaHmYdH9g6EAOI1V.png",
+      "sample_backdrop": "https://image.tmdb.org/t/p/original/sWUHQs8Hv7pCqMEOCXBoYU9wDJZ.jpg",
+      "count": 2
+    },
+    "4893": {
+      "id": "4893",
+      "name": "MBC IRAQ",
+      "logo": "https://image.tmdb.org/t/p/original/us5a8kl67SwjxDeiRdRh7dS8Rfv.png",
+      "sample_backdrop": "https://image.tmdb.org/t/p/original/sWUHQs8Hv7pCqMEOCXBoYU9wDJZ.jpg",
+      "count": 1
+    },
+    "2702": {
+      "id": "2702",
+      "name": "TV8",
+      "logo": "https://image.tmdb.org/t/p/original/nX4NrQzkUMjciGpripgTNLMPnJB.png",
+      "sample_backdrop": "https://image.tmdb.org/t/p/original/dyjpEvP9mOc3VZKZZTsh5fIVVmx.jpg",
+      "count": 7
+    },
+    "3183": {
+      "id": "3183",
+      "name": "TRT 2",
+      "logo": "https://image.tmdb.org/t/p/original/ej1K4HtbKkgAipTMPi5WdpsqfVh.png",
+      "sample_backdrop": "https://image.tmdb.org/t/p/original/yQkTGHb0ukDJSsp7JUBcFgkkJqI.jpg",
+      "count": 2
+    },
+    "5615": {
+      "id": "5615",
+      "name": "UTV IRAQ",
+      "logo": "https://image.tmdb.org/t/p/original/pwRcQibMMHipx59HfT7M2b3ipia.png",
+      "sample_backdrop": "https://image.tmdb.org/t/p/original/8qGdsEdvyGGxF8taEFetsJuOdM3.jpg",
+      "count": 1
+    },
+    "5369": {
+      "id": "5369",
+      "name": "Weyyak",
+      "logo": "https://image.tmdb.org/t/p/original/3nBQEX5LMCM0wrXbsL6M7dIKAXy.png",
+      "sample_backdrop": "https://image.tmdb.org/t/p/original/8qGdsEdvyGGxF8taEFetsJuOdM3.jpg",
+      "count": 1
+    },
+    "6783": {
+      "id": "6783",
+      "name": "Max",
+      "logo": "https://image.tmdb.org/t/p/original/rAb4M1LjGpWASxpk6Va791A7Nkw.png",
+      "sample_backdrop": "https://image.tmdb.org/t/p/original/88DMFlyPDuyUeFrUDswbWSV2CQg.jpg",
+      "count": 1
+    },
+    "7236": {
+      "id": "7236",
+      "name": "TV+",
+      "logo": "https://image.tmdb.org/t/p/original/mODEcyhZmDSScz9UCiHvrqsSWGK.png",
+      "sample_backdrop": "https://image.tmdb.org/t/p/original/88DMFlyPDuyUeFrUDswbWSV2CQg.jpg",
+      "count": 1
+    },
+    "1925": {
+      "id": "1925",
+      "name": "puhutv",
+      "logo": "https://image.tmdb.org/t/p/original/fdiJf9mRgm3DGjOuM3IDC5qaU0A.png",
+      "sample_backdrop": "https://image.tmdb.org/t/p/original/FOfZFc6tciIpQTafHfuWwr6A3m.jpg",
+      "count": 2
+    },
+    "2739": {
+      "id": "2739",
+      "name": "Disney+",
+      "logo": "https://image.tmdb.org/t/p/original/1edZOYAfoyZyZ3rklNSiUpXX30Q.png",
+      "sample_backdrop": "https://image.tmdb.org/t/p/original/fjFQ67nfMbNY1aEknktqqeJWReV.jpg",
+      "count": 1
+    },
+    "962": {
+      "id": "962",
+      "name": "Samanyolu TV",
+      "logo": "https://image.tmdb.org/t/p/original/ocg7ggjBkHjBoWsivNoLfcepQHi.png",
+      "sample_backdrop": "https://image.tmdb.org/t/p/original/azZIjyYIxW3LJMEtsDFnNqGG4iz.jpg",
+      "count": 1
+    },
+    "8304": {
+      "id": "8304",
+      "name": "HBO Max",
+      "logo": "https://image.tmdb.org/t/p/original/gqWI9y0owo9sxgzZD7TXOeILYI9.png",
+      "sample_backdrop": "https://image.tmdb.org/t/p/original/2UA95tbHkDuNtLjfkychP8Zv4gK.jpg",
+      "count": 2
+    },
+    "6339": {
+      "id": "6339",
+      "name": "Flash TV",
+      "logo": "https://image.tmdb.org/t/p/original/b1bxFLDzaiBlo3siddwkn5xzWXs.png",
+      "sample_backdrop": "https://image.tmdb.org/t/p/original/F5tCH6ibPH7eGQoMTA6RumPceO.jpg",
+      "count": 1
+    },
+    "937": {
+      "id": "937",
+      "name": "TRT Çocuk",
+      "logo": "https://image.tmdb.org/t/p/original/gBURNRk8SF6JlvPzxRcHJhP4l9L.png",
+      "sample_backdrop": "https://image.tmdb.org/t/p/original/rFVlcZeJnJQzEHn3eTWnlGReug1.jpg",
+      "count": 1
+    }
+  }
+}
