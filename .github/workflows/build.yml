@@ -1,0 +1,34 @@
+name: Build Nuvio TR Collection
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 3 * * 0"
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Repo dosyalarını al
+        uses: actions/checkout@v4
+
+      - name: Python kur
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Koleksiyon JSON dosyasını üret
+        env:
+          TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
+        run: python scripts/build_nuvio_tr.py
+
+      - name: Güncel JSON dosyasını repoya kaydet
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add dist/nuvio_tr.json dist/tr_bulunan_idler.json
+          git diff --cached --quiet || git commit -m "chore: update nuvio_tr.json"
+          git push
