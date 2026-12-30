@@ -117,6 +117,12 @@ BACKDROPS = {
 
 CACHE_DIR = os.path.join(tempfile.gettempdir(), "nuvio_cover_backdrops")
 
+# Önbellek kırmak için dosya adı değiştirilen kapaklar (build_nuvio_tr.py ile eşleşmeli)
+FILE_NAMES = {
+    "yerli-filmler": "yerli-filmler-v2",
+    "yerli-diziler": "yerli-diziler-v2",
+}
+
 
 def find_font(weight, size):
     for folder in FONT_DIRS:
@@ -273,7 +279,7 @@ def make_cover(slug, title, section, accent_hex, image_keys):
     layer = layer.resize((W, H), Image.Resampling.LANCZOS)
 
     out = Image.alpha_composite(bg, layer).convert("RGB")
-    out_path = os.path.join(COVERS_DIR, f"{slug}.webp")
+    out_path = os.path.join(COVERS_DIR, f"{FILE_NAMES.get(slug, slug)}.webp")
     out.save(out_path, "WEBP", quality=92, method=6)
     print(f"Oluşturuldu: {out_path}")
 

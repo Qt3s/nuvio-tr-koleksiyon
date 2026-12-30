@@ -6,7 +6,12 @@ import urllib.request
 TMDB_API_KEY = os.environ["TMDB_API_KEY"]
 ASSETS_BASE_URL = "https://raw.githubusercontent.com/Qt3s/nuvio-tr-koleksiyon/main/assets"
 BASE_URL = "https://api.themoviedb.org/3"
-COVER_CACHE_VERSION = "2"  # Kapaklar güncellendiğinde artırın (uygulama önbelleğini kırar)
+
+# Uygulama eski görselleri önbellekten göstermesin diye dosya adı değişen kapaklar
+COVER_FILE_OVERRIDES = {
+    "yerli-filmler": "yerli-filmler-v2",
+    "yerli-diziler": "yerli-diziler-v2",
+}
 
 os.makedirs("dist", exist_ok=True)
 
@@ -143,7 +148,8 @@ def four_way_sources(movie_filters=None, tv_filters=None):
 
 
 def folder_obj(slug, title, sources, fallback_cover=None, fallback_backdrop=None):
-    custom_cover = find_local_asset("covers", slug, ["webp", "png", "jpg"])
+    cover_slug = COVER_FILE_OVERRIDES.get(slug, slug)
+    custom_cover = find_local_asset("covers", cover_slug, ["webp", "png", "jpg"])
     custom_anim = find_local_asset("animations", slug, ["webp", "gif"])
     custom_backdrop = find_local_asset("backdrops", slug, ["webp", "png", "jpg"])
     custom_logo = find_local_asset("logos", slug, ["png", "webp"])
@@ -151,7 +157,7 @@ def folder_obj(slug, title, sources, fallback_cover=None, fallback_backdrop=None
     return {
         "id": f"fld-{slug}",
         "title": title,
-        "coverImageUrl": f"{custom_cover}?v={COVER_CACHE_VERSION}" if custom_cover else fallback_cover,
+        "coverImageUrl": custom_cover or fallback_cover,
         "heroBackdropUrl": custom_backdrop or fallback_backdrop,
         "titleLogoUrl": custom_logo,
         "hideTitle": False,  # Kendi kapağın olanlarda gizlemek için: bool(custom_cover or custom_anim)
