@@ -246,14 +246,7 @@ def make_cover(slug, title, section, accent_hex, image_keys):
     shadow = shadow.filter(ImageFilter.GaussianBlur(10 * SCALE))
     layer = Image.alpha_composite(layer, shadow)
     draw = ImageDraw.Draw(layer)
-    if title_text.startswith("YERLİ "):
-        prefix = "YERLİ"
-        rest = title_text[len(prefix) :]
-        prefix_w = draw.textlength(prefix, font=font)
-        draw.text((tx, ty), prefix, font=font, fill=accent)
-        draw.text((tx + prefix_w, ty), rest, font=font, fill=(255, 255, 255, 255))
-    else:
-        draw.text((tx, ty), title_text, font=font, fill=(255, 255, 255, 255))
+    draw.text((tx, ty), title_text, font=font, fill=(255, 255, 255, 255))
 
     # Kenar parlaması: sol ve sağ dikey aksan çizgileri
     edge = Image.new("RGBA", layer.size, (0, 0, 0, 0))
