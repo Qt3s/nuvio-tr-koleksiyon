@@ -6,6 +6,7 @@ import urllib.request
 TMDB_API_KEY = os.environ["TMDB_API_KEY"]
 ASSETS_BASE_URL = "https://raw.githubusercontent.com/Qt3s/nuvio-tr-koleksiyon/main/assets"
 BASE_URL = "https://api.themoviedb.org/3"
+COVER_CACHE_VERSION = "2"  # Kapaklar güncellendiğinde artırın (uygulama önbelleğini kırar)
 
 os.makedirs("dist", exist_ok=True)
 
@@ -150,7 +151,7 @@ def folder_obj(slug, title, sources, fallback_cover=None, fallback_backdrop=None
     return {
         "id": f"fld-{slug}",
         "title": title,
-        "coverImageUrl": custom_cover or fallback_cover,
+        "coverImageUrl": f"{custom_cover}?v={COVER_CACHE_VERSION}" if custom_cover else fallback_cover,
         "heroBackdropUrl": custom_backdrop or fallback_backdrop,
         "titleLogoUrl": custom_logo,
         "hideTitle": False,  # Kendi kapağın olanlarda gizlemek için: bool(custom_cover or custom_anim)
