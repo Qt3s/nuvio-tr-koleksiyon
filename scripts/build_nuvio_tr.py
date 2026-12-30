@@ -25,6 +25,20 @@ def tmdb_get(path, params=None):
     with urllib.request.urlopen(url, timeout=15) as resp:
         return json.loads(resp.read().decode("utf-8"))
 
+def find_keyword_id(query):
+  data = tmdb_get("/search/keyword", {"query": query})
+  results = data.get("results", [])
+  return str(results[0]["id"]) if results else None
+
+
+def join_keywords(queries):
+  ids = []
+  for q in queries:
+    kid = find_keyword_id(q)
+    if kid and kid not in ids:
+      ids.append(kid)
+  return "|".join(ids)
+  
 
 def get_watch_providers(region):
     movie_p = tmdb_get("/watch/providers/movie", {"watch_region": region, "language": "tr-TR"}).get("results", [])
@@ -310,34 +324,65 @@ def build():
 
     col_global = collection_obj("col-global-platformlar", "Global Platformlar", global_folders)
 
-# 4.5) Belgeseller
+# 4.5) Belgeseller (Kaptain gibi 7 alt tür — her birinde Yeni/Popüler Film & Dizi)
+    kw_nature = join_keywords(["nature", "wildlife"])
+    kw_science = join_keywords(["science", "space"])
+    kw_sports = join_keywords(["sports", "football", "basketball"])
+    kw_music = join_keywords(["music", "musician"])
+    kw_bio = join_keywords(["biography", "society"])
+
+    doc_defs = [
+        (
+            "belgesel-doga",
+            "Doğa & Vahşi Yaşam",
+            {"withGenres": "99", "withKeywords": kw_nature, "voteCountGte": 5},
+            {"withGenres": "99", "withKeywords": kw_nature, "voteCountGte": 3},
+        ),
+        (
+            "belgesel-suc",
+            "Gerçek Suç",
+            {"withGenres": "99,80", "voteCountGte": 5},
+            {"withGenres": "99,80", "voteCountGte": 3},
+        ),
+        (
+            "belgesel-tarih",
+            "Tarih & Savaş",
+            {"withGenres": "99,36", "voteCountGte": 5},
+            {"withGenres": "99,10768", "voteCountGte": 3},
+        ),
+        (
+            "belgesel-bilim",
+            "Bilim & Uzay",
+            {"withGenres": "99", "withKeywords": kw_science, "voteCountGte": 5},
+            {"withGenres": "99", "withKeywords": kw_science, "voteCountGte": 3},
+        ),
+        (
+            "belgesel-spor",
+            "Spor",
+            {"withGenres": "99", "withKeywords": kw_sports, "voteCountGte": 5},
+            {"withGenres": "99", "withKeywords": kw_sports, "voteCountGte": 3},
+        ),
+        (
+            "belgesel-muzik",
+            "Müzik & Sanat",
+            {"withGenres": "99,10402", "voteCountGte": 5},
+            {"withGenres": "99", "withKeywords": kw_music, "voteCountGte": 3},
+        ),
+        (
+            "belgesel-biyografi",
+            "Biyografi & Toplum",
+            {"withGenres": "99", "withKeywords": kw_bio, "voteCountGte": 5},
+            {"withGenres": "99", "withKeywords": kw_bio, "voteCountGte": 3},
+        ),
+    ]
     col_docs = collection_obj(
         "col-belgeseller",
         "Belgeseller",
         [
-            folder_obj(
-                "belgesel-populer-dizi",
-                "Popüler Belgesel Serileri",
-                [tmdb_source("Popüler Belgesel Serileri", "TV", "popularity.desc", {"withGenres": "99", "voteCountGte": 20})],
-            ),
-            folder_obj(
-                "belgesel-yeni-dizi",
-                "Yeni Belgesel Serileri",
-                [tmdb_source("Yeni Belgesel Serileri", "TV", "first_air_date.desc", {"withGenres": "99", "voteCountGte": 5})],
-            ),
-            folder_obj(
-                "belgesel-populer-film",
-                "Popüler Belgesel Filmleri",
-                [tmdb_source("Popüler Belgesel Filmleri", "MOVIE", "popularity.desc", {"withGenres": "99", "voteCountGte": 30})],
-            ),
-            folder_obj(
-                "belgesel-yeni-film",
-                "Yeni Belgesel Filmleri",
-                [tmdb_source("Yeni Belgesel Filmleri", "MOVIE", "primary_release_date.desc", {"withGenres": "99", "voteCountGte": 10})],
-            ),
+            folder_obj(slug, label, four_way_sources(mf, tf))
+            for slug, label, mf, tf in doc_defs
         ],
     )
-
     # 5) Türler (Kaptain gibi ayrı ayrı, 4'lü yapı)
     genre_defs = [
         ("aksiyon", "Aksiyon", {"withGenres": "28", "voteCountGte": 50}, {"withGenres": "10759", "voteCountGte": 30}),
