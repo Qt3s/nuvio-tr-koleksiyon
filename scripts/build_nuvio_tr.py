@@ -173,7 +173,7 @@ def folder_obj(
       "coverImageUrl": custom_cover or fallback_cover,
       "heroBackdropUrl": custom_backdrop or fallback_backdrop,
       "titleLogoUrl": custom_logo,
-      "hideTitle": bool(custom_cover or custom_anim),
+      "hideTitle": bool(custom_cover or custom_anim or fallback_cover),
       "focusGifEnabled": bool(custom_anim),
       "focusGifUrl": custom_anim,
       "sources": sources,

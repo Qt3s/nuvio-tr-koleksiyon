@@ -216,7 +216,7 @@
       {
         "id": "fld-tabii",
         "title": "Tabii",
-        "coverImageUrl": "https://raw.githubusercontent.com/Qt3s/nuvio-tr-koleksiyon/main/assets/covers/tabii.png",
+        "coverImageUrl": "https://raw.githubusercontent.com/Qt3s/nuvio-tr-koleksiyon/main/assets/covers/tabii.webp",
         "heroBackdropUrl": "https://image.tmdb.org/t/p/original/t3Vrn4kcAi2HU7dEHrwD1DeAjIx.jpg",
         "titleLogoUrl": null,
         "hideTitle": true,
@@ -276,7 +276,7 @@
       {
         "id": "fld-gain",
         "title": "GAIN",
-        "coverImageUrl": "https://raw.githubusercontent.com/Qt3s/nuvio-tr-koleksiyon/main/assets/covers/gain.png",
+        "coverImageUrl": "https://raw.githubusercontent.com/Qt3s/nuvio-tr-koleksiyon/main/assets/covers/gain.webp",
         "heroBackdropUrl": "https://image.tmdb.org/t/p/original/3awNXEAkCewKiueXU77K06g0vJq.jpg",
         "titleLogoUrl": null,
         "hideTitle": true,
@@ -310,7 +310,7 @@
       {
         "id": "fld-exxen",
         "title": "Exxen",
-        "coverImageUrl": "https://raw.githubusercontent.com/Qt3s/nuvio-tr-koleksiyon/main/assets/covers/exxen.png",
+        "coverImageUrl": "https://raw.githubusercontent.com/Qt3s/nuvio-tr-koleksiyon/main/assets/covers/exxen.webp",
         "heroBackdropUrl": "https://image.tmdb.org/t/p/original/yRfroDcvczmBqyoM0VpTggBG7kO.jpg",
         "titleLogoUrl": null,
         "hideTitle": true,
@@ -373,7 +373,7 @@
         "coverImageUrl": "https://image.tmdb.org/t/p/original/uAdngQJkkzQkG5VC5H8kMNbrmfP.png",
         "heroBackdropUrl": "https://image.tmdb.org/t/p/original/FOfZFc6tciIpQTafHfuWwr6A3m.jpg",
         "titleLogoUrl": null,
-        "hideTitle": false,
+        "hideTitle": true,
         "focusGifEnabled": false,
         "focusGifUrl": null,
         "sources": [
@@ -430,7 +430,7 @@
       {
         "id": "fld-tod",
         "title": "TOD",
-        "coverImageUrl": "https://raw.githubusercontent.com/Qt3s/nuvio-tr-koleksiyon/main/assets/covers/tod.png",
+        "coverImageUrl": "https://raw.githubusercontent.com/Qt3s/nuvio-tr-koleksiyon/main/assets/covers/tod.webp",
         "heroBackdropUrl": "https://image.tmdb.org/t/p/original/qxdIeeXB7IlZO9lKaAxpoDXY2Bv.jpg",
         "titleLogoUrl": null,
         "hideTitle": true,
@@ -743,7 +743,7 @@
         "coverImageUrl": "https://image.tmdb.org/t/p/original/aeDW7YrusPzEnc2KJIptzfdxR4F.png",
         "heroBackdropUrl": null,
         "titleLogoUrl": null,
-        "hideTitle": false,
+        "hideTitle": true,
         "focusGifEnabled": false,
         "focusGifUrl": null,
         "sources": [
@@ -1163,7 +1163,7 @@
         "coverImageUrl": "https://image.tmdb.org/t/p/original/1ptgGXMmHcywlZqw23YcUXbz8NH.png",
         "heroBackdropUrl": null,
         "titleLogoUrl": null,
-        "hideTitle": false,
+        "hideTitle": true,
         "focusGifEnabled": false,
         "focusGifUrl": null,
         "sources": [
@@ -1223,7 +1223,7 @@
         "coverImageUrl": "https://image.tmdb.org/t/p/original/8JAY4r4aYkdQ7RipeB4eyGve4aH.png",
         "heroBackdropUrl": null,
         "titleLogoUrl": null,
-        "hideTitle": false,
+        "hideTitle": true,
         "focusGifEnabled": false,
         "focusGifUrl": null,
         "sources": [
@@ -1283,7 +1283,7 @@
         "coverImageUrl": "https://image.tmdb.org/t/p/original/utSkEJ65ZskJt5EzNNZjSIPXjvr.png",
         "heroBackdropUrl": null,
         "titleLogoUrl": null,
-        "hideTitle": false,
+        "hideTitle": true,
         "focusGifEnabled": false,
         "focusGifUrl": null,
         "sources": [
@@ -1403,7 +1403,7 @@
         "coverImageUrl": "https://image.tmdb.org/t/p/original/7tzScXyBQRd9wasxm7Qk3MRDZ6J.png",
         "heroBackdropUrl": null,
         "titleLogoUrl": null,
-        "hideTitle": false,
+        "hideTitle": true,
         "focusGifEnabled": false,
         "focusGifUrl": null,
         "sources": [
