@@ -160,7 +160,7 @@ def folder_obj(slug, title, sources, fallback_cover=None, fallback_backdrop=None
     }
 
 
-def collection_obj(cid, title, folders, pin=False):
+def collection_obj(cid, title, folders, pin=True):
     return {
         "id": cid,
         "title": title,
@@ -192,59 +192,51 @@ def build():
             indent=2,
         )
 
-    # 1) Öne Çıkanlar (Global + Türk birlikte)
+    # 1) Öne Çıkanlar (Filmler / Diziler — yeni ve popüler birleşik)
     col_featured = collection_obj(
         "col-gundem",
         "Öne Çıkanlar",
         [
             folder_obj(
-                "gundem-yeni-film",
-                "Yeni Film",
-                [tmdb_source("Yeni Film", "MOVIE", "primary_release_date.desc", {"voteCountGte": 30})],
+                "gundem-filmler",
+                "Filmler",
+                [
+                    tmdb_source("Yeni Film", "MOVIE", "primary_release_date.desc", {"voteCountGte": 30}),
+                    tmdb_source("Popüler Film", "MOVIE", "popularity.desc", {"voteCountGte": 100}),
+                ],
             ),
             folder_obj(
-                "gundem-yeni-dizi",
-                "Yeni Dizi",
-                [tmdb_source("Yeni Dizi", "TV", "first_air_date.desc", {"voteCountGte": 20})],
-            ),
-            folder_obj(
-                "gundem-populer-film",
-                "Popüler Film",
-                [tmdb_source("Popüler Film", "MOVIE", "popularity.desc", {"voteCountGte": 100})],
-            ),
-            folder_obj(
-                "gundem-populer-dizi",
-                "Popüler Dizi",
-                [tmdb_source("Popüler Dizi", "TV", "popularity.desc", {"voteCountGte": 100})],
+                "gundem-diziler",
+                "Diziler",
+                [
+                    tmdb_source("Yeni Dizi", "TV", "first_air_date.desc", {"voteCountGte": 20}),
+                    tmdb_source("Popüler Dizi", "TV", "popularity.desc", {"voteCountGte": 100}),
+                ],
             ),
         ],
         pin=True,
     )
 
-    # 2) Yerli Yapımlar (Tek yapı)
+    # 2) Yerli Yapımlar (Filmler / Diziler — yeni ve popüler birleşik)
     col_yerli = collection_obj(
         "col-yerli-yapimlar",
         "Yerli Yapımlar",
         [
             folder_obj(
-                "yerli-yeni-film",
-                "Yeni Film",
-                [tmdb_source("Yeni Türk Filmleri", "MOVIE", "primary_release_date.desc", {"withOriginalLanguage": "tr", "voteCountGte": 5})],
+                "yerli-filmler",
+                "Filmler",
+                [
+                    tmdb_source("Yeni Türk Filmleri", "MOVIE", "primary_release_date.desc", {"withOriginalLanguage": "tr", "voteCountGte": 5}),
+                    tmdb_source("Popüler Türk Filmleri", "MOVIE", "popularity.desc", {"withOriginalLanguage": "tr", "voteCountGte": 10}),
+                ],
             ),
             folder_obj(
-                "yerli-yeni-dizi",
-                "Yeni Dizi",
-                [tmdb_source("Yeni Yerli Diziler", "TV", "first_air_date.desc", {"withOriginalLanguage": "tr"})],
-            ),
-            folder_obj(
-                "yerli-populer-film",
-                "Popüler Film",
-                [tmdb_source("Popüler Türk Filmleri", "MOVIE", "popularity.desc", {"withOriginalLanguage": "tr", "voteCountGte": 10})],
-            ),
-            folder_obj(
-                "yerli-populer-dizi",
-                "Popüler Dizi",
-                [tmdb_source("Popüler Yerli Diziler", "TV", "popularity.desc", {"withOriginalLanguage": "tr"})],
+                "yerli-diziler",
+                "Diziler",
+                [
+                    tmdb_source("Yeni Yerli Diziler", "TV", "first_air_date.desc", {"withOriginalLanguage": "tr"}),
+                    tmdb_source("Popüler Yerli Diziler", "TV", "popularity.desc", {"withOriginalLanguage": "tr"}),
+                ],
             ),
         ],
     )

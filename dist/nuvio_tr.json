@@ -8,9 +8,9 @@
     "focusGlowEnabled": true,
     "folders": [
       {
-        "id": "fld-gundem-yeni-film",
-        "title": "Yeni Film",
-        "coverImageUrl": "https://raw.githubusercontent.com/Qt3s/nuvio-tr-koleksiyon/main/assets/covers/gundem-yeni-film.webp",
+        "id": "fld-gundem-filmler",
+        "title": "Filmler",
+        "coverImageUrl": "https://raw.githubusercontent.com/Qt3s/nuvio-tr-koleksiyon/main/assets/covers/gundem-filmler.webp",
         "heroBackdropUrl": null,
         "titleLogoUrl": null,
         "hideTitle": false,
@@ -27,13 +27,24 @@
             "filters": {
               "voteCountGte": 30
             }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "MOVIE",
+            "title": "Popüler Film",
+            "sortBy": "popularity.desc",
+            "tmdbId": null,
+            "filters": {
+              "voteCountGte": 100
+            }
           }
         ]
       },
       {
-        "id": "fld-gundem-yeni-dizi",
-        "title": "Yeni Dizi",
-        "coverImageUrl": "https://raw.githubusercontent.com/Qt3s/nuvio-tr-koleksiyon/main/assets/covers/gundem-yeni-dizi.webp",
+        "id": "fld-gundem-diziler",
+        "title": "Diziler",
+        "coverImageUrl": "https://raw.githubusercontent.com/Qt3s/nuvio-tr-koleksiyon/main/assets/covers/gundem-diziler.webp",
         "heroBackdropUrl": null,
         "titleLogoUrl": null,
         "hideTitle": false,
@@ -50,42 +61,7 @@
             "filters": {
               "voteCountGte": 20
             }
-          }
-        ]
-      },
-      {
-        "id": "fld-gundem-populer-film",
-        "title": "Popüler Film",
-        "coverImageUrl": "https://raw.githubusercontent.com/Qt3s/nuvio-tr-koleksiyon/main/assets/covers/gundem-populer-film.webp",
-        "heroBackdropUrl": null,
-        "titleLogoUrl": null,
-        "hideTitle": false,
-        "focusGifEnabled": false,
-        "focusGifUrl": null,
-        "sources": [
-          {
-            "provider": "tmdb",
-            "tmdbSourceType": "DISCOVER",
-            "mediaType": "MOVIE",
-            "title": "Popüler Film",
-            "sortBy": "popularity.desc",
-            "tmdbId": null,
-            "filters": {
-              "voteCountGte": 100
-            }
-          }
-        ]
-      },
-      {
-        "id": "fld-gundem-populer-dizi",
-        "title": "Popüler Dizi",
-        "coverImageUrl": "https://raw.githubusercontent.com/Qt3s/nuvio-tr-koleksiyon/main/assets/covers/gundem-populer-dizi.webp",
-        "heroBackdropUrl": null,
-        "titleLogoUrl": null,
-        "hideTitle": false,
-        "focusGifEnabled": false,
-        "focusGifUrl": null,
-        "sources": [
+          },
           {
             "provider": "tmdb",
             "tmdbSourceType": "DISCOVER",
@@ -104,15 +80,15 @@
   {
     "id": "col-yerli-yapimlar",
     "title": "Yerli Yapımlar",
-    "pinToTop": false,
+    "pinToTop": true,
     "showAllTab": true,
     "viewMode": "FOLLOW_LAYOUT",
     "focusGlowEnabled": true,
     "folders": [
       {
-        "id": "fld-yerli-yeni-film",
-        "title": "Yeni Film",
-        "coverImageUrl": "https://raw.githubusercontent.com/Qt3s/nuvio-tr-koleksiyon/main/assets/covers/yerli-yeni-film.webp",
+        "id": "fld-yerli-filmler",
+        "title": "Filmler",
+        "coverImageUrl": "https://raw.githubusercontent.com/Qt3s/nuvio-tr-koleksiyon/main/assets/covers/yerli-filmler.webp",
         "heroBackdropUrl": null,
         "titleLogoUrl": null,
         "hideTitle": false,
@@ -130,13 +106,25 @@
               "withOriginalLanguage": "tr",
               "voteCountGte": 5
             }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "MOVIE",
+            "title": "Popüler Türk Filmleri",
+            "sortBy": "popularity.desc",
+            "tmdbId": null,
+            "filters": {
+              "withOriginalLanguage": "tr",
+              "voteCountGte": 10
+            }
           }
         ]
       },
       {
-        "id": "fld-yerli-yeni-dizi",
-        "title": "Yeni Dizi",
-        "coverImageUrl": "https://raw.githubusercontent.com/Qt3s/nuvio-tr-koleksiyon/main/assets/covers/yerli-yeni-dizi.webp",
+        "id": "fld-yerli-diziler",
+        "title": "Diziler",
+        "coverImageUrl": "https://raw.githubusercontent.com/Qt3s/nuvio-tr-koleksiyon/main/assets/covers/yerli-diziler.webp",
         "heroBackdropUrl": null,
         "titleLogoUrl": null,
         "hideTitle": false,
@@ -153,43 +141,7 @@
             "filters": {
               "withOriginalLanguage": "tr"
             }
-          }
-        ]
-      },
-      {
-        "id": "fld-yerli-populer-film",
-        "title": "Popüler Film",
-        "coverImageUrl": "https://raw.githubusercontent.com/Qt3s/nuvio-tr-koleksiyon/main/assets/covers/yerli-populer-film.webp",
-        "heroBackdropUrl": null,
-        "titleLogoUrl": null,
-        "hideTitle": false,
-        "focusGifEnabled": false,
-        "focusGifUrl": null,
-        "sources": [
-          {
-            "provider": "tmdb",
-            "tmdbSourceType": "DISCOVER",
-            "mediaType": "MOVIE",
-            "title": "Popüler Türk Filmleri",
-            "sortBy": "popularity.desc",
-            "tmdbId": null,
-            "filters": {
-              "withOriginalLanguage": "tr",
-              "voteCountGte": 10
-            }
-          }
-        ]
-      },
-      {
-        "id": "fld-yerli-populer-dizi",
-        "title": "Popüler Dizi",
-        "coverImageUrl": "https://raw.githubusercontent.com/Qt3s/nuvio-tr-koleksiyon/main/assets/covers/yerli-populer-dizi.webp",
-        "heroBackdropUrl": null,
-        "titleLogoUrl": null,
-        "hideTitle": false,
-        "focusGifEnabled": false,
-        "focusGifUrl": null,
-        "sources": [
+          },
           {
             "provider": "tmdb",
             "tmdbSourceType": "DISCOVER",
@@ -208,7 +160,7 @@
   {
     "id": "col-yerel-platformlar",
     "title": "Yerel Platformlar",
-    "pinToTop": false,
+    "pinToTop": true,
     "showAllTab": true,
     "viewMode": "FOLLOW_LAYOUT",
     "focusGlowEnabled": true,
@@ -484,7 +436,7 @@
   {
     "id": "col-global-platformlar",
     "title": "Global Platformlar",
-    "pinToTop": false,
+    "pinToTop": true,
     "showAllTab": true,
     "viewMode": "FOLLOW_LAYOUT",
     "focusGlowEnabled": true,
@@ -1334,7 +1286,7 @@
   {
     "id": "col-belgeseller",
     "title": "Belgeseller",
-    "pinToTop": false,
+    "pinToTop": true,
     "showAllTab": true,
     "viewMode": "FOLLOW_LAYOUT",
     "focusGlowEnabled": true,
@@ -1782,7 +1734,7 @@
   {
     "id": "col-turler",
     "title": "Türler",
-    "pinToTop": false,
+    "pinToTop": true,
     "showAllTab": true,
     "viewMode": "FOLLOW_LAYOUT",
     "focusGlowEnabled": true,
