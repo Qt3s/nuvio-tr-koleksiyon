@@ -366,7 +366,7 @@
       {
         "id": "fld-puhutv",
         "title": "PuhuTV",
-        "coverImageUrl": "https://image.tmdb.org/t/p/original/uAdngQJkkzQkG5VC5H8kMNbrmfP.png",
+        "coverImageUrl": "https://raw.githubusercontent.com/Qt3s/nuvio-tr-koleksiyon/main/assets/covers/puhutv.webp",
         "heroBackdropUrl": "https://image.tmdb.org/t/p/original/FOfZFc6tciIpQTafHfuWwr6A3m.jpg",
         "titleLogoUrl": null,
         "hideTitle": false,
@@ -732,12 +732,12 @@
       {
         "id": "fld-appletv",
         "title": "Apple TV+",
-        "coverImageUrl": "https://image.tmdb.org/t/p/original/aeDW7YrusPzEnc2KJIptzfdxR4F.png",
+        "coverImageUrl": "https://raw.githubusercontent.com/Qt3s/nuvio-tr-koleksiyon/main/assets/covers/appletv.webp",
         "heroBackdropUrl": null,
         "titleLogoUrl": null,
         "hideTitle": false,
-        "focusGifEnabled": false,
-        "focusGifUrl": null,
+        "focusGifEnabled": true,
+        "focusGifUrl": "https://raw.githubusercontent.com/Qt3s/nuvio-tr-koleksiyon/main/assets/animations/appletv.webp",
         "sources": [
           {
             "provider": "tmdb",
@@ -1152,12 +1152,12 @@
       {
         "id": "fld-amcplus",
         "title": "AMC+",
-        "coverImageUrl": "https://image.tmdb.org/t/p/original/1ptgGXMmHcywlZqw23YcUXbz8NH.png",
+        "coverImageUrl": "https://raw.githubusercontent.com/Qt3s/nuvio-tr-koleksiyon/main/assets/covers/amcplus.webp",
         "heroBackdropUrl": null,
         "titleLogoUrl": null,
         "hideTitle": false,
-        "focusGifEnabled": false,
-        "focusGifUrl": null,
+        "focusGifEnabled": true,
+        "focusGifUrl": "https://raw.githubusercontent.com/Qt3s/nuvio-tr-koleksiyon/main/assets/animations/amcplus.webp",
         "sources": [
           {
             "provider": "tmdb",
@@ -1212,12 +1212,12 @@
       {
         "id": "fld-mgmplus",
         "title": "MGM+",
-        "coverImageUrl": "https://image.tmdb.org/t/p/original/8JAY4r4aYkdQ7RipeB4eyGve4aH.png",
+        "coverImageUrl": "https://raw.githubusercontent.com/Qt3s/nuvio-tr-koleksiyon/main/assets/covers/mgmplus.webp",
         "heroBackdropUrl": null,
         "titleLogoUrl": null,
         "hideTitle": false,
-        "focusGifEnabled": false,
-        "focusGifUrl": null,
+        "focusGifEnabled": true,
+        "focusGifUrl": "https://raw.githubusercontent.com/Qt3s/nuvio-tr-koleksiyon/main/assets/animations/mgmplus.webp",
         "sources": [
           {
             "provider": "tmdb",
