@@ -10,6 +10,7 @@ Kullanım: python scripts/generate_category_covers.py
 """
 
 import os
+import sys
 import tempfile
 import urllib.request
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
@@ -35,8 +36,8 @@ COVERS = {
     "gundem-filmler": ("Filmler", "ÖNE ÇIKANLAR", "#FB7185", ["gundem-filmler-1", "gundem-filmler-2", "gundem-filmler-3"]),
     "gundem-diziler": ("Diziler", "ÖNE ÇIKANLAR", "#FB7185", ["gundem-diziler-1", "gundem-diziler-2", "gundem-diziler-3"]),
     # Yerli Yapımlar
-    "yerli-filmler": ("Filmler", "YERLİ YAPIMLAR", "#FB923C", ["yerli-filmler-1", "yerli-filmler-2", "yerli-filmler-3"]),
-    "yerli-diziler": ("Diziler", "YERLİ YAPIMLAR", "#FB923C", ["yerli-diziler-1", "yerli-diziler-2", "yerli-diziler-3"]),
+    "yerli-filmler": ("Yerli Filmler", "YERLİ YAPIMLAR", "#FB923C", ["yerli-filmler-1", "yerli-filmler-2", "yerli-filmler-3"]),
+    "yerli-diziler": ("Yerli Diziler", "YERLİ YAPIMLAR", "#FB923C", ["yerli-diziler-1", "yerli-diziler-2", "yerli-diziler-3"]),
     # Belgeseller
     "belgesel-doga": ("Doğa & Vahşi Yaşam", "BELGESELLER", "#2DD4BF", ["belgesel-doga"]),
     "belgesel-suc": ("Gerçek Suç", "BELGESELLER", "#2DD4BF", ["belgesel-suc"]),
@@ -245,7 +246,14 @@ def make_cover(slug, title, section, accent_hex, image_keys):
     shadow = shadow.filter(ImageFilter.GaussianBlur(10 * SCALE))
     layer = Image.alpha_composite(layer, shadow)
     draw = ImageDraw.Draw(layer)
-    draw.text((tx, ty), title_text, font=font, fill=(255, 255, 255, 255))
+    if title_text.startswith("YERLİ "):
+        prefix = "YERLİ"
+        rest = title_text[len(prefix) :]
+        prefix_w = draw.textlength(prefix, font=font)
+        draw.text((tx, ty), prefix, font=font, fill=accent)
+        draw.text((tx + prefix_w, ty), rest, font=font, fill=(255, 255, 255, 255))
+    else:
+        draw.text((tx, ty), title_text, font=font, fill=(255, 255, 255, 255))
 
     # Kenar parlaması: sol ve sağ dikey aksan çizgileri
     edge = Image.new("RGBA", layer.size, (0, 0, 0, 0))
@@ -279,7 +287,9 @@ def make_cover(slug, title, section, accent_hex, image_keys):
 
 def main():
     os.makedirs(COVERS_DIR, exist_ok=True)
-    for slug, (title, section, accent, keys) in COVERS.items():
+    selected = sys.argv[1:] or list(COVERS.keys())
+    for slug in selected:
+        title, section, accent, keys = COVERS[slug]
         make_cover(slug, title, section, accent, keys)
 
 
